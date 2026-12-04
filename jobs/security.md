@@ -4,7 +4,7 @@
 
 Remote Security jobs, with the countries each one hires in.
 
-81 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+81 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -90,7 +90,7 @@ Remote Security jobs, with the countries each one hires in.
 | **Staff Security Engineer**<br>Paddle<br>Cloud Security, AWS, SIEM, EDR | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-security-engineer-paddle-6b09b0140684d913eb69aeee?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/paddle/4f47990a-b972-4c47-bb77-8ea3cfc7b472/application) |
 | **Senior Security Engineer**<br>Ledn<br>JavaScript, TypeScript, Python, Go | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-security-engineer-ledn-6b0a9f4c0684d913eb7ceb74?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.deel.com/ledn/job-details/6922022f-6d36-4e87-8462-9105cf8a49a5/overview) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

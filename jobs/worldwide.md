@@ -4,7 +4,7 @@
 
 Remote jobs whose posting says they hire anywhere in the world. [Every remote job open worldwide on CodeMind →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)
 
-27 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+27 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -36,7 +36,7 @@ Remote jobs whose posting says they hire anywhere in the world. [Every remote jo
 | **Application Security Engineer AppSec**<br>ActAI<br>SAST, DAST, Burp Suite, TypeScript | Anywhere | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/application-security-engineer-appsec-actai-6b0d3456b5e9b00c4e95b082?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f/application) |
 | **DevSecOps Engineer**<br>ActAI<br>GitHub Actions, Jenkins, AWS, GCP | Anywhere | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/devsecops-engineer-actai-6b0d3456b5e9b00c4e95b08f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/bjakcareer/543e1620-c9d5-453b-8103-2ddc17e93bc7/application) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

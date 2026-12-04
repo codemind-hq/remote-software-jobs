@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names Latin America or a region it is part of. 27 more are [open worldwide](worldwide.md).
 
-105 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+105 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -40,7 +40,7 @@ Remote jobs whose posting names Latin America or a region it is part of. 27 more
 | **Senior MLOps Engineer - Advertising**<br>Truelogic<br>Python, Terraform, Docker, Kubernetes | South America, Latin America | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-mlops-engineer-advertising-truelogic-6b1054ff69994ef389034358?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/truelogic/914dd15f-e9ba-47c5-806c-ee9a66131913/application) |
 | **Senior SDET**<br>CI&amp;T<br>Java, C#, JavaScript, Selenium | Brazil | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-sdet-ci-t-6b10476969994ef38902e74d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/ciandt/a5e04182-c3ab-4311-9a1b-b6e662120966/apply) |
 | **Technical Systems Developer**<br>Clipboard<br>Python, AWS, React, TypeScript | South America, APAC | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/technical-systems-developer-clipboard-6b1018651d3937a233ee0eec?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/clipboard/830141c0-a405-4942-80b3-21a240704dcb/application) |
-| **Engenheiro(a) Fullstack Java &amp; Angular Júnior**<br>Experian<br>Java, Spring, Angular, TypeScript | Brazil | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-fullstack-java-angular-junior-experian-6b0ff7391d3937a233ed0656?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-?oga=true) |
+| **Engenheiro(a) Fullstack Java &amp; Angular Júnior**<br>Experian<br>Java, Spring, Angular, TypeScript | Brazil | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-fullstack-java-angular-junior-experian-6b0ff7391d3937a233ed0656?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-?oga=true) |
 | **SIEM Engineer (CrowdStrike's Next - Gen SIEM platform experience) - Remote (Mexico)**<br>Echelon Risk + Cyber<br>SIEM, Splunk, Crowdstrike, Threat Hunting | Mexico | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/siem-engineer-crowdstrike-s-next-gen-siem-platform-experience-remote-mexico-eche-6b10f50e69994ef38907cdc6?utm_source=github-remote-software)<br>[Apply Directly](https://echeloncyber.applicantpro.com/jobs/4294224) |
 | **Full Stack Engineer (Ruby on Rails)**<br>OurAssistants<br>Ruby, Rails, JavaScript, HTML | Mexico, Honduras, Colombia +1 | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-engineer-ruby-on-rails-ourassistants-6b0faa62254fdccafc547202?utm_source=github-remote-software)<br>[Apply Directly](https://ourassistants.breezy.hr/p/c854a90f662c-full-stack-engineer-ruby-on-rails) |
 | **Senior Drupal Engineer- English Required-MEXICO ONLY**<br>DaCodes<br>Git, GitHub, GitHub Actions, CI/CD | Mexico | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-drupal-engineer-english-required-mexico-only-dacodes-6b10bd0469994ef3890648c9?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/dacodes-mx/j/A74A22EBE8) |
@@ -111,7 +111,7 @@ Remote jobs whose posting names Latin America or a region it is part of. 27 more
 
 Page 1 of 2 · [Next →](latin-america-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

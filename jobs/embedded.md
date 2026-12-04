@@ -4,7 +4,7 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-8 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+8 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -17,7 +17,7 @@ Remote Embedded jobs, with the countries each one hires in.
 | **Senior II Software Engineer - Linux Kernel Development**<br>Akamai<br>C, Perl, Python, Bash | US | $146K–$264K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-ii-software-engineer-linux-kernel-development-akamai-6b0dc4649116455cddc3ef7c?utm_source=github-remote-software)<br>[Apply Directly](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4584) |
 | **Senior Controls/Embedded Engineer**<br>Allye<br>Embedded Systems, C, C++, Python | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-controls-embedded-engineer-allye-6b0ca0b06d9b978491b3336b?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/AllyeEnergy/744000164175469-senior-controls-embedded-engineer?oga=true) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

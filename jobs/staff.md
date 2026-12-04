@@ -4,7 +4,7 @@
 
 Staff & Principal remote jobs, with the countries each one hires in.
 
-143 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+143 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -111,7 +111,7 @@ Staff & Principal remote jobs, with the countries each one hires in.
 
 Page 1 of 2 · [Next →](staff-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

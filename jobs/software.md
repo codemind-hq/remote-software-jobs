@@ -4,7 +4,7 @@
 
 Remote Software Engineer jobs, with the countries each one hires in.
 
-50 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+50 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -59,7 +59,7 @@ Remote Software Engineer jobs, with the countries each one hires in.
 | **Senior Protocol Engineer**<br>Morpho Labs<br>Solidity | France | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-protocol-engineer-morpho-labs-6b09cab50684d913eb6c59d0?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/morpho/4d0d5b42-caca-47cc-8131-12cccd5691a5/application) |
 | **Servicenow Developer PSDS**<br>Sapsol Technologies<br>ServiceNow, REST, Data Modeling | Canada | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/servicenow-developer-psds-sapsol-technologies-inc-6b09dadc0684d913eb6e1453?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/sapsol-technologies-inc-7/j/B59258C879) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Remote jobs whose posting states no level, with the countries each one hires in.
 
-323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -86,7 +86,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 | **AI Engineer/Copilot Studio Engineer**<br>Incluso<br>Power Apps, Power Automate, API | Sweden | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-copilot-studio-engineer-incluso-6b0f609f254fdccafc52af64?utm_source=github-remote-software)<br>[Apply Directly](https://openings.incluso.se/jobs/8818713-ai-engineer-copilot-studio-engineer) |
 | **Integration Engineer**<br>Wirex<br>REST, JSON, Webhooks, Postman | Europe, EMEA, United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/integration-engineer-wirex-6b0e9d84254fdccafc4c9c59?utm_source=github-remote-software)<br>[Apply Directly](https://wirex.bamboohr.com/careers/198) |
 | **AI Engineer**<br>IRIUM<br>TypeScript, Node.js, Python, .NET | Spain | €35k/yr | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-irium-6b0e9cf1254fdccafc4c9990?utm_source=github-remote-software)<br>[Apply Directly](https://iriumspain.applytojob.com/apply/2WFnOMvuTC/AI-Engineer) |
-| **Backend Engineer (Go), Primitives: Workflow Engine**<br>GitLab<br>Go, Docker, Kubernetes, PostgreSQL | United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-go-primitives-workflow-engine-gitlab-6b0ebc49254fdccafc4db1f3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
+| **Backend Engineer (Go), Primitives: Workflow Engine**<br>GitLab<br>Go, Docker, Kubernetes, PostgreSQL | United Kingdom | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-go-primitives-workflow-engine-gitlab-6b0ebc49254fdccafc4db1f3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
 | **Netsuite developer**<br>Letitbex AI Tech Solutions<br>Netsuite developer role focusing on NetSuite scripting, integrations, and ERP customization. | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/netsuite-developer-letitbex-ai-tech-solutions-6b0e9a6e254fdccafc4c8d81?utm_source=github-remote-software)<br>[Apply Directly](https://letitbexai.keka.com/careers/jobdetails/98632) |
 | **Salesforce Developer**<br>Techtorch<br>Apex, REST, SOAP | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/salesforce-developer-techtorch-6b0ed30d254fdccafc4e690b?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/techtorch/5b508de3-85dd-40e7-883a-67765b1607ca/application) |
 | **Digital Technology Experienced Professional - Automation Engineering**<br>Bakerhughes | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/digital-technology-experienced-professional-automation-engineering-bakerhughes-6b0e83a6254fdccafc4c0344?utm_source=github-remote-software)<br>[Apply Directly](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IN-KA-BANGALORE-NEON-BUILDING-WEST-TOWER/Digital-Technology-Experienced-Professional---Automation-Engineering_R172088) |
@@ -111,7 +111,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 
 [← Previous](level-unspecified.md) · Page 2 of 4 · [Next →](level-unspecified-3.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

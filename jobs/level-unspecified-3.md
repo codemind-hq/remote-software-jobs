@@ -4,7 +4,7 @@
 
 Remote jobs whose posting states no level, with the countries each one hires in.
 
-323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -71,7 +71,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 | **Linux &amp; Platform Engineer (Cloud Transformation) (f/m/d)**<br>Harriscomputer<br>Linux, TCP/IP, DNS, Ansible | Bulgaria | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/linux-platform-engineer-cloud-transformation-f-m-d-harriscomputer-6b0d611a9116455cddc102bf?utm_source=github-remote-software)<br>[Apply Directly](https://harriscomputer.wd3.myworkdayjobs.com/SIV/job/Remote---Bulgaria/Linux---Platform-Engineer--Cloud-Transformation---f-m-d-_R0475096) |
 | **Associate Software Engineer \_ Core Java**<br>Taazaa | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/associate-software-engineer-core-java-taazaa-6b0ea1f9254fdccafc4cb98a?utm_source=github-remote-software)<br>[Apply Directly](https://taazaa.keka.com/careers/jobdetails/148803) |
 | **Software Engineer Full Stack TypeScript (m/f/d)**<br>Information Design<br>JavaScript, TypeScript, React, Remix | Germany | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-full-stack-typescript-m-f-d-information-design-6b0d90559116455cddc28160?utm_source=github-remote-software)<br>[Apply Directly](https://id1.jobs.personio.com/job/2913175) |
-| **Mobile Developer - Flutter**<br>Celnor<br>Flutter, Dart, Python, Firebase | United Kingdom | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-flutter-celnor-6b0d48629116455cddc07734?utm_source=github-remote-software)<br>[Apply Directly](https://careers.celnor.com/en/postings/17131f51-05ca-4adb-a429-881117506572) |
+| **Mobile Developer - Flutter**<br>Celnor<br>Flutter, Dart, Python, Firebase | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-flutter-celnor-6b0d48629116455cddc07734?utm_source=github-remote-software)<br>[Apply Directly](https://careers.celnor.com/en/postings/17131f51-05ca-4adb-a429-881117506572) |
 | **Provisioning Engineer**<br>CrowdStrike<br>Python, REST, JSON, Salesforce | US | $70K–$115K | 4d | [Details & Match](https://jobs.codemind.site/jobs/provisioning-engineer-remote-crowdstrike-6b0d4179b5e9b00c4e960340?utm_source=github-remote-software)<br>[Apply Directly](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Provisioning-Engineer--Remote-_R31078) |
 | **SW Engineer - Kubernetes &amp; Golang**<br>Q-Tech<br>Go, Kubernetes, Infrastructure as Code, Observability | Spain | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/sw-engineer-kubernetes-golang-q-tech-6b0d57c49116455cddc0cd28?utm_source=github-remote-software)<br>[Apply Directly](https://qtech.teamtailor.com/jobs/8811635-sw-engineer-kubernetes-golang) |
 | **Software Engineer 0-BY-TW-11**<br>Onyx Point<br>C++, Java, Python | US | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-0-by-tw-11-onyx-point-inc-6b0df8809116455cddc56877?utm_source=github-remote-software)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877285/apply) |
@@ -111,7 +111,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 
 [← Previous](level-unspecified-2.md) · Page 3 of 4 · [Next →](level-unspecified-4.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

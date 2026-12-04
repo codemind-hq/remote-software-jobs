@@ -4,7 +4,7 @@
 
 Remote Data Engineering jobs, with the countries each one hires in.
 
-88 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+88 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -97,7 +97,7 @@ Remote Data Engineering jobs, with the countries each one hires in.
 | **Senior Data Platform Engineer, Microsoft Fabric**<br>Applaudo<br>Python, PySpark, SQL, Microsoft Fabric | Peru | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-platform-engineer-microsoft-fabric-applaudo-6b09b0140684d913eb69af0f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/ApplaudoStudios/744000164042021-senior-data-platform-engineer-microsoft-fabric-?oga=true) |
 | **Data Integration Engineer (Microsoft Fabric)**<br>Applaudo Studios<br>PySpark, SQL, Delta Lake, Git | Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/data-integration-engineer-microsoft-fabric-applaudo-studios-6b09b01c0684d913eb69b0b1?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/ApplaudoStudios/744000164039269-data-integration-engineer-microsoft-fabric-?oga=true) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

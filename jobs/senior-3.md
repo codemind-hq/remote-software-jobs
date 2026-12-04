@@ -4,7 +4,7 @@
 
 Senior remote jobs, with the countries each one hires in.
 
-350 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+349 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -111,7 +111,7 @@ Senior remote jobs, with the countries each one hires in.
 
 [← Previous](senior-2.md) · Page 3 of 4 · [Next →](senior-4.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

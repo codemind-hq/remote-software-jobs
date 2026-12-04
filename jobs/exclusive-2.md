@@ -4,7 +4,7 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-192 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+192 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -26,7 +26,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **AI Engineering Lead (Python Software Engineer + GenAI) \| Digital&amp;IPA (freelance)**<br>Python, SDLC, AWS, Azure | Poland | — | 2d | [View Job](https://jobs.codemind.site/jobs/ai-engineering-lead-python-software-engineer-genai-digital-ipa-freelance-6b0eb84a254fdccafc4d87b6?utm_source=github-remote-software) |
 | **Founding Developer Advocate &amp; Product Marketer: Open Source, AI Coding Tools &amp; Technical Content**<br>GitHub | US | $300K | 2d | [View Job](https://jobs.codemind.site/jobs/founding-developer-advocate-product-marketer-open-source-ai-coding-tools-technic-6b0ff6091d3937a233ecd1c7?utm_source=github-remote-software) |
 | **Founding Engineer**<br>AWS, CI/CD, Docker, Infrastructure as Code | Australia | — | 2d | [View Job](https://jobs.codemind.site/jobs/founding-engineer-6ae071d323fb9a42194989ff?utm_source=github-remote-software) |
-| **Senior Data Migration Engineer – Informatica &amp; Oracle/PL/SQL**<br>PL/SQL | Germany | — | 2d | [View Job](https://jobs.codemind.site/jobs/senior-data-migration-engineer-informatica-oracle-pl-sql-6b0ebdfb254fdccafc4dc37b?utm_source=github-remote-software) |
+| **Senior Data Migration Engineer – Informatica &amp; Oracle/PL/SQL**<br>PL/SQL | Germany | — | 3d | [View Job](https://jobs.codemind.site/jobs/senior-data-migration-engineer-informatica-oracle-pl-sql-6b0ebdfb254fdccafc4dc37b?utm_source=github-remote-software) |
 | **Engineer - Cyber Security**<br>GitHub Copilot, Claude Code | US | — | 3d | [View Job](https://jobs.codemind.site/jobs/engineer-cyber-security-6b0fdc529e25e4c463884281?utm_source=github-remote-software) |
 | **DevOps / Platform Engineer**<br>GitHub Actions, Docker, Jenkins, Linux | Spain | €38k–42k | 3d | [View Job](https://jobs.codemind.site/jobs/devops-platform-engineer-6b0ef626254fdccafc4f7fba?utm_source=github-remote-software) |
 | **Mainframe Developer, German**<br>Jira, JCL, COBOL, SQL | Poland | — | 3d | [View Job](https://jobs.codemind.site/jobs/mainframe-developer-german-6b0ebdfe254fdccafc4dc41d?utm_source=github-remote-software) |
@@ -103,7 +103,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 
 [← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

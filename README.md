@@ -6,14 +6,14 @@ This repository contains a curated selection of up to 60% of recent eligible rem
 
 | Jobs | |
 |:--|--:|
-| Open remote software jobs on CodeMind | **26,810** |
-| Eligible jobs posted in the last 7 days | **1,481** |
-| Published in this repo | **884** |
-| More eligible jobs, on CodeMind only | **597** |
+| Open remote software jobs on CodeMind | **26,799** |
+| Eligible jobs posted in the last 7 days | **1,477** |
+| Published in this repo | **882** |
+| More eligible jobs, on CodeMind only | **595** |
 
-461 open to United States · 235 open to Europe · 105 open to Latin America · 74 open to Asia-Pacific · 192 Exclusive · 52% state a salary · Updated 2026-12-04 09:29 UTC
+461 open to United States · 234 open to Europe · 105 open to Latin America · 73 open to Asia-Pacific · 192 Exclusive · 52% state a salary · Updated 2026-12-04 09:48 UTC
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ⭐ **Star this repo** to keep it one click away in your GitHub stars: new jobs land twice a day, each with its skills, its salary when stated, and a link to apply on the employer's own site.
 
@@ -21,22 +21,22 @@ This repository contains a curated selection of up to 60% of recent eligible rem
 
 ## Browse
 
-**Open to:** [Anywhere](jobs/worldwide.md) 27 · [United States](jobs/united-states.md) 461 · [Canada](jobs/canada.md) 51 · [United Kingdom](jobs/united-kingdom.md) 69 · [Europe](jobs/europe.md) 235 · [Latin America](jobs/latin-america.md) 105 · [Asia-Pacific](jobs/asia-pacific.md) 74 · [Middle East & Africa](jobs/middle-east-africa.md) 18  
-**Level:** [Junior](jobs/junior.md) 21 · [Mid-level](jobs/mid-level.md) 47 · [Senior](jobs/senior.md) 350 · [Staff & Principal](jobs/staff.md) 143 · [Unspecified](jobs/level-unspecified.md) 323  
+**Open to:** [Anywhere](jobs/worldwide.md) 27 · [United States](jobs/united-states.md) 461 · [Canada](jobs/canada.md) 51 · [United Kingdom](jobs/united-kingdom.md) 69 · [Europe](jobs/europe.md) 234 · [Latin America](jobs/latin-america.md) 105 · [Asia-Pacific](jobs/asia-pacific.md) 73 · [Middle East & Africa](jobs/middle-east-africa.md) 18  
+**Level:** [Junior](jobs/junior.md) 21 · [Mid-level](jobs/mid-level.md) 46 · [Senior](jobs/senior.md) 349 · [Staff & Principal](jobs/staff.md) 143 · [Unspecified](jobs/level-unspecified.md) 323  
 **Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 192
 
 | Field | Jobs | Field | Jobs |
 |:--|--:|:--|--:|
-| [Backend](jobs/backend.md) | 201 | [Full Stack](jobs/fullstack.md) | 123 |
+| [Backend](jobs/backend.md) | 200 | [Full Stack](jobs/fullstack.md) | 123 |
 | [Frontend](jobs/frontend.md) | 29 | [Mobile](jobs/mobile.md) | 26 |
 | [Data Engineering](jobs/data.md) | 88 | [ML / AI](jobs/ml-ai.md) | 74 |
 | [DevOps / SRE](jobs/devops.md) | 147 | [Security](jobs/security.md) | 81 |
-| [QA / Test](jobs/qa.md) | 57 | [Embedded](jobs/embedded.md) | 8 |
+| [QA / Test](jobs/qa.md) | 56 | [Embedded](jobs/embedded.md) | 8 |
 | [Software Engineer](jobs/software.md) | 50 |  |  |
 
 ## Related Job Boards
 
-[🇺🇸 Software Engineering Jobs in the US](https://github.com/codemind-hq/software-jobs-us)
+[🇺🇸 Software Engineering Jobs in the US](https://github.com/codemind-hq/software-jobs-us) · [🎓 New Grad Software Engineering Jobs and Internships](https://github.com/codemind-hq/new-grad-software-jobs)
 
 ## Latest jobs
 
@@ -93,7 +93,7 @@ This repository contains a curated selection of up to 60% of recent eligible rem
 | **Cybersecurity Engineer SME**<br>ASRC Federal<br>Cybersecurity, CISSP | US | $195K–$225K | today | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-sme-asrc-federal-6b11a4612ecacd37dc6073c6?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32353/apply) |
 | **Staff Cloud Engineer**<br>BHG Financial<br>Go, Kubernetes, Infrastructure as Code, CI/CD | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/staff-cloud-engineer-bhg-financial-6b11da5f2ecacd37dc621af1?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/bhg-inc/ad161bc7-b8a2-45ff-8561-b8cccb6952f7/apply) |
 
-The 50 newest of 884. Browse above for the rest.
+The 50 newest of 882. Browse above for the rest.
 
 ## Exclusive Jobs
 
@@ -109,17 +109,17 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 
 ## Hiring statistics
 
-From all 1,481 remote software jobs naming where they hire that CodeMind read from 887 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
+From all 1,477 remote software jobs naming where they hire that CodeMind read from 885 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
 
 | Field | Jobs | States a salary | Median salary |
 |:--|--:|--:|--:|
-| Backend | 340 | 52% | $149K |
-| DevOps / SRE | 243 | 53% | $144K |
+| Backend | 339 | 53% | $149K |
+| DevOps / SRE | 242 | 53% | $144K |
 | Full Stack | 212 | 47% | $150K |
 | Data Engineering | 152 | 53% | $140K |
 | Security | 139 | 60% | $160K |
 | ML / AI | 121 | 55% | $177K |
-| QA / Test | 91 | 45% | $140K |
+| QA / Test | 89 | 46% | $140K |
 | Software Engineer | 74 | 58% | $158K |
 | Frontend | 48 | 54% | $146K |
 | Mobile | 46 | 39% | — |

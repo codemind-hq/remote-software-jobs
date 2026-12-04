@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names Europe or a region it is part of. 27 more are [open worldwide](worldwide.md).
 
-235 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+234 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -41,7 +41,7 @@ Remote jobs whose posting names Europe or a region it is part of. 27 more are [o
 | **Java Engineer**<br>Knowmad Mood<br>Java, Spring, Microservices, Kafka | Spain | €40k–49k/yr | 2d | [Details & Match](https://jobs.codemind.site/jobs/java-engineer-knowmad-mood-6b0ebdfb254fdccafc4dc38e?utm_source=github-remote-software)<br>[Apply Directly](https://knowmadmood.teamtailor.com/jobs/8818684-java-engineer-100-teletrabajo) |
 | **Integration Engineer**<br>Wirex<br>REST, JSON, Webhooks, Postman | Europe, EMEA, United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/integration-engineer-wirex-6b0e9d84254fdccafc4c9c59?utm_source=github-remote-software)<br>[Apply Directly](https://wirex.bamboohr.com/careers/198) |
 | **AI Engineer**<br>IRIUM<br>TypeScript, Node.js, Python, .NET | Spain | €35k/yr | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-irium-6b0e9cf1254fdccafc4c9990?utm_source=github-remote-software)<br>[Apply Directly](https://iriumspain.applytojob.com/apply/2WFnOMvuTC/AI-Engineer) |
-| **Backend Engineer (Go), Primitives: Workflow Engine**<br>GitLab<br>Go, Docker, Kubernetes, PostgreSQL | United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-go-primitives-workflow-engine-gitlab-6b0ebc49254fdccafc4db1f3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
+| **Backend Engineer (Go), Primitives: Workflow Engine**<br>GitLab<br>Go, Docker, Kubernetes, PostgreSQL | United Kingdom | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-go-primitives-workflow-engine-gitlab-6b0ebc49254fdccafc4db1f3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
 | **Senior Go Developer**<br>Intetics<br>Go, PostgreSQL, Git, GitHub | Ukraine, Armenia, Azerbaijan +1 | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-go-developer-intetics-6b0ea827254fdccafc4d0141?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/7B29BE067C) |
 | **DevOps Engineering Azure Cloud engineer Senior**<br>Intellias | Poland, Portugal, Ukraine | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineering-azure-cloud-engineer-senior-intellias-6b0ea5d4254fdccafc4cef58?utm_source=github-remote-software)<br>[Apply Directly](https://career.intellias.com/vacancy/azure-cloud-engineer-31176/) |
 | **Principal Kubernetes Solutions Architect**<br>Broadcom<br>Kubernetes, EKS, AKS, GKE | Germany, US | $111K–$177K | 3d | [Details & Match](https://jobs.codemind.site/jobs/principal-kubernetes-solutions-architect-broadcom-6b0eec31254fdccafc4f394a?utm_source=github-remote-software)<br>[Apply Directly](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/Germany-Remote-Location/Kubernetes-Platform-Architect_R026739) |
@@ -93,7 +93,7 @@ Remote jobs whose posting names Europe or a region it is part of. 27 more are [o
 | **Senior Product Engineer - PHP**<br>Lendable<br>PHP, Symfony, Laravel, Microservices | Europe | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-product-engineer-php-lendable-6b0d50b79116455cddc09b45?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/Zable/92f76429-e54c-4bcd-ab14-33037b7db24a/application) |
 | **Senior SIEM/SOC Engineer with German language (m/f/d)**<br>Deutsche Telekom IT Solutions Slovakia<br>SIEM, MITRE ATT&amp;CK, Python, PowerShell | Slovakia | €2k/mo | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-siem-soc-engineer-with-german-language-m-f-d-deutsche-telekom-it-solution-6b0d6dfc9116455cddc1774d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/DeutscheTelekomITSolutionsSlovakia/744000164260549-senior-siem-soc-engineer-with-german-language-m-f-d-?oga=true) |
 | **Software Engineer Full Stack TypeScript (m/f/d)**<br>Information Design<br>JavaScript, TypeScript, React, Remix | Germany | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-full-stack-typescript-m-f-d-information-design-6b0d90559116455cddc28160?utm_source=github-remote-software)<br>[Apply Directly](https://id1.jobs.personio.com/job/2913175) |
-| **Mobile Developer - Flutter**<br>Celnor<br>Flutter, Dart, Python, Firebase | United Kingdom | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-flutter-celnor-6b0d48629116455cddc07734?utm_source=github-remote-software)<br>[Apply Directly](https://careers.celnor.com/en/postings/17131f51-05ca-4adb-a429-881117506572) |
+| **Mobile Developer - Flutter**<br>Celnor<br>Flutter, Dart, Python, Firebase | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-flutter-celnor-6b0d48629116455cddc07734?utm_source=github-remote-software)<br>[Apply Directly](https://careers.celnor.com/en/postings/17131f51-05ca-4adb-a429-881117506572) |
 | **SW Engineer - Kubernetes &amp; Golang**<br>Q-Tech<br>Go, Kubernetes, Infrastructure as Code, Observability | Spain | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/sw-engineer-kubernetes-golang-q-tech-6b0d57c49116455cddc0cd28?utm_source=github-remote-software)<br>[Apply Directly](https://qtech.teamtailor.com/jobs/8811635-sw-engineer-kubernetes-golang) |
 | **Principal Data Platform Engineer - SC cleared**<br>Aker Systems<br>Java, Kafka, Kinesis, Spark | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/principal-data-platform-engineer-sc-cleared-aker-systems-6b0d4f169116455cddc093f5?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/akersystems/jobs/5032144101) |
 | **Lead Software Engineer (Active SC)**<br>Aker Systems<br>Java, Spring, Kafka, PostgreSQL | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/lead-software-engineer-active-sc-aker-systems-6b0d4f169116455cddc093ef?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/akersystems/jobs/5049689101) |
@@ -111,7 +111,7 @@ Remote jobs whose posting names Europe or a region it is part of. 27 more are [o
 
 [← Previous](europe.md) · Page 2 of 3 · [Next →](europe-3.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Senior remote jobs, with the countries each one hires in.
 
-350 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+349 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -57,11 +57,10 @@ Senior remote jobs, with the countries each one hires in.
 | **Senior AI/ML Engineer, GenAI, AWS**<br>Provectus<br>Senior AI/ML Engineer focused on building production GenAI systems and agentic workflows. | Ukraine | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-ml-engineer-genai-aws-provectus-6b097ab43550e108c48ac3cf?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/provectus/d785e7ea-9664-4c95-9f36-78dfb872cdd7/apply) |
 | **Senior AI/ML Engineer, GenAI, AWS**<br>Provectus<br>Python, TypeScript, AWS Bedrock, Lambda | North Macedonia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-ml-engineer-genai-aws-provectus-6b097ab43550e108c48ac3ed?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/provectus/74a51e6b-c882-4c4f-b12f-abcaca76bfca/apply) |
 | **AI/Data Engineer (m/w/d)**<br>Billigence<br>Vertex AI | Germany | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-data-engineer-m-w-d-billigence-6b0969af3550e108c488b59c?utm_source=github-remote-software)<br>[Apply Directly](https://billigence.bamboohr.com/careers/686) |
-| **Senior Software Engineer (m/w/d) Python (Ref.Nr.**<br>Wavestone Germany AG<br>Python, REST, OpenAPI, FastAPI | Switzerland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-m-w-d-python-ref-nr-wavestone-germany-ag-6b0978503550e108c48a796e?utm_source=github-remote-software)<br>[Apply Directly](https://join.com/companies/q-perior/16991697-senior-software-engineer-m-w-d-python-ref-nr-48414) |
 
 [← Previous](senior-3.md) · Page 4 of 4
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

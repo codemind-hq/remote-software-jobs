@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names Europe or a region it is part of. 27 more are [open worldwide](worldwide.md).
 
-235 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+234 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -111,7 +111,7 @@ Remote jobs whose posting names Europe or a region it is part of. 27 more are [o
 
 Page 1 of 3 · [Next →](europe-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

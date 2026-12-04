@@ -4,7 +4,7 @@
 
 Junior remote jobs, with the countries each one hires in.
 
-21 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+21 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -15,7 +15,7 @@ Junior remote jobs, with the countries each one hires in.
 | **Full Stack Developer I**<br>FedEx Freight<br>API, Angular, Android, Java | US | $67K–$142K | 1d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-developer-i-fedex-freight-6b11ca922ecacd37dc61a1cf?utm_source=github-remote-software)<br>[Apply Directly](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650) |
 | **Junior SFG Engineer**<br>CoEnterprise<br>Linux, Bash, TCP/IP, DNS | US | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-sfg-engineer-coenterprise-6b1169512ecacd37dc5ec8e3?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/coenterprise/jobs/ce445754-bb9d-4025-ba2c-80bdc52d2cb2) |
 | **Software Engineer I**<br>Capacity<br>C, C++, Go, Linux | Brazil | $40K–$45K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-capacity-6b10625e69994ef38903c0b3?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/capacity/jobs/dae1ac7a-fefa-448e-bee3-c6fa0e916eaf) |
-| **Engenheiro(a) Fullstack Java &amp; Angular Júnior**<br>Experian<br>Java, Spring, Angular, TypeScript | Brazil | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-fullstack-java-angular-junior-experian-6b0ff7391d3937a233ed0656?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-?oga=true) |
+| **Engenheiro(a) Fullstack Java &amp; Angular Júnior**<br>Experian<br>Java, Spring, Angular, TypeScript | Brazil | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-fullstack-java-angular-junior-experian-6b0ff7391d3937a233ed0656?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-?oga=true) |
 | **Junior Product Engineer (m/w/d) in Vollzeit**<br>LB Firmengruppe<br>AWS | Germany | €55k–65k | 2d | [Details & Match](https://jobs.codemind.site/jobs/junior-product-engineer-m-w-d-in-vollzeit-lb-firmengruppe-6b1010fe1d3937a233edcdb5?utm_source=github-remote-software)<br>[Apply Directly](https://join.com/companies/lbgruppede/17005657-junior-product-engineer-m-w-d-in-vollzeit) |
 | **Junior DS Engineer (Travel)**<br>General Dynamics Information Technology | Anywhere | $80K–$108K | 2d | [Details & Match](https://jobs.codemind.site/jobs/junior-ds-engineer-travel-general-dynamics-information-technology-6b10ff3969994ef38907fd23?utm_source=github-remote-software)<br>[Apply Directly](https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/Any-Location--Remote/Junior-DS-Engineer--Travel-_RQ227110) |
 | **GenAI Engineer, Associate**<br>Huron<br>Generative AI, AWS Bedrock, Claude Code, Model Evaluation | US | $85K–$130K | 2d | [Details & Match](https://jobs.codemind.site/jobs/genai-engineer-associate-huron-6b10d79769994ef38906f30d?utm_source=github-remote-software)<br>[Apply Directly](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/GenAI-Engineer--Associate_JR-0015456) |
@@ -30,7 +30,7 @@ Junior remote jobs, with the countries each one hires in.
 | **Junior Software Developer**<br>Decisive Point Consulting<br>C#, Git, GitHub, GitLab | US | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-decisive-point-consulting-6b0e14499116455cddc619e7?utm_source=github-remote-software)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5e41bdbd-3f3c-45c3-b3e0-28cd199cb238&jobId=963438) |
 | **Technical Engineer I - Airport Deployments/Support**<br>RTX<br>Networking, AWS | US | $57K–$109K | 4d | [Details & Match](https://jobs.codemind.site/jobs/technical-engineer-i-airport-deployments-support-remote-rtx-6b0e03089116455cddc5a895?utm_source=github-remote-software)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OK-TULSA-6120--6120-S-Yale-Ave--YALE-Ste-200/Technical-Engineer-I---Airport-Deployments-Support--Remote-_01889882) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

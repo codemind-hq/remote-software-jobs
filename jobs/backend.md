@@ -1,10 +1,10 @@
 # Remote Backend jobs
 
-[← All jobs](../README.md) · Page 1 of 3 · [Next →](backend-2.md)
+[← All jobs](../README.md) · Page 1 of 2 · [Next →](backend-2.md)
 
 Remote Backend jobs, with the countries each one hires in.
 
-201 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+200 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -109,9 +109,9 @@ Remote Backend jobs, with the countries each one hires in.
 | **Java Architect (100% remoto)**<br>Knowmad Mood<br>Java, Spring, SQL, NoSQL | Spain | €44k–54k/yr | 2d | [Details & Match](https://jobs.codemind.site/jobs/java-architect-100-remoto-knowmad-mood-6b0efea4254fdccafc4fbaa3?utm_source=github-remote-software)<br>[Apply Directly](https://knowmadmood.teamtailor.com/jobs/8822349-java-architect-100-remoto) |
 | **Staff Software Developer - Endpoint Security**<br>Arctic Wolf<br>C++, Rust | US, Canada | $86K–$266K | 2d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-developer-endpoint-security-arctic-wolf-6b0f2013254fdccafc50c054?utm_source=github-remote-software)<br>[Apply Directly](https://arcticwolf.wd1.myworkdayjobs.com/External/job/Remote-United-States/Staff-Software-Developer---Endpoint-Security_R26_910) |
 
-Page 1 of 3 · [Next →](backend-2.md)
+Page 1 of 2 · [Next →](backend-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

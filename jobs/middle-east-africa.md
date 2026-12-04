@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names Middle East & Africa or a region it is part of. 27 more are [open worldwide](worldwide.md).
 
-18 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+18 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -27,7 +27,7 @@ Remote jobs whose posting names Middle East & Africa or a region it is part of. 
 | **NOC Engineer**<br>Consensys<br>AWS, Azure, Blockchain, Ethereum | EMEA | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/noc-engineer-consensys-6b09854f3550e108c48babf3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/consensys/jobs/8401718) |
 | **Full Stack Software Engineer - Mapping**<br>Zipline<br>Rust, Python, React, Regulatory Compliance | South Africa, Africa | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-mapping-zipline-6b0981ab3550e108c48b6709?utm_source=github-remote-software)<br>[Apply Directly](https://www.zipline.com/open-roles/8218312003?gh_jid=8218312003) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

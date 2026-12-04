@@ -4,7 +4,7 @@
 
 Remote QA / Test jobs, with the countries each one hires in.
 
-57 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+56 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -64,9 +64,8 @@ Remote QA / Test jobs, with the countries each one hires in.
 | **Manual QA Engineer (Android)**<br>Art2Hire Tech Recruiters<br>Jira, Testrail, REST, Postman | Ukraine | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/manual-qa-engineer-android-art2hire-tech-recruiters-6b09c6620684d913eb6bcd09?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/art2hire-openings/job/W399RW39) |
 | **QA Engineer (Manual Testing)**<br>Velixo<br>REST, Postman, Git, GitHub Actions | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-manual-testing-velixo-6b09c2e00684d913eb6b677d?utm_source=github-remote-software)<br>[Apply Directly](https://careers.velixo.com/apply/1lycJfObJy/QA-Engineer-Manual-Testing) |
 | **Quality and Test Automation Engineer**<br>RemoteStar<br>SQL, Git, REST | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/quality-and-test-automation-engineer-remote-remotestar-6b099e9c0684d913eb68013d?utm_source=github-remote-software)<br>[Apply Directly](https://remotestar-team.freshteam.com/jobs/TzDG5_jjRWd2/quality-and-test-automation-engineer-remote) |
-| **Software Development Engineer in Test II**<br>Akamai<br>Python, pytest, Git, Agile | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-in-test-ii-akamai-6b09520d3550e108c4867d84?utm_source=github-remote-software)<br>[Apply Directly](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4626) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

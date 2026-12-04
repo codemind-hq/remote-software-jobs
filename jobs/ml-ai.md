@@ -4,7 +4,7 @@
 
 Remote ML / AI jobs, with the countries each one hires in.
 
-74 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+74 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -83,7 +83,7 @@ Remote ML / AI jobs, with the countries each one hires in.
 | **Expert AI Engineer**<br>Ialmme<br>Python, PyTorch, Hugging Face, LangGraph | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/expert-ai-engineer-ialmme-6b0964813550e108c4884b59?utm_source=github-remote-software)<br>[Apply Directly](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ciklum-career/job/5223) |
 | **AI/Data Engineer (m/w/d)**<br>Billigence<br>Vertex AI | Germany | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-data-engineer-m-w-d-billigence-6b0969af3550e108c488b59c?utm_source=github-remote-software)<br>[Apply Directly](https://billigence.bamboohr.com/careers/686) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

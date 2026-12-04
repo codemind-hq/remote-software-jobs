@@ -4,7 +4,7 @@
 
 Remote Frontend jobs, with the countries each one hires in.
 
-29 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+29 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -38,7 +38,7 @@ Remote Frontend jobs, with the countries each one hires in.
 | **Front-end Engineer**<br>Clera<br>TypeScript, React, Websockets, WebGL | Romania | $100K | 5d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-clera-6b0cc2fa6d9b978491b3c984?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/Clera/d5dc9032-a19f-4f57-be39-36dd9732beeb/application) |
 | **Senior Software Engineer, Next.js/Express/TypeScript**<br>Dev.Pro<br>Node.js, Express.js, TypeScript, AWS | Brazil, Argentina, Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-next-js-express-typescript-dev-pro-6b09b0140684d913eb69aef4?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/devpro/j/AD92CE4C8A) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

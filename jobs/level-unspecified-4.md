@@ -4,7 +4,7 @@
 
 Remote jobs whose posting states no level, with the countries each one hires in.
 
-323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -34,7 +34,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 
 [← Previous](level-unspecified-3.md) · Page 4 of 4
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

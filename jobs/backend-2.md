@@ -1,10 +1,10 @@
 # Remote Backend jobs
 
-[← All jobs](../README.md) · [← Previous](backend.md) · Page 2 of 3 · [Next →](backend-3.md)
+[← All jobs](../README.md) · [← Previous](backend.md) · Page 2 of 2
 
 Remote Backend jobs, with the countries each one hires in.
 
-201 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+200 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -22,7 +22,7 @@ Remote Backend jobs, with the countries each one hires in.
 | **Remote Operation Engineer**<br>Hpinc<br>Remote operation Engineer to join our Real Time Center in Goa, India. | India | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/remote-operation-engineer-hpinc-6b0eb29d254fdccafc4d4576?utm_source=github-remote-software)<br>[Apply Directly](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Taleigao---Goa/Remote-Operation-Engineer_REQ-3106) |
 | **Java Engineer**<br>Knowmad Mood<br>Java, Spring, Microservices, Kafka | Spain | €40k–49k/yr | 2d | [Details & Match](https://jobs.codemind.site/jobs/java-engineer-knowmad-mood-6b0ebdfb254fdccafc4dc38e?utm_source=github-remote-software)<br>[Apply Directly](https://knowmadmood.teamtailor.com/jobs/8818684-java-engineer-100-teletrabajo) |
 | **Integration Engineer**<br>Wirex<br>REST, JSON, Webhooks, Postman | Europe, EMEA, United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/integration-engineer-wirex-6b0e9d84254fdccafc4c9c59?utm_source=github-remote-software)<br>[Apply Directly](https://wirex.bamboohr.com/careers/198) |
-| **Backend Engineer (Go), Primitives: Workflow Engine**<br>GitLab<br>Go, Docker, Kubernetes, PostgreSQL | United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-go-primitives-workflow-engine-gitlab-6b0ebc49254fdccafc4db1f3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
+| **Backend Engineer (Go), Primitives: Workflow Engine**<br>GitLab<br>Go, Docker, Kubernetes, PostgreSQL | United Kingdom | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-go-primitives-workflow-engine-gitlab-6b0ebc49254fdccafc4db1f3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
 | **Netsuite developer**<br>Letitbex AI Tech Solutions<br>Netsuite developer role focusing on NetSuite scripting, integrations, and ERP customization. | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/netsuite-developer-letitbex-ai-tech-solutions-6b0e9a6e254fdccafc4c8d81?utm_source=github-remote-software)<br>[Apply Directly](https://letitbexai.keka.com/careers/jobdetails/98632) |
 | **Senior Go Developer**<br>Intetics<br>Go, PostgreSQL, Git, GitHub | Ukraine, Armenia, Azerbaijan +1 | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-go-developer-intetics-6b0ea827254fdccafc4d0141?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/7B29BE067C) |
 | **Salesforce Developer**<br>Techtorch<br>Apex, REST, SOAP | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/salesforce-developer-techtorch-6b0ed30d254fdccafc4e690b?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/techtorch/5b508de3-85dd-40e7-883a-67765b1607ca/application) |
@@ -109,9 +109,9 @@ Remote Backend jobs, with the countries each one hires in.
 | **Desenvolvedor de Software 100% Home Office**<br>Stark Marketing<br>Node.js, JavaScript, TypeScript, API | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-de-software-100-home-office-stark-marketing-6b0b097bfec10f6a4336d1c4?utm_source=github-remote-software)<br>[Apply Directly](https://starkmarketing.vagas.solides.com.br/vaga/959429) |
 | **Backend Developer**<br>Weekday AI<br>Node.js, TypeScript, Webpack, Jest | India | ₹2000k–4000k | 6d | [Details & Match](https://jobs.codemind.site/jobs/backend-developer-weekday-ai-6b09771e3550e108c48a5a0c?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/weekday-1/j/7E5205E5FA) |
 
-[← Previous](backend.md) · Page 2 of 3 · [Next →](backend-3.md)
+[← Previous](backend.md) · Page 2 of 2
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

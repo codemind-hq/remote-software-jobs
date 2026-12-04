@@ -4,12 +4,12 @@
 
 Remote Full Stack jobs, with the countries each one hires in.
 
-123 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+123 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Software Engineer Full Stack TypeScript (m/f/d)**<br>Information Design<br>JavaScript, TypeScript, React, Remix | Germany | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-full-stack-typescript-m-f-d-information-design-6b0d90559116455cddc28160?utm_source=github-remote-software)<br>[Apply Directly](https://id1.jobs.personio.com/job/2913175) |
-| **Lead Engineer - IAM Lifecycle Management**<br>Gsk<br>Azure DevOps, YAML, TypeScript, Next.js | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/lead-engineer-iam-lifecycle-management-gsk-6b0d42e6b5e9b00c4e9608bd?utm_source=github-remote-software)<br>[Apply Directly](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Lead-Engineer---IAM-Lifecycle-Management_449973) |
+| **Lead Engineer - IAM Lifecycle Management**<br>Gsk<br>Azure DevOps, YAML, TypeScript, Next.js | India | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/lead-engineer-iam-lifecycle-management-gsk-6b0d42e6b5e9b00c4e9608bd?utm_source=github-remote-software)<br>[Apply Directly](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Lead-Engineer---IAM-Lifecycle-Management_449973) |
 | **Software Engineer - Intermediate - MARFORRES**<br>Nemean Solutions<br>.NET, C#, SQL, Python | US | $95K–$120K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intermediate-marforres-nemean-solutions-llc-6b0dd10d9116455cddc4331e?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697061) |
 | **Senior Software Engineer**<br>Fleetworthy<br>.NET, Python, React, TypeScript | Canada | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-fleetworthy-6b0d9dff9116455cddc2e70b?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/bestpass/jobs/4732300006) |
 | **AI Software Developer**<br>Global Dimensions<br>Python, TypeScript, React, Authentication | US | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/ai-software-developer-global-dimensions-llc-6b0e1cc59116455cddc6493d?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/globaldimensionsllc/jobs/4526404009) |
@@ -34,7 +34,7 @@ Remote Full Stack jobs, with the countries each one hires in.
 
 [← Previous](fullstack.md) · Page 2 of 2
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

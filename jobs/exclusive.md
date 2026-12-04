@@ -4,7 +4,7 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-192 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+192 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -55,8 +55,8 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Apex, Data Cloud)**<br>Salesforce, Apex, SOQL, Visualforce | India | — | today | [View Job](https://jobs.codemind.site/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-apex-data-6b11b0782ecacd37dc60e209?utm_source=github-remote-software) |
 | **Senior Android Engineer**<br>Android, Kotlin, Test Automation, Git | Netherlands | €90k/yr | today | [View Job](https://jobs.codemind.site/jobs/senior-android-engineer-6b11991e2ecacd37dc6018cb?utm_source=github-remote-software) |
 | **Lead Engineer - Salesforce Commerce Cloud Developer**<br>JavaScript, HTML, CSS, jQuery | India | ₹2400k–2800k | today | [View Job](https://jobs.codemind.site/jobs/lead-engineer-salesforce-commerce-cloud-developer-6b11406b69994ef3890987fa?utm_source=github-remote-software) |
-| **Lead Engineer - (Salesforce LWR &amp; LWC)**<br>JavaScript, HTML, CSS, Apex | India | ₹1600k–2000k | today | [View Job](https://jobs.codemind.site/jobs/lead-engineer-salesforce-lwr-lwc-6b11406b69994ef38909880a?utm_source=github-remote-software) |
-| **Lead Engineer - (LWR &amp; Experience Cloud)**<br>Salesforce, JavaScript, HTML, CSS | India | ₹2200k–2600k | today | [View Job](https://jobs.codemind.site/jobs/lead-engineer-lwr-experience-cloud-6b11406b69994ef389098804?utm_source=github-remote-software) |
+| **Lead Engineer - (Salesforce LWR &amp; LWC)**<br>JavaScript, HTML, CSS, Apex | India | ₹1600k–2000k | 1d | [View Job](https://jobs.codemind.site/jobs/lead-engineer-salesforce-lwr-lwc-6b11406b69994ef38909880a?utm_source=github-remote-software) |
+| **Lead Engineer - (LWR &amp; Experience Cloud)**<br>Salesforce, JavaScript, HTML, CSS | India | ₹2200k–2600k | 1d | [View Job](https://jobs.codemind.site/jobs/lead-engineer-lwr-experience-cloud-6b11406b69994ef389098804?utm_source=github-remote-software) |
 | **Senior Fullstack Mobile Engineer**<br>React Native, React, TypeScript, JavaScript | Portugal | €6k–6k/mo | 1d | [View Job](https://jobs.codemind.site/jobs/senior-fullstack-mobile-engineer-6b11615e2ecacd37dc5e8cc6?utm_source=github-remote-software) |
 | **Back End Developer test**<br>Python, Node.js, SQL, MongoDB | Germany | — | 1d | [View Job](https://jobs.codemind.site/jobs/back-end-developer-test-6b11834a2ecacd37dc5f664e?utm_source=github-remote-software) |
 | **Applied AI Engineer, Programs**<br>JavaScript, TypeScript, Authentication, Claude | US | $88K–$102K | 1d | [View Job](https://jobs.codemind.site/jobs/applied-ai-engineer-programs-6b126ed42ecacd37dc65d1b3?utm_source=github-remote-software) |
@@ -111,7 +111,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 
 Page 1 of 2 · [Next →](exclusive-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

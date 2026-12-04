@@ -4,7 +4,7 @@
 
 Remote Mobile jobs, with the countries each one hires in.
 
-26 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+26 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -32,10 +32,10 @@ Remote Mobile jobs, with the countries each one hires in.
 | **Staff Software Engineer, iOS**<br>Flex<br>Swift, SwiftUI, Claude Code, Figma | US | $185K–$250K | 3d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-ios-flex-6b0f279d254fdccafc5107b5?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/Flex/5f7b6f19-cc43-4b40-af8e-59ae36c2be04/apply) |
 | **Senior Software Developer Engineer**<br>Dexcom<br>Rails, GraphQL, PostgreSQL, Redis | US | $106K–$176K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-engineer-dexcom-6b0f1f3b254fdccafc50b8ca?utm_source=github-remote-software)<br>[Apply Directly](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/Senior-Software-Developer-Engineer_JR122089-1?src=Eightfold) |
 | **Senior Android Engineer**<br>Ialmme<br>Kotlin, Ktor, Android, MVVM | Ukraine | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-android-engineer-ialmme-6b0da64f9116455cddc32420?utm_source=github-remote-software)<br>[Apply Directly](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ciklum-career/job/5241) |
-| **Mobile Developer - Flutter**<br>Celnor<br>Flutter, Dart, Python, Firebase | United Kingdom | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-flutter-celnor-6b0d48629116455cddc07734?utm_source=github-remote-software)<br>[Apply Directly](https://careers.celnor.com/en/postings/17131f51-05ca-4adb-a429-881117506572) |
+| **Mobile Developer - Flutter**<br>Celnor<br>Flutter, Dart, Python, Firebase | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-flutter-celnor-6b0d48629116455cddc07734?utm_source=github-remote-software)<br>[Apply Directly](https://careers.celnor.com/en/postings/17131f51-05ca-4adb-a429-881117506572) |
 | **Software Engineer II (Mobile)**<br>frete.com<br>Kotlin, MVVM, Design Patterns, Firebase | Brazil | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-mobile-frete-com-6b0db64c9116455cddc386d1?utm_source=github-remote-software)<br>[Apply Directly](https://frete.inhire.app/vagas/bb74cad6-02ee-456a-84b0-d37fce7686ab) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Mid-level remote jobs, with the countries each one hires in.
 
-47 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+46 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -54,9 +54,8 @@ Mid-level remote jobs, with the countries each one hires in.
 | **Production Service Engineer II**<br>Akamai<br>Linux, Unix, Python, Bash | US | $78K–$140K | 4d | [Details & Match](https://jobs.codemind.site/jobs/production-service-engineer-ii-akamai-6b0ce25ba824a49caf403399?utm_source=github-remote-software)<br>[Apply Directly](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4615) |
 | **Mid-Level Software Engineer (L2-L3)**<br>Clera<br>TypeScript, Python, Node.js, NestJS | US | $140K–$160K | 6d | [Details & Match](https://jobs.codemind.site/jobs/mid-level-software-engineer-l2-l3-clera-6b0a069c0684d913eb725e03?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/Clera/bc92529c-ca1b-4fbb-b6c4-4e6ca7a8f540/application) |
 | **Desenvolvedor Backend .NET Pleno**<br>FCamara<br>.NET, C#, MySQL, PostgreSQL | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-backend-net-pleno-fcamara-6b0d6dc69116455cddc17577?utm_source=github-remote-software)<br>[Apply Directly](https://fcamara.gupy.io/jobs/12953218) |
-| **Software Development Engineer in Test II**<br>Akamai<br>Python, pytest, Git, Agile | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-in-test-ii-akamai-6b09520d3550e108c4867d84?utm_source=github-remote-software)<br>[Apply Directly](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4626) |
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

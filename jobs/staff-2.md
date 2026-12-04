@@ -4,7 +4,7 @@
 
 Staff & Principal remote jobs, with the countries each one hires in.
 
-143 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+143 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -36,7 +36,7 @@ Staff & Principal remote jobs, with the countries each one hires in.
 | **Lead Software Developer**<br>Abcfinancial<br>Go, React, TypeScript, REST | Poland | PLN 300k–330k | 3d | [Details & Match](https://jobs.codemind.site/jobs/lead-software-developer-abcfinancial-6b0ddc5e9116455cddc48e92?utm_source=github-remote-software)<br>[Apply Directly](https://abcfinancial.wd5.myworkdayjobs.com/ABCFinancialServices/job/Poland/Lead-Software-Developer_REQ-1670) |
 | **Principal Architect, NVIDIA Infrastructure**<br>Presidio | US | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/principal-architect-nvidia-infrastructure-presidio-6b0d89ea9116455cddc24a96?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.ultipro.com/PRE1019PRSD/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/OpportunityDetail?opportunityId=4adb1584-361c-453a-ad9c-cd19a306939b) |
 | **Principal Engineer – Internationalisation Programme (Go, Kubernetes, Kafka, Cassandra, Postgres)**<br>xDesign<br>Go, Kubernetes, Kafka, Cassandra | Bulgaria, Kosovo | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-internationalisation-programme-go-kubernetes-kafka-cassandra-6b0db2419116455cddc368af?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/xdesign/jobs/5053818101) |
-| **Lead Engineer - IAM Lifecycle Management**<br>Gsk<br>Azure DevOps, YAML, TypeScript, Next.js | India | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/lead-engineer-iam-lifecycle-management-gsk-6b0d42e6b5e9b00c4e9608bd?utm_source=github-remote-software)<br>[Apply Directly](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Lead-Engineer---IAM-Lifecycle-Management_449973) |
+| **Lead Engineer - IAM Lifecycle Management**<br>Gsk<br>Azure DevOps, YAML, TypeScript, Next.js | India | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/lead-engineer-iam-lifecycle-management-gsk-6b0d42e6b5e9b00c4e9608bd?utm_source=github-remote-software)<br>[Apply Directly](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Lead-Engineer---IAM-Lifecycle-Management_449973) |
 | **Principal Data Platform Engineer - SC cleared**<br>Aker Systems<br>Java, Kafka, Kinesis, Spark | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/principal-data-platform-engineer-sc-cleared-aker-systems-6b0d4f169116455cddc093f5?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/akersystems/jobs/5032144101) |
 | **Lead Software Engineer (Active SC)**<br>Aker Systems<br>Java, Spring, Kafka, PostgreSQL | United Kingdom | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/lead-software-engineer-active-sc-aker-systems-6b0d4f169116455cddc093ef?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/akersystems/jobs/5049689101) |
 | **Staff Software Engineer in Test**<br>Natera<br>Java, Python, Go, Playwright | US | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-in-test-natera-6b0e2dd19116455cddc6a567?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/natera/jobs/6272206004) |
@@ -54,7 +54,7 @@ Staff & Principal remote jobs, with the countries each one hires in.
 
 [← Previous](staff.md) · Page 2 of 2
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

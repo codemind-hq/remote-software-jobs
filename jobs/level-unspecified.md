@@ -4,7 +4,7 @@
 
 Remote jobs whose posting states no level, with the countries each one hires in.
 
-323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+323 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -98,7 +98,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 | **Technical Systems Developer**<br>Clipboard<br>Python, AWS, React, TypeScript | South America, APAC | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/technical-systems-developer-clipboard-6b1018651d3937a233ee0eec?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/clipboard/830141c0-a405-4942-80b3-21a240704dcb/application) |
 | **Security Engineer - T Cloud Public**<br>Deutsche Telekom<br>Linux, OpenStack | Hungary | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/security-engineer-t-cloud-public-deutsche-telekom-6b1001a11d3937a233ed41b3?utm_source=github-remote-software)<br>[Apply Directly](https://telekom-growthhub.eightfold.ai/careers/job/563465374941711) |
 | **Data Engineer – Financial Technology**<br>TRIBES.<br>Python, SQL, Azure, Data Pipelines | Lithuania | €5k/mo | 1d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-financial-technology-tribes-6b1012b31d3937a233ede550?utm_source=github-remote-software)<br>[Apply Directly](https://tribes.teamtailor.com/jobs/8824791-data-engineer-financial-technology) |
-| **Applied Software Engineer, AI-Native**<br>DoiT International<br>Python, TypeScript, Node.js, Go | Indonesia | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/applied-software-engineer-ai-native-doit-international-6b1012b41d3937a233ede630?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/doitintl/jobs/8222054003) |
+| **Applied Software Engineer, AI-Native**<br>DoiT International<br>Python, TypeScript, Node.js, Go | Indonesia | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/applied-software-engineer-ai-native-doit-international-6b1012b41d3937a233ede630?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/doitintl/jobs/8222054003) |
 | **AI Engineer (REF5308Q)**<br>Deutsche Telekom<br>Python, Bash, Terraform, CI/CD | Hungary | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-ref5308q-deutsche-telekom-6b1001a11d3937a233ed41bf?utm_source=github-remote-software)<br>[Apply Directly](https://telekom-growthhub.eightfold.ai/careers/job/563465374940970) |
 | **Mobile Applications Developer (Java)**<br>Version 1<br>Angular, Ionic, TypeScript, Java | Ireland | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/mobile-applications-developer-java-version-1-6b0ff6eb1d3937a233ece2fe?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Version1/744000164747590-mobile-applications-developer-java-?oga=true) |
 | **Dynamics 365 Software Developer**<br>SAIC<br>Power Platform, C#, JavaScript, Dataverse | US | $120K–$160K | 2d | [Details & Match](https://jobs.codemind.site/jobs/dynamics-365-software-developer-saic-6b105af369994ef3890371f9?utm_source=github-remote-software)<br>[Apply Directly](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619636) |
@@ -111,7 +111,7 @@ Remote jobs whose posting states no level, with the countries each one hires in.
 
 Page 1 of 4 · [Next →](level-unspecified-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Remote Full Stack jobs, with the countries each one hires in.
 
-123 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+123 jobs from the last 7 days, newest first. Updated 2026-12-04 09:48 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -42,8 +42,8 @@ Remote Full Stack jobs, with the countries each one hires in.
 | **Associate Principal Engineer, AI Architect**<br>Nagarro<br>Python, FastAPI, Node.js, React | India | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/associate-principal-engineer-ai-architect-nagarro-6b1011ee1d3937a233eddac6?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Nagarro1/744000164773629-associate-principal-engineer-ai-architect?oga=true) |
 | **Technical Systems Developer**<br>Clipboard<br>Python, AWS, React, TypeScript | South America, APAC | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/technical-systems-developer-clipboard-6b1018651d3937a233ee0eec?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/clipboard/830141c0-a405-4942-80b3-21a240704dcb/application) |
 | **Principal Engineer - iGaming**<br>xDesign<br>Distributed Systems, API, Data Pipelines, Infrastructure as Code | United Kingdom | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-igaming-xdesign-6b101c991d3937a233ee2778?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/xdesign/jobs/4953870101) |
-| **Applied Software Engineer, AI-Native**<br>DoiT International<br>Python, TypeScript, Node.js, Go | Indonesia | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/applied-software-engineer-ai-native-doit-international-6b1012b41d3937a233ede630?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/doitintl/jobs/8222054003) |
-| **Engenheiro(a) Fullstack Java &amp; Angular Júnior**<br>Experian<br>Java, Spring, Angular, TypeScript | Brazil | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-fullstack-java-angular-junior-experian-6b0ff7391d3937a233ed0656?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-?oga=true) |
+| **Applied Software Engineer, AI-Native**<br>DoiT International<br>Python, TypeScript, Node.js, Go | Indonesia | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/applied-software-engineer-ai-native-doit-international-6b1012b41d3937a233ede630?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/doitintl/jobs/8222054003) |
+| **Engenheiro(a) Fullstack Java &amp; Angular Júnior**<br>Experian<br>Java, Spring, Angular, TypeScript | Brazil | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-fullstack-java-angular-junior-experian-6b0ff7391d3937a233ed0656?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-?oga=true) |
 | **Senior Developer**<br>World Wide Technology<br>Node.js, Vue, JavaScript, TypeScript | US | $106K–$160K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-developer-world-wide-technology-6b115ac02ecacd37dc5e4397?utm_source=github-remote-software)<br>[Apply Directly](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001241323700) |
 | **Full Stack Developer**<br>Mercola<br>REST, AWS, Azure, GCP | US | $120K–$155K | 2d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-developer-mercola-6b104de869994ef389031b61?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/mercola/CANDIDATEPORTAL/jobs/617/apply) |
 | **Senior Software Engineer**<br>DataGrail<br>Rails, React, TypeScript, PostgreSQL | US | $175K–$205K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-datagrail-6b107fde69994ef389049733?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/datagrail/jobs/8220120003) |
@@ -111,7 +111,7 @@ Remote Full Stack jobs, with the countries each one hires in.
 
 Page 1 of 2 · [Next →](fullstack-2.md)
 
-**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 26,799 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
