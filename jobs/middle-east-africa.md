@@ -1,0 +1,44 @@
+# Remote software jobs open to the Middle East and Africa
+
+[← All jobs](../README.md)
+
+Remote jobs whose posting names Middle East & Africa or a region it is part of. 27 more are [open worldwide](worldwide.md).
+
+18 jobs from the last 7 days, newest first. Updated 2026-12-04 09:29 UTC.
+
+| Job | Location | Salary | Posted | Links |
+|:--|:--|:--|:--:|:--|
+| **Software Engineer - Technical Document Reviewer**<br>Gramian Consulting Group | Poland, Brazil, Nigeria +15 | $240–$280/hr | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-technical-document-reviewer-gramian-consulting-group-6b1162392ecacd37dc5e96dd?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/gramian/j/14EDB3B41E) |
+| **SAP Developer (Plant Maintenance)**<br>B3 Consulting Poland<br>ABAP, Jira | Europe, EMEA, Poland | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/sap-developer-plant-maintenance-b3-consulting-poland-6b1133b169994ef389093efb?utm_source=github-remote-software)<br>[Apply Directly](https://b3consultingpoland.teamtailor.com/jobs/8834649-sap-developer-plant-maintenance) |
+| **Senior Full Stack Engineer**<br>Alpaca<br>TypeScript, React, Go, HTML | EMEA | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-engineer-alpaca-6b10701a69994ef389041bfc?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/alpaca/jobs/6277564004) |
+| **Senior Software Engineer, Security**<br>Wikimedia Foundation<br>PHP, JavaScript | Anywhere | $117K–$171K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-security-wikimedia-foundation-6b107fde69994ef389049751?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/wikimedia/jobs/8432041) |
+| **CyberArk Engineer (contract)**<br>SysGroup<br>Cyberark, Entra ID, ISO 27001, EDR | Europe, EMEA, United Kingdom | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/cyberark-engineer-contract-sysgroup-6b1185ce2ecacd37dc5f7ac1?utm_source=github-remote-software)<br>[Apply Directly](https://sysgroup.zohorecruit.eu/jobs/Careers/31204000006205001/cyberark-engineer-contract) |
+| **Site Reliability Engineer - SWE**<br>RevenueCat<br>Python, AWS, Prometheus, OpenTelemetry | EMEA, US | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/site-reliability-engineer-swe-revenuecat-6b1054ff69994ef389034375?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6/application) |
+| **Full-Stack JavaScript Developer (AI-Native)**<br>UltaHost<br>JavaScript, TypeScript, Node.js, NestJS | Morocco | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-javascript-developer-ai-native-ultahost-6b10366769994ef3890276d0?utm_source=github-remote-software)<br>[Apply Directly](https://ultahost.keka.com/careers/jobdetails/9059) |
+| **Intermediate Software Developer - KLPTK**<br>Valsoft<br>Java, Spring, SQL, Oracle | Lebanon | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/intermediate-software-developer-klptk-valsoft-corporation-6b0f17b1254fdccafc5082b6?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/valsoft-corp/j/2B29477949) |
+| **Automation Engineer (Backend Testing)**<br>Morphisec<br>Java, Python, TestNG, pytest | US, Israel | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/automation-engineer-backend-testing-morphisec-6b0f1589254fdccafc5075b2?utm_source=github-remote-software)<br>[Apply Directly](https://www.morphisec.com/careers) |
+| **Integration Engineer**<br>Wirex<br>REST, JSON, Webhooks, Postman | Europe, EMEA, United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/integration-engineer-wirex-6b0e9d84254fdccafc4c9c59?utm_source=github-remote-software)<br>[Apply Directly](https://wirex.bamboohr.com/careers/198) |
+| **Senior Full Stack Software Engineer**<br>Houzz<br>Node.js, React, GraphQL, Microservices | Israel | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-software-engineer-houzz-6b0ef625254fdccafc4f7f1e?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/houzz/4536b041-dd3b-49af-8ee2-b6cde9a63d2a/apply) |
+| **Senior Backend Engineer III (.NET)**<br>M-KOPA<br>C#, .NET, Azure, Kubernetes | United Kingdom, Kenya | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-backend-engineer-iii-net-m-kopa-6b0ea7f5254fdccafc4d004f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/M-KOPA/1fba00e8-12b8-4e15-a840-c9f596263eb3/application) |
+| **Automation Engineer**<br>Huzzle<br>REST, Webhooks, JSON | South Africa, Colombia, United Kingdom +4 | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/automation-engineer-huzzle-6b0d83019116455cddc2176e?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/huzzle/j/05C75938CC) |
+| **Rust Software Engineer - Ground Control &amp; Robotics**<br>Gramian Consulting Group<br>Rust, Networking, Multithreading, Linux | Egypt, Romania, Serbia +3 | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/rust-software-engineer-ground-control-robotics-gramian-consulting-group-6b0aec9cfec10f6a43347d22?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/gramian/j/92E6A267A9) |
+| **Lead Platform Engineer – OpenStack**<br>Interval Group<br>OpenStack, Linux, Ubuntu, Ansible | Europe, EMEA, Ireland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-platform-engineer-openstack-interval-group-6b09e8550684d913eb6fbd8b?utm_source=github-remote-software)<br>[Apply Directly](https://intervalgroup.zohorecruit.eu/jobs/Careers/37793000010395660/lead-platform-engineer-openstack-m-w-d-festanstellung) |
+| **Senior Application Security Engineer**<br>RevenueCat | EMEA, US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-application-security-engineer-revenuecat-6b09de100684d913eb6e8014?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61/application) |
+| **NOC Engineer**<br>Consensys<br>AWS, Azure, Blockchain, Ethereum | EMEA | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/noc-engineer-consensys-6b09854f3550e108c48babf3?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/consensys/jobs/8401718) |
+| **Full Stack Software Engineer - Mapping**<br>Zipline<br>Rust, Python, React, Regulatory Compliance | South Africa, Africa | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-mapping-zipline-6b0981ab3550e108c48b6709?utm_source=github-remote-software)<br>[Apply Directly](https://www.zipline.com/open-roles/8218312003?gh_jid=8218312003) |
+
+**[Browse All 26,810 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+
+---
+
+## Data methodology
+
+- **Source:** software engineering jobs read from employers' own career sites and applicant tracking systems, posted in the last 7 days. Job boards and aggregators are not used.
+- **Checks:** a real employer, a software role, and remote with the countries or regions it hires in named by the posting. A job with no named place is left out rather than assumed to be open worldwide; *Anywhere* means a first-hand source says it hires worldwide and the posting asks for no residence or security clearance. A job open to a region is shown under each country page that region covers. Internships and new-grad roles are not included.
+- **Selection:** this repo publishes up to 60% of the eligible jobs; the rest are on [CodeMind](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software). A job is in or out by a fixed hash of its id, the same on every update and in every CodeMind repo, so the selection does not rotate and spreads evenly over fields, levels, work types and employers. Exclusive Jobs follow the same selection and are listed without their employer. The complete set is on CodeMind and through the [Developer API](https://jobs.codemind.site/developers?utm_source=github-remote-software).
+- **Salary:** shown as the posting states it (a yearly range, an hourly or monthly rate). The statistics use yearly US-dollar ranges only, at the middle of each range.
+- **Updates:** rebuilt twice a day. A job that closes, or is older than 7 days, leaves at the next update.
+
+*Apply Directly* opens the employer's own posting. *Details & Match* opens the job on [CodeMind Jobs](https://jobs.codemind.site/?utm_source=github-remote-software), which shows how well your resume matches it.
+
+[← All jobs](../README.md) · [Report a job](https://github.com/codemind-hq/remote-software-jobs/issues/new?template=report-a-job.md)
