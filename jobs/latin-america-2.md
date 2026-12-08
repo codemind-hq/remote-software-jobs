@@ -2,20 +2,17 @@
 
 [← All jobs](../README.md) · [← Previous](latin-america.md) · Page 2 of 2
 
-Remote jobs whose posting names Latin America or a region it is part of. 25 more are [open worldwide](worldwide.md).
+Remote jobs whose posting names Latin America or a region it is part of. 24 more are [open worldwide](worldwide.md).
 
-104 jobs from the last 7 days, newest first. Updated 2026-12-08 00:00 UTC.
+101 jobs from the last 7 days, newest first. Updated 2026-12-08 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Full stack engineer**<br>pasito<br>TypeScript, Next.js, Node.js, API | Argentina | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-engineer-pasito-6b0ff6c71d3937a233ecd982?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/pasito/f25d070d-747f-4be9-8f6b-2141619b46f2/application) |
-| **Security Automation &amp; AI Engineer**<br>Bold<br>Python, API, Event Driven Architecture, Serverless | Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/security-automation-ai-engineer-bold-6b0f31ac254fdccafc516a8c?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.bold.co/o/security-automation-ai-engineer/c/new) |
-| **Senior Fullstack Engineer (React + Java/Golang/Kotlin)**<br>Bridgenext<br>React, Next.js, Java, Kotlin | Argentina | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-fullstack-engineer-react-java-golang-kotlin-bridgenext-6b0f1008254fdccafc504e19?utm_source=github-remote-software)<br>[Apply Directly](https://argcareers-bridgenext.icims.com/jobs/11579/senior-fullstack-engineer-%28react-%2b-java-golang-kotlin%29/job) |
-| **QA Engineer (Automation/Manual Testing)**<br>Bridgenext<br>Test Automation, Selenium, JavaScript, Node.js | Argentina | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-automation-manual-testing-bridgenext-6b0f1008254fdccafc504e20?utm_source=github-remote-software)<br>[Apply Directly](https://argcareers-bridgenext.icims.com/jobs/11543/qa-engineer-%28automation-manual-testing%29/job) |
+| **Desenvolvedor Backend Sênior**<br>Cobli<br>Kotlin, Spring, Java, Scala | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-backend-senior-cobli-6b12c101a4f326aad4f5da67?utm_source=github-remote-software)<br>[Apply Directly](https://cobli.inhire.app/vagas/bc54a26f-905b-47ba-b39d-c71e91a68591) |
 
 [← Previous](latin-america.md) · Page 2 of 2
 
-**[Browse All 25,027 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,044 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
