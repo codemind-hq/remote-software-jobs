@@ -4,15 +4,15 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-07 13:50 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-08 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Software Engineer, AI Code Evaluation (Contract)**<br>True Talent Solutions Partners<br>Python, TypeScript, Java, Go | Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, the Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, the United Kingdom, or the United States | $100/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ai-code-evaluation-contract-true-talent-solutions-partners-6b139ae38fca2b4b18bab1ae?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/true-talent-solutions-partners/2036d2c9-5dca-411f-926d-02ab99e5d6d4/application) |
-| **Data Infrastructure Engineer II**<br>LB Foster<br>Azure, Power BI, Microsoft Fabric, SQL | UK | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/data-infrastructure-engineer-ii-lb-foster-6b1322e0a4f326aad4f87053?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.ultipro.com/LBF1000LBFC/JobBoard/6abb5bbf-0835-4248-89f6-e1dc1ac46bff/OpportunityDetail?opportunityId=b08a8c36-f601-45c1-b9c8-5347396ae332) |
+| **Data Infrastructure Engineer II**<br>LB Foster<br>Azure, Power BI, Microsoft Fabric, SQL | UK | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/data-infrastructure-engineer-ii-lb-foster-6b1322e0a4f326aad4f87053?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.ultipro.com/LBF1000LBFC/JobBoard/6abb5bbf-0835-4248-89f6-e1dc1ac46bff/OpportunityDetail?opportunityId=b08a8c36-f601-45c1-b9c8-5347396ae332) |
 | **Lead Security Engineer**<br>Future<br>AWS, CloudFormation, ECS, Lambda | continental US | $200K–$250K | 3d | [Details & Match](https://jobs.codemind.site/jobs/lead-security-engineer-future-6b12a0817f4c9eb9c89d3e84?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/future/jobs/4760737005) |
 
-**[Browse All 24,847 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,027 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
