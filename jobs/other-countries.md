@@ -4,17 +4,17 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-5 jobs from the last 7 days, newest first. Updated 2026-12-09 00:00 UTC.
+5 jobs from the last 7 days, newest first. Updated 2026-12-09 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Senior Software Engineer, AWS – Scrum Team Lead, Amazon Connect**<br>Nava<br>AWS, Analytics, Test Automation, DynamoDB | one of the states listed | $136K–$144K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-aws-scrum-team-lead-amazon-connect-nava-6b1868e401da7354e1796e45?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/navapbc/jobs/4541057009) |
 | **Senior Software and Security Engineer – Scrum Team Lead**<br>Nava<br>Cloud Security, Secure Coding, AWS, IAM | one of the following states: Alabama, Arizona, California, Colorado, Connecticut, DC, Delaware, Florida, Georgia, Illinois, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nevada, North Carolina, New Jersey, New York, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Texas, Tennessee, Utah, Virginia, Washington, Wisconsin | $136K–$144K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-and-security-engineer-scrum-team-lead-nava-6b1868e501da7354e1796e7d?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/navapbc/jobs/4540947009) |
-| **Software Engineer, AI Code Evaluation (Contract)**<br>True Talent Solutions Partners<br>Python, TypeScript, Java, Go | Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, the Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, the United Kingdom, or the United States | $100/hr | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ai-code-evaluation-contract-true-talent-solutions-partners-6b139ae38fca2b4b18bab1ae?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/true-talent-solutions-partners/2036d2c9-5dca-411f-926d-02ab99e5d6d4/application) |
+| **Software Engineer, AI Code Evaluation (Contract)**<br>True Talent Solutions Partners<br>Python, TypeScript, Java, Go | Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, the Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, the United Kingdom, or the United States | $100/hr | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ai-code-evaluation-contract-true-talent-solutions-partners-6b139ae38fca2b4b18bab1ae?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/true-talent-solutions-partners/2036d2c9-5dca-411f-926d-02ab99e5d6d4/application) |
 | **Data Infrastructure Engineer II**<br>LB Foster<br>Azure, Power BI, Microsoft Fabric, SQL | UK | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/data-infrastructure-engineer-ii-lb-foster-6b1322e0a4f326aad4f87053?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.ultipro.com/LBF1000LBFC/JobBoard/6abb5bbf-0835-4248-89f6-e1dc1ac46bff/OpportunityDetail?opportunityId=b08a8c36-f601-45c1-b9c8-5347396ae332) |
-| **Lead Security Engineer**<br>Future<br>AWS, CloudFormation, ECS, Lambda | continental US | $200K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/lead-security-engineer-future-6b12a0817f4c9eb9c89d3e84?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/future/jobs/4760737005) |
+| **Lead Security Engineer**<br>Future<br>AWS, CloudFormation, ECS, Lambda | continental US | $200K–$250K | 5d | [Details & Match](https://jobs.codemind.site/jobs/lead-security-engineer-future-6b12a0817f4c9eb9c89d3e84?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/future/jobs/4760737005) |
 
-**[Browse All 25,255 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,114 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
