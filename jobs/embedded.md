@@ -4,16 +4,15 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-4 jobs from the last 7 days, newest first. Updated 2026-12-09 12:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-10 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Open - Software Engineer II**<br>RFA Engineering<br>C, C++, Python, Embedded Software | US | $130K | 1d | [Details & Match](https://jobs.codemind.site/jobs/open-software-engineer-ii-rfa-engineering-6b16c377298faf01d3c02702?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=0a39fbda-e3e7-46f9-854b-f7f557443514) |
+| **Open - Software Engineer II**<br>RFA Engineering<br>C, C++, Python, Embedded Software | US | $130K | 2d | [Details & Match](https://jobs.codemind.site/jobs/open-software-engineer-ii-rfa-engineering-6b16c377298faf01d3c02702?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=0a39fbda-e3e7-46f9-854b-f7f557443514) |
 | **Senior Software Engineer – Transmission**<br>General Motors<br>Agile, C, C++, GitHub | US | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-transmission-general-motors-6b171087298faf01d3c2c6e3?utm_source=github-remote-software)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Senior-Software-Engineer---Transmission_JR-202625443) |
-| **Staff Software Engineer, Remote Assistance, Autonomy**<br>Rivian<br>C++ | US | $228K–$285K | 4d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-remote-assistance-autonomy-rivian-6b1370e58fca2b4b18b995b2?utm_source=github-remote-software)<br>[Apply Directly](https://careers.rivian.com/jobs/39253?lang=en-us) |
-| **Principal Firmware Engineer - Data Center Server Management**<br>NVIDIA<br>C++, Python, Git, Jira | US | $285K–$546K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-firmware-engineer-data-center-server-management-nvidia-6b10737169994ef38904310a?utm_source=github-remote-software)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Platform-Software-Engineer---Data-Center-Server-Management_JR1978573) |
+| **Staff Software Engineer, Remote Assistance, Autonomy**<br>Rivian<br>C++ | US | $228K–$285K | 5d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-remote-assistance-autonomy-rivian-6b1370e58fca2b4b18b995b2?utm_source=github-remote-software)<br>[Apply Directly](https://careers.rivian.com/jobs/39253?lang=en-us) |
 
-**[Browse All 25,114 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,328 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
