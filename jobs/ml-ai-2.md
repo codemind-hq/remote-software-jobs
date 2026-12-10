@@ -1,18 +1,18 @@
-# Remote software jobs open to Latin America
+# Remote ML / AI jobs
 
-[← All jobs](../README.md) · [← Previous](latin-america.md) · Page 2 of 2
+[← All jobs](../README.md) · [← Previous](ml-ai.md) · Page 2 of 2
 
-Remote jobs whose posting names Latin America or a region it is part of. 21 more are [open worldwide](worldwide.md).
+Remote ML / AI jobs, with the countries each one hires in.
 
-101 jobs from the last 7 days, newest first. Updated 2026-12-10 00:00 UTC.
+101 jobs from the last 7 days, newest first. Updated 2026-12-10 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Front-end Engineer \| Talent Marketplace**<br>Lago<br>HTML, CSS, JavaScript, TypeScript | Philippines, Colombia, Brazil +3 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-talent-marketplace-lago-6b11118a69994ef389087299?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/lago-1/j/E3D6575AF7) |
+| **Principal Engineer, Applied AI &amp; Data**<br>Proximity Works<br>Data Ingestion, RAG, Observability, Embeddings | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-applied-ai-data-proximity-works-6b1162392ecacd37dc5e96b4?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/prox-works/j/DDA7253EAF) |
 
-[← Previous](latin-america.md) · Page 2 of 2
+[← Previous](ml-ai.md) · Page 2 of 2
 
-**[Browse All 25,328 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,344 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
