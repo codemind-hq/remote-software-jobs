@@ -4,15 +4,18 @@
 
 Remote ML / AI jobs, with the countries each one hires in.
 
-101 jobs from the last 7 days, newest first. Updated 2026-12-10 12:00 UTC.
+104 jobs from the last 7 days, newest first. Updated 2026-12-11 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Principal Engineer, Applied AI &amp; Data**<br>Proximity Works<br>Data Ingestion, RAG, Observability, Embeddings | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-applied-ai-data-proximity-works-6b1162392ecacd37dc5e96b4?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/prox-works/j/DDA7253EAF) |
+| **Sr. AI/ML Engineer - Shared Services Automation**<br>Mayo Clinic<br>AI, Machine Learning, Data Engineering, Data Science | US | $141K–$205K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-ai-ml-engineer-shared-services-automation-remote-mayo-clinic-6b1360a28fca2b4b18b93211?utm_source=github-remote-software)<br>[Apply Directly](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397176/apply/email?src=Eightfold) |
+| **AI/ML Ops Engineer**<br>CCS<br>Machine Learning, CI/CD, Python, Java | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-ml-ops-engineer-ccs-6b17133f298faf01d3c2d7c9?utm_source=github-remote-software)<br>[Apply Directly](https://careers-ccs-medical.icims.com/jobs/4489/ai-ml-ops-engineer/job) |
+| **Lead AI/ML Engineer**<br>UnitedHealth Group<br>RAG, Python, Go, Java | US | $146K–$250K | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-ai-ml-engineer-unitedhealth-group-6b137fa08fca2b4b18b9e9f2?utm_source=github-remote-software)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/eden-prairie/lead-ai-ml-engineer/34088/104194523472) |
+| **Sr. Mgr, AI/ML Engineering**<br>UnitedHealth Group<br>AWS, Lambda, DynamoDB, S3 | US | $149K–$255K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-mgr-ai-ml-engineering-unitedhealth-group-6b137fa08fca2b4b18b9e9f8?utm_source=github-remote-software)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/schaumburg/sr-mgr-ai-ml-engineering/34088/104194522448) |
 
 [← Previous](ml-ai.md) · Page 2 of 2
 
-**[Browse All 25,344 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,443 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
