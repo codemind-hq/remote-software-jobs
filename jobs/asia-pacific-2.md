@@ -2,21 +2,23 @@
 
 [← All jobs](../README.md) · [← Previous](asia-pacific.md) · Page 2 of 2
 
-Remote jobs whose posting names Asia-Pacific or a region it is part of. 19 more are [open worldwide](worldwide.md).
+Remote jobs whose posting names Asia-Pacific or a region it is part of. 21 more are [open worldwide](worldwide.md).
 
-105 jobs from the last 7 days, newest first. Updated 2026-12-11 00:00 UTC.
+107 jobs from the last 7 days, newest first. Updated 2026-12-11 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Full Stack AI Engineer (Agentic AI &amp; GenAI)**<br>Vrinda International<br>FastAPI, Python, LangGraph, AWS Bedrock | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-ai-engineer-agentic-ai-genai-vrinda-international-6b12a0b47f4c9eb9c89d3f3a?utm_source=github-remote-software)<br>[Apply Directly](https://vrinda-international.zohorecruit.in/jobs/Careers/213322000023383345/full-stack-ai-engineer-agentic-ai-genai) |
-| **Strong Middle Python Engineer (with LLM)**<br>Intellias<br>Python, LLM | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/strong-middle-python-engineer-with-llm-intellias-6b154a288fca2b4b18c46b5c?utm_source=github-remote-software)<br>[Apply Directly](https://career.intellias.com/vacancy/strong-middle-python-engineer-with-llm-31183/) |
-| **Backend Engineer**<br>Beyondsoft<br>Python, SQL, Databricks, Data Pipelines | Vietnam | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/backend-engineer-beyondsoft-6b159d5d8fca2b4b18c64dc7?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/beyondsoft/d10ad7e6-ddea-45ab-a82c-6cd11c82f4aa/application) |
-| **Full Stack Developer**<br>BPM<br>React, TypeScript, Next.js, Node.js | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-developer-bpm-llp-6b12b8f8a4f326aad4f5921a?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/bpmcpa/381730a8-29f4-4002-baa3-404cef7c0a99/apply) |
-| **Software Engineer III**<br>Teladoc Health<br>Ruby, Rails, REST, GraphQL | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-iii-teladoc-health-6b12a4dea4f326aad4f4e5d5?utm_source=github-remote-software)<br>[Apply Directly](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/IND---Hyderabad---Remote/Software-Engineer-III_JR21359) |
+| **Senior Software Engineer**<br>Mirantis<br>TypeScript, React, Next.js, Node.js | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-mirantis-6b1368028fca2b4b18b959e1?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Mirantis/744000165340809-senior-software-engineer?oga=true) |
+| **Claude Automation AI Engineer**<br>Chabez Tech<br>Agentic AI, Python, JavaScript, API | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/claude-automation-ai-engineer-chabez-tech-6b1358818fca2b4b18b8fa80?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/ChabezTech/744000165334899-claude-automation-ai-engineer?oga=true) |
+| **Senior Software Engineer**<br>Weekday AI<br>Distributed Systems, API, Test Automation | India | ₹5000k–6000k | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-weekday-ai-6b12fe07a4f326aad4f77919?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/weekday-1/j/BA309A4730) |
+| **AI-Native Product Engineer**<br>canibuild<br>Claude Code, TypeScript, JavaScript, Python | Australia, India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-native-product-engineer-canibuild-6b14441f8fca2b4b18beb793?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/can-i-build/j/4B82072944) |
+| **Freelance Flutter Developer: Build Mobile App from Figma, API Integration and Store Launch**<br>databaum<br>Flutter, iOS, Android, Figma | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-stor-6b1443d58fca2b4b18beb192?utm_source=github-remote-software)<br>[Apply Directly](https://databaum.zohorecruit.eu/jobs/Careers/88538000000658006/freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-store-launch) |
+| **AEM Full Stack Developer**<br>TechDome<br>Java, REST, JavaScript, Python | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/aem-full-stack-developer-techdome-6b13e87a8fca2b4b18bc83e8?utm_source=github-remote-software)<br>[Apply Directly](https://techdome.keka.com/careers/jobdetails/172868) |
+| **Senior NetSuite Developer (Techno Functional)**<br>Avid<br>NetSuite, Salesforce, Concur, Workday | India, Philippines | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-netsuite-developer-techno-functional-avid-6b12ac08a4f326aad4f50f7a?utm_source=github-remote-software)<br>[Apply Directly](https://avid.wd5.myworkdayjobs.com/AVID/job/India/Senior-NetSuite-Developer--Techno-Functional-_PR00006575) |
 
 [← Previous](asia-pacific.md) · Page 2 of 2
 
-**[Browse All 25,443 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,391 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

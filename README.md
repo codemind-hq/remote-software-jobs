@@ -6,31 +6,31 @@ This repository contains a curated selection of up to 60% of recent eligible rem
 
 | Jobs | |
 |:--|--:|
-| [Remote software jobs on CodeMind](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software) | **25,443** |
-| Jobs in this repo | **919** |
+| [Remote software jobs on CodeMind](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software) | **25,391** |
+| Jobs in this repo | **892** |
 
-509 open to United States · 162 open to Europe · 107 open to Latin America · 105 open to Asia-Pacific · 191 Exclusive · 51% state a salary · Updated 2026-12-11 00:00 UTC
+490 open to United States · 153 open to Europe · 108 open to Latin America · 107 open to Asia-Pacific · 194 Exclusive · 50% state a salary · Updated 2026-12-11 12:00 UTC
 
-**[Browse All 25,443 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,391 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ⭐ **Star this repo** to keep it one click away in your GitHub stars: new jobs land twice a day, each with its skills, its salary when stated, and a link to apply on the employer's own site.
 
-**This week:** 2% open worldwide · 51% state a salary (median $150K a year) · most hiring in Backend, DevOps / SRE, Full Stack · [All statistics ↓](#hiring-statistics)
+**This week:** 2% open worldwide · 50% state a salary (median $150K a year) · most hiring in Backend, DevOps / SRE, Full Stack · [All statistics ↓](#hiring-statistics)
 
 ## Browse
 
-**Open to:** [Anywhere](jobs/worldwide.md) 19 · [United States](jobs/united-states.md) 509 · [Canada](jobs/canada.md) 55 · [United Kingdom](jobs/united-kingdom.md) 54 · [Europe](jobs/europe.md) 162 · [Latin America](jobs/latin-america.md) 107 · [Asia-Pacific](jobs/asia-pacific.md) 105 · [Middle East & Africa](jobs/middle-east-africa.md) 22 · [Other countries](jobs/other-countries.md) 6  
-**Level:** [Junior](jobs/junior.md) 25 · [Mid-level](jobs/mid-level.md) 55 · [Senior](jobs/senior.md) 388 · [Staff & Principal](jobs/staff.md) 150 · [Unspecified](jobs/level-unspecified.md) 301  
-**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 191
+**Open to:** [Anywhere](jobs/worldwide.md) 21 · [United States](jobs/united-states.md) 490 · [Canada](jobs/canada.md) 52 · [United Kingdom](jobs/united-kingdom.md) 51 · [Europe](jobs/europe.md) 153 · [Latin America](jobs/latin-america.md) 108 · [Asia-Pacific](jobs/asia-pacific.md) 107 · [Middle East & Africa](jobs/middle-east-africa.md) 22 · [Other countries](jobs/other-countries.md) 6  
+**Level:** [Junior](jobs/junior.md) 24 · [Mid-level](jobs/mid-level.md) 51 · [Senior](jobs/senior.md) 382 · [Staff & Principal](jobs/staff.md) 144 · [Unspecified](jobs/level-unspecified.md) 291  
+**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 194
 
 | Field | Jobs | Field | Jobs |
 |:--|--:|:--|--:|
-| [Backend](jobs/backend.md) | 187 | [Full Stack](jobs/fullstack.md) | 138 |
-| [Frontend](jobs/frontend.md) | 34 | [Mobile](jobs/mobile.md) | 32 |
-| [Data Engineering](jobs/data.md) | 91 | [ML / AI](jobs/ml-ai.md) | 104 |
-| [DevOps / SRE](jobs/devops.md) | 160 | [Security](jobs/security.md) | 82 |
-| [QA / Test](jobs/qa.md) | 44 | [Embedded](jobs/embedded.md) | 3 |
-| [Software Engineer](jobs/software.md) | 44 |  |  |
+| [Backend](jobs/backend.md) | 186 | [Full Stack](jobs/fullstack.md) | 132 |
+| [Frontend](jobs/frontend.md) | 32 | [Mobile](jobs/mobile.md) | 32 |
+| [Data Engineering](jobs/data.md) | 93 | [ML / AI](jobs/ml-ai.md) | 102 |
+| [DevOps / SRE](jobs/devops.md) | 153 | [Security](jobs/security.md) | 77 |
+| [QA / Test](jobs/qa.md) | 41 | [Embedded](jobs/embedded.md) | 3 |
+| [Software Engineer](jobs/software.md) | 41 |  |  |
 
 ## Related Job Boards
 
@@ -40,26 +40,37 @@ This repository contains a curated selection of up to 60% of recent eligible rem
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Engineer Software**<br>Empower<br>Java, SQL, J2EE, React | India | — | today | [Details & Match](https://jobs.codemind.site/jobs/engineer-software-empower-6b1bb35d1cdec84d007b809c?utm_source=github-remote-software)<br>[Apply Directly](https://empower.wd12.myworkdayjobs.com/empower/job/KA-Bangalore/Engineer-Software_R0060957-1) |
+| **VTAM Mainframe Engineer**<br>Truist<br>TCP/IP, Automation, Cloud | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/vtam-mainframe-engineer-remote-truist-6b1b8f021cdec84d007a6fc6?utm_source=github-remote-software)<br>[Apply Directly](https://truist.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC/VTAM-Mainframe-Engineer---Remote_R0122763) |
+| **Senior Software Development Engineer - Integrations**<br>Delinea<br>C#, .NET, Scrum, Python | US | $145K–$160K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-development-engineer-integrations-delinea-6b1b98a51cdec84d007adc0e?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/delinea/7f06219a-cbcd-4529-a855-0763b75a85f8/application) |
+| **Senior Backend Engineer, GitLab Orbit**<br>GitLab<br>Rust, ClickHouse, Ruby, NATS | United Kingdom | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-backend-engineer-gitlab-orbit-gitlab-6b1b73b51cdec84d0079b52a?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8974592002) |
+| **Senior Staff Application Security Engineer, AI Security**<br>SentinelOne<br>Python, Go, Java, TypeScript | US | $144K–$238K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-staff-application-security-engineer-ai-security-sentinelone-6b1b9c2e1cdec84d007af159?utm_source=github-remote-software)<br>[Apply Directly](https://www.sentinelone.com/jobs/?gh_jid=8222197003) |
+| **Rocket/Micro Focus Enterprise Server Engineer**<br>RR Donnelley<br>Bash, COBOL, JCL, DB2 | US | $93K–$148K | today | [Details & Match](https://jobs.codemind.site/jobs/rocket-micro-focus-enterprise-server-engineer-rr-donnelley-6b1bb58f1cdec84d007b99d0?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/RRDonnelley/744000166551630-rocket-micro-focus-enterprise-server-engineer?oga=true) |
 | **Senior Full Stack Developer**<br>Workana<br>TypeScript, Node.js, Python, React | Mexico, Argentina, Uruguay +3 | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-developer-workana-6b1b27b81cdec84d007771c3?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/workana-premium/j/81A25EBF70) |
-| **Software Engineer (L3)**<br>Twilio<br>Go, AWS, CI/CD, SQS | US | $170K–$213K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-l3-twilio-6b1b24ac1cdec84d00775e73?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/twilio/jobs/8470849) |
-| **Forward Deployed Engineer, Partners**<br>Webflow<br>Webflow, HTML, CSS, JavaScript | US | $140K–$190K | today | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-partners-webflow-6b1b38d51cdec84d0077e881?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/webflow/b9d5ffc3-6a7a-4c0e-8506-7548c7397a71/application) |
-| **Senior Atlassian Cloud Engineer, Confluence &amp; AI Enablement**<br>Dropbox<br>Atlassian, RAG, Python, JavaScript | Canada, US | CA$134k–182k/yr | today | [Details & Match](https://jobs.codemind.site/jobs/senior-atlassian-cloud-engineer-confluence-ai-enablement-dropbox-6b1b189e1cdec84d00771448?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dropbox.com/listing/8301490?gh_jid=8301490) |
+| **Technical Test Engineer**<br>Bart &amp; Associates<br>Java, Angular, SDLC, PeopleSoft | US | $110K–$120K | today | [Details & Match](https://jobs.codemind.site/jobs/technical-test-engineer-bart-associates-6b1b3beb1cdec84d0077f8f3?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726826) |
+| **Software Engineer (L3)**<br>Twilio<br>Go, AWS, CI/CD, SQS | US | $145K–$213K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-l3-twilio-6b1b24ac1cdec84d00775e73?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/twilio/jobs/8470849) |
+| **#1041 - SharePoint &amp; Front-End Developer**<br>Venon Solutions<br>React, TypeScript, JavaScript, HTML | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/1041-sharepoint-front-end-developer-venon-solutions-6b1b40de1cdec84d00783f87?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/venon-solutions/job/5W74WX93) |
 | **Systems Engineer Sr - E3**<br>Lockheed Martin<br>HTML, JavaScript, jQuery, CSS | US | $77K–$198K | today | [Details & Match](https://jobs.codemind.site/jobs/systems-engineer-sr-e3-lockheed-martin-6b1b1c841cdec84d0077333d?utm_source=github-remote-software)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478438272) |
-| **Senior Software Engineer, Kong Identity**<br>Kong<br>Go, Microservices, AWS, Kubernetes | Canada | CA$175k–200k/yr | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-kong-identity-kong-6b1b18ae1cdec84d007714e0?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/kong/7d0c4142-41fc-4bca-9d97-e4e77d1bceaf/application) |
 | **Sr. Full Stack Engineer**<br>Capital Technology Group<br>Java, Spring, Rails, React | US | $100K–$130K | today | [Details & Match](https://jobs.codemind.site/jobs/sr-full-stack-engineer-capital-technology-group-6b1b106d1cdec84d0076bf35?utm_source=github-remote-software)<br>[Apply Directly](https://boards.greenhouse.io/capitaltg/jobs/5323552007?gh_jid=5323552007) |
+| **Authentication Engineer**<br>M9 Solutions<br>API Design, Kubernetes, CI/CD, GitOps | Anywhere | $60K–$180K | today | [Details & Match](https://jobs.codemind.site/jobs/authentication-engineer-m9-solutions-6b1b1ba41cdec84d00772e3b?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/m9solutions/jobs/5323381007) |
 | **Software Engineer II**<br>Akamai<br>Distributed Systems, Virtualization, REST, Python | US | $95K–$171K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-akamai-6b1b20971cdec84d00774910?utm_source=github-remote-software)<br>[Apply Directly](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4540) |
+| **Kubernetes Platform Admin/Engineer**<br>M9 Solutions<br>Kubernetes, Linux, Istio, Terraform | Anywhere | $150K–$170K | today | [Details & Match](https://jobs.codemind.site/jobs/kubernetes-platform-admin-engineer-m9-solutions-6b1b0bdf1cdec84d007697c7?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/m9solutions/jobs/5323385007) |
+| **Senior Data Engineer**<br>GSB Solutions<br>Python, PySpark, Databricks, REST | Mexico | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-remote-in-mexico-gsb-solutions-6b1b0c001cdec84d00769cbf?utm_source=github-remote-software)<br>[Apply Directly](https://gsb.lat/o/senior-data-engineer-remote-in-mexico/c/new) |
 | **Senior Data Engineer**<br>SmithRx<br>Snowflake, PySpark, SQL, C# | US | $123K–$174K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-smithrx-6b1b0bdf1cdec84d007697cd?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/smithrx/jobs/8978362002) |
 | **AI Application Developer**<br>neurohire.ai<br>Python, OOP, REST, Machine Learning | Canada | — | today | [Details & Match](https://jobs.codemind.site/jobs/ai-application-developer-neurohire-ai-6b1b09601cdec84d00767df5?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/neurohire-dot-a-i/j/34AE2A6045) |
-| **\[SR. AI Engineer\] Foco em Criação e Orquestração de Agentes (Agentic SDLC)**<br>CI&amp;T<br>Node.js, TypeScript, NestJS, CI/CD | Brazil | — | today | [Details & Match](https://jobs.codemind.site/jobs/sr-ai-engineer-foco-em-criacao-e-orquestracao-de-agentes-agentic-sdlc-ci-t-6b1b0ada1cdec84d00768dc0?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/ciandt/6239ca59-dfad-442c-8619-d879f5709beb/apply) |
+| **Sr. SDET**<br>GSB Solutions<br>Java, Selenium, Test Automation, GitHub | Mexico | — | today | [Details & Match](https://jobs.codemind.site/jobs/sr-sdet-remote-in-mexico-gsb-solutions-6b1b0c001cdec84d00769cc5?utm_source=github-remote-software)<br>[Apply Directly](https://gsb.lat/o/sr-sdet-remote-in-mexico/c/new) |
 | **Snr Developer**<br>e.Republic<br>PHP, Linux, MySQL, MariaDB | US | $110K–$140K | today | [Details & Match](https://jobs.codemind.site/jobs/snr-developer-e-republic-6b1b05181cdec84d00765a5c?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/erepublic/jobs/c3dfaa0a-f2ab-4655-8cde-4ae6d99baac9) |
 | **Staff Network Security Engineer**<br>NBCUniversal<br>WAF, DNS, DHCP, VLAN | US | $120K–$145K | today | [Details & Match](https://jobs.codemind.site/jobs/staff-network-security-engineer-nbcuniversal-6b1b0bbd1cdec84d0076952e?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/NBCUniversal3/744000166520319-staff-network-security-engineer?oga=true) |
+| **Data Engineer II**<br>Coursera<br>Airflow, dbt, Databricks, Looker | India | — | today | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-ii-coursera-6b1b14ec1cdec84d0076e686?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/coursera/jobs/6264253004) |
 | **Senior DevOps Engineer**<br>EverCommerce<br>Windows Server, Azure DevOps, PowerShell, GitHub Actions | US | $125K–$145K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-evercommerce-6b1b0bdf1cdec84d007697ec?utm_source=github-remote-software)<br>[Apply Directly](https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverHealth---Sr-DevOps-Engineer--Remote-_R-106438) |
 | **Senior QA Engineer - Data (Databricks)**<br>Two95 International<br>Databricks, SQL, Python, pytest | India | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-qa-engineer-data-databricks-two95-international-inc-6b1b043f1cdec84d00765577?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/two95-international-inc-3/j/E4C04CE9C1) |
 | **Senior Salesforce Developer**<br>Bright Vision Technologies<br>Salesforce, Apex, SOQL, JavaScript | US | $100K–$170K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-salesforce-developer-bright-vision-technologies-6b1afba41cdec84d00761da7?utm_source=github-remote-software)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/pnLIgAkW7D/Senior-Salesforce-Developer) |
 | **Machine Learning Engineer**<br>Ironmountain<br>Python, Kubernetes, Elasticsearch, Vector Search | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-engineer-ironmountain-6b1b0ab51cdec84d00768b5b?utm_source=github-remote-software)<br>[Apply Directly](https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/US--FL--Remote/Machine-Learning-Engineer_J0109452) |
 | **Principal of Compute &amp; AI Engineering**<br>Humana<br>VMware, Windows Server, Linux, HPC | US | $157K–$215K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-of-compute-ai-engineering-humana-6b1af5574ac1498298b1bc7e?utm_source=github-remote-software)<br>[Apply Directly](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Louisville-KY/Principal-of-Compute---AI-Engineering_R-436368) |
+| **AI Platform Engineer**<br>Hdkk<br>Prompt Engineering, Python, R, SQL | US | $108K–$157K | today | [Details & Match](https://jobs.codemind.site/jobs/ai-platform-engineer-hdkk-6b1af9424ac1498298b1d307?utm_source=github-remote-software)<br>[Apply Directly](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22192) |
 | **Product Security Engineer**<br>Level AI<br>OWASP, Nist, API Security, REST | India | — | today | [Details & Match](https://jobs.codemind.site/jobs/product-security-engineer-level-ai-6b1b0be11cdec84d0076993a?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/Level-AI/530be12f-c547-4aef-bb83-51706ec31dce/application) |
 | **Lead Encryption Engineer**<br>M&amp;T Bank<br>Automation, Python, PowerShell, API | US | $116K–$194K | today | [Details & Match](https://jobs.codemind.site/jobs/lead-encryption-engineer-m-t-bank-6b1af38d4ac1498298b1b1d7?utm_source=github-remote-software)<br>[Apply Directly](https://mtb.wd5.myworkdayjobs.com/MTB/job/Remote-USA/Lead-Encryption-Engineer_R92882) |
+| **DevOps Engineer Team Lead**<br>ESO<br>Azure, Kubernetes, Terraform, Infrastructure as Code | US | $120K–$200K | today | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-team-lead-eso-6b1b0be01cdec84d00769836?utm_source=github-remote-software)<br>[Apply Directly](https://www.eso.com/careers/job/?gh_jid=4745974005) |
 | **Senior Databricks Engineer**<br>Tiger Analytics<br>Databricks, PySpark, Delta Lake, Teradata | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-databricks-engineer-tiger-analytics-6b1b0be01cdec84d0076983f?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/tiger-analytics/j/630692797B) |
 | **Senior Security Engineer**<br>Premierinc<br>Networking, Penetration Testing, SIEM, Firmware | US | $113K–$188K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-security-engineer-premierinc-6b1afcc31cdec84d007624df?utm_source=github-remote-software)<br>[Apply Directly](https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Security-Engineer_R0008631) |
 | **Cloud Systems Engineer**<br>Alliant Insurance Services<br>Azure, AWS, GCP, Terraform | US | $130K–$150K | today | [Details & Match](https://jobs.codemind.site/jobs/cloud-systems-engineer-remote-alliant-insurance-services-6b1aec1d94838e526db46b43?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/allianthcm/CANDIDATEPORTAL/jobs/45405/apply) |
@@ -75,57 +86,46 @@ This repository contains a curated selection of up to 60% of recent eligible rem
 | **Founding Security Engineer**<br>Weekday AI<br>CI/CD | India | ₹1000k–2500k | today | [Details & Match](https://jobs.codemind.site/jobs/founding-security-engineer-weekday-ai-6b1aee1794838e526db48391?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/weekday-1/j/04C94EAEAC) |
 | **Senior Java Backend Developer**<br>VALCE Talent Solutions<br>Java, Spring, REST | Mexico | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-java-backend-developer-valce-talent-solutions-6b1b0be31cdec84d007699d8?utm_source=github-remote-software)<br>[Apply Directly](https://valcetalentsolutions.na.teamtailor.com/jobs/757346-sr-java-be-developer) |
 | **Software Architecture - Advisor II**<br>Fiserv<br>Go, REST, gRPC, Kubernetes | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-architecture-advisor-ii-fiserv-6b1ad6e794838e526db3a4ba?utm_source=github-remote-software)<br>[Apply Directly](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-Florida/Software-Architecture---Sr-Advisor-I_R-10401362) |
+| **.NET e Angular Developer - Full Remote**<br>B&amp;A Consulting Srl<br>C#, .NET, Angular, SQL Server | Italy | — | today | [Details & Match](https://jobs.codemind.site/jobs/net-e-angular-developer-full-remote-b-a-consulting-srl-6b1b0bcb1cdec84d0076972f?utm_source=github-remote-software)<br>[Apply Directly](https://baconsultingsrl-1749809296.teamtailor.com/jobs/8869138-net-e-angular-developer-full-remote) |
 | **Distinguished SW Systems Engineer**<br>Extreme Networks<br>Prototyping | US | $220K–$230K | today | [Details & Match](https://jobs.codemind.site/jobs/distinguished-sw-systems-engineer-extreme-networks-6b1ad52494838e526db38e95?utm_source=github-remote-software)<br>[Apply Directly](https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks/job/San-Jose-CA-USA/Innovation-Lead---Office-of-the-CTO---AI_JR100212) |
-| **Senior Golang Developer**<br>Intetics<br>Go, Distributed Systems, Microservices, REST | Morocco, Egypt | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-golang-developer-intetics-6b1ae13594838e526db3f5e8?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/EFD0685C28) |
-| **Machine Learning 2**<br>The Home Depot<br>Python, BigQuery, Node.js, HTML | US | $90K–$170K | today | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-2-remote-the-home-depot-6b1acd0494838e526db3537e?utm_source=github-remote-software)<br>[Apply Directly](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/LOUISIANA---VIRTUAL---LA01/Machine-Learning-2--Remote-_Req200423) |
-| **Principal Software Development Engineer, Drug, Pharmacy &amp; AI Solutions**<br>CVS Health<br>AWS, Azure, GCP, HIPAA | US | $144K–$288K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-software-development-engineer-drug-pharmacy-ai-solutions-cvs-health-6b1ad39b94838e526db37f57?utm_source=github-remote-software)<br>[Apply Directly](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Principal-Software-Development-Engineer--Drug--Pharmacy---AI-Solutions-_R1122864) |
-| **\[MSO\] DB2 Database Administrator (Part-time)**<br>Software Mind<br>Azure, Bash, Perl, SQL | Poland | — | today | [Details & Match](https://jobs.codemind.site/jobs/mso-db2-database-administrator-part-time-software-mind-6b1b1ace1cdec84d00772900?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/SoftwareMind/744000166478004--mso-db2-database-administrator-part-time-?oga=true) |
-| **Full-Stack Developer (Creatio)**<br>Kyivstar<br>C#, OOP, TypeScript, Angular | Anywhere | — | today | [Details & Match](https://jobs.codemind.site/jobs/full-stack-developer-creatio-kyivstar-6b1ae15694838e526db3f6d8?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/kyivstar/c3f6cd59-9da7-4c8d-942d-bf9af0fb9ab0/apply) |
-| **Senior AI/ML Engineer**<br>UnitedHealth Group<br>AI, Machine Learning, TensorFlow, PyTorch | US | $120K–$215K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-ml-engineer-remote-unitedhealth-group-6b1ac72394838e526db32386?utm_source=github-remote-software)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-ai-ml-engineer-remote/34088/101702682416) |
-| **FullStack Developer Semi Senior**<br>Stefanini Latam<br>Angular, Java, OpenAPI, CI/CD | Peru | — | today | [Details & Match](https://jobs.codemind.site/jobs/fullstack-developer-semi-senior-stefanini-latam-6b1ace2894838e526db35ecd?utm_source=github-remote-software)<br>[Apply Directly](https://stefaninilatam.gupy.io/jobs/13000754) |
-| **Principal Software AI Engineer - Identity Access Management**<br>HHAeXchange<br>Okta, JWT, SCIM, SSO | US | $165K–$180K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-software-ai-engineer-identity-access-management-hhaexchange-6b1acf3294838e526db364e2?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/hhaexchange/eac9024d-ed1a-462c-a8c6-65fbc55cda2f/apply) |
-| **Lead SAS Developer, SDTM**<br>PSI CRO AG<br>SAS, SQL, Microsoft Access, Veeva | Italy | €56k–63k | today | [Details & Match](https://jobs.codemind.site/jobs/lead-sas-developer-sdtm-psi-cro-ag-6b1ad39c94838e526db37ff6?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/PSICRO/744000166475519-lead-sas-developer-sdtm-?oga=true) |
-| **Senior CyberSecurity Engineer**<br>CSC<br>DevSecOps, SDLC, CI/CD, SAST | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-cybersecurity-engineer-csc-6b1b11301cdec84d0076c381?utm_source=github-remote-software)<br>[Apply Directly](https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17696) |
-| **Security Engineer**<br>Equus<br>Firewall, Python, PowerShell, Cloud Security | US | $100K–$120K | today | [Details & Match](https://jobs.codemind.site/jobs/security-engineer-equus-6b1ad01594838e526db36ae6?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Equus/744000166469240-security-engineer-930867-?oga=true) |
-| **Senior Software Engineer, .NET/Java – Federal Civilian**<br>Unisys<br>.NET, Java, Secure Coding, Linux | US | $115K–$130K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-net-java-federal-civilian-unisys-6b1ad39c94838e526db37f7e?utm_source=github-remote-software)<br>[Apply Directly](https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/Senior-Software-Engineer--NET-Java----Federal-Civilian_REQ577579) |
-| **QA Engineer – Test Automation &amp; Accessibility – Federal Civilian**<br>Unisys<br>Selenium, Playwright, WCAG, Linux | US | $85K–$100K | today | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-test-automation-accessibility-federal-civilian-unisys-6b1ad39c94838e526db37f92?utm_source=github-remote-software)<br>[Apply Directly](https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/QA-Engineer---Test-Automation---Accessibility---Federal-Civilian_REQ577562) |
-| **Senior Full-Stack Software Engineer**<br>ResMed<br>TypeScript, React, Next.js, Node.js | Deutschland, Germany | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-software-engineer-resmed-6b1ad39d94838e526db38008?utm_source=github-remote-software)<br>[Apply Directly](https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/DE-Bundesweit/Senior-Full-Stack-Software-Engineer--m-w-d-_JR_055868) |
+| **UK - Backend Engineer**<br>Ethixbase360<br>Agile, Laravel, Linux, Nginx | United Kingdom | — | today | [Details & Match](https://jobs.codemind.site/jobs/uk-backend-engineer-ethixbase360-6b1ad3c394838e526db3828a?utm_source=github-remote-software)<br>[Apply Directly](https://ethixbase360.bamboohr.com/careers/116) |
+| **Applied AI Engineer**<br>ActiveProspect<br>Claude, OpenAI, Gemini, RAG | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/applied-ai-engineer-activeprospect-6b1ad21d94838e526db3763e?utm_source=github-remote-software)<br>[Apply Directly](https://activeprospect.applytojob.com/apply/VIkDf4enjx/Applied-AI-Engineer) |
 
-The 50 newest of 919. Browse above for the rest.
+The 50 newest of 892. Browse above for the rest.
 
 ## Exclusive Jobs
 
-Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply. [All 191 Exclusive Jobs →](jobs/exclusive.md)
+Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply. [All 194 Exclusive Jobs →](jobs/exclusive.md)
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Red point Developer**<br>Automation, Version Control, SQL, XML | US | — | today | [View Job](https://jobs.codemind.site/jobs/red-point-developer-6b1b34321cdec84d0077c2af?utm_source=github-remote-software) |
-| **MLOps Engineer**<br>MLOps, Machine Learning, Snowflake, CI/CD | Canada | — | today | [View Job](https://jobs.codemind.site/jobs/mlops-engineer-6b1b271d1cdec84d00776f4b?utm_source=github-remote-software) |
-| **Staff Site Reliability Engineer**<br>Distributed Systems, API, Networking, Observability | US | — | today | [View Job](https://jobs.codemind.site/jobs/staff-site-reliability-engineer-6b1b24b11cdec84d00775f20?utm_source=github-remote-software) |
-| **Software Engineer II**<br>PHP, JavaScript, TypeScript, Python | Mexico | — | today | [View Job](https://jobs.codemind.site/jobs/software-engineer-ii-6b1b1a171cdec84d00772382?utm_source=github-remote-software) |
-| **Staff Infrastructure Engineer**<br>Go, Networking, Kubernetes, Docker | North America | $135K–$250K | today | [View Job](https://jobs.codemind.site/jobs/staff-infrastructure-engineer-6b1b37bb1cdec84d0077db0f?utm_source=github-remote-software) |
+| **Senior Sitecore Developer**<br>C#, .NET, TypeScript, jQuery | Belgium | — | today | [View Job](https://jobs.codemind.site/jobs/senior-sitecore-developer-6b1bd4e21cdec84d007cbd55?utm_source=github-remote-software) |
+| **DevOps Engineer - Platform and Trading**<br>AWS, EC2, Terraform, Ansible | Poland, Armenia, Serbia +2 | — | today | [View Job](https://jobs.codemind.site/jobs/devops-engineer-platform-and-trading-6b1bd3801cdec84d007c862e?utm_source=github-remote-software) |
+| **Infrastructure Architect**<br>Networking, Active Directory, Windows Server, VPN | United Kingdom | — | today | [View Job](https://jobs.codemind.site/jobs/infrastructure-architect-6b1bd3c81cdec84d007c8c0a?utm_source=github-remote-software) |
+| **Senior Smart Contract Engineer**<br>Solidity, Smart Contracts, Ethereum, EVM | US | $120K–$300K | today | [View Job](https://jobs.codemind.site/jobs/senior-smart-contract-engineer-6b1bd3c81cdec84d007c8bb6?utm_source=github-remote-software) |
+| **Lead Data Engineer**<br>Data Warehousing, Observability, GCP, BigQuery | India | — | today | [View Job](https://jobs.codemind.site/jobs/lead-data-engineer-6b1bd7041cdec84d007cc954?utm_source=github-remote-software) |
 
 ## Hiring statistics
 
-From all 1,534 remote software jobs naming where they hire that CodeMind read from 916 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
+From all 1,489 remote software jobs naming where they hire that CodeMind read from 897 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
 
 | Field | Jobs | States a salary | Median salary |
 |:--|--:|--:|--:|
-| Backend | 314 | 48% | $140K |
-| DevOps / SRE | 264 | 56% | $153K |
-| Full Stack | 223 | 49% | $148K |
-| ML / AI | 163 | 58% | $170K |
-| Data Engineering | 161 | 52% | $138K |
-| Security | 144 | 62% | $151K |
-| QA / Test | 86 | 38% | $112K |
-| Software Engineer | 81 | 49% | $148K |
-| Frontend | 45 | 58% | $140K |
-| Mobile | 45 | 20% | — |
+| Backend | 312 | 46% | $145K |
+| DevOps / SRE | 252 | 54% | $153K |
+| Full Stack | 217 | 47% | $153K |
+| Data Engineering | 162 | 52% | $138K |
+| ML / AI | 158 | 58% | $167K |
+| Security | 136 | 65% | $158K |
+| QA / Test | 81 | 35% | $116K |
+| Software Engineer | 74 | 47% | $151K |
+| Mobile | 45 | 22% | — |
+| Frontend | 44 | 55% | $140K |
 | Embedded | 8 | 50% | — |
 
-**Open to:** 2% worldwide · 55% United States · 5% Canada · 6% United Kingdom · 20% Europe · 12% Latin America · 11% Asia-Pacific · 2% Middle East & Africa · 1% Other countries (a job open to several places counts in each)  
-**Level:** 2% junior · 6% mid-level · 42% senior · 17% staff & principal · <1% manager · 33% no stated level  
-**Salary:** 51% of jobs state one; the median stated yearly salary is $150K.
+**Open to:** 2% worldwide · 54% United States · 5% Canada · 6% United Kingdom · 19% Europe · 12% Latin America · 11% Asia-Pacific · 2% Middle East & Africa · 1% Other countries (a job open to several places counts in each)  
+**Level:** 2% junior · 6% mid-level · 43% senior · 16% staff & principal · <1% manager · 32% no stated level  
+**Salary:** 50% of jobs state one; the median stated yearly salary is $150K.
 
 _Median salary: the middle of each yearly US-dollar range a posting states, shown for fields with at least 20 of them._ Salaries, skills and market trends in depth: [CodeMind Career Insights →](https://jobs.codemind.site/career-insights?utm_source=github-remote-software)
 
