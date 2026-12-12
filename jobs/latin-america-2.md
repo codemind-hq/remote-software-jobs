@@ -2,17 +2,20 @@
 
 [← All jobs](../README.md) · [← Previous](latin-america.md) · Page 2 of 2
 
-Remote jobs whose posting names Latin America or a region it is part of. 22 more are [open worldwide](worldwide.md).
+Remote jobs whose posting names Latin America or a region it is part of. 21 more are [open worldwide](worldwide.md).
 
-101 jobs from the last 7 days, newest first. Updated 2026-12-12 00:00 UTC.
+104 jobs from the last 7 days, newest first. Updated 2026-12-12 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software Engineer - Backend &amp;amp; Cloud**<br>LTIMindtree<br>Ruby, JavaScript, TypeScript, Node.js | Latin America | $77K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-backend-amp-cloud-ltimindtree-6b136b7b8fca2b4b18b97906?utm_source=github-remote-software)<br>[Apply Directly](https://career5.successfactors.eu/career?career_ns=job_listing&company=larsentoub&career_job_req_id=1500814) |
+| **Senior Webflow Developer**<br>Spekit 🐙<br>Webflow, Figma, Google Analytics, Google Tag Manager | Mexico | $30K–$46K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-webflow-developer-spekit-6b17fe1201da7354e175b430?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/spekit/560cf2c0-27fb-4b34-84ec-ff2572d4bed3/application) |
+| **Software Engineer II**<br>Nielsen<br>GCP, BigQuery, IAM, Node.js | Mexico | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-nielsen-6b17184d298faf01d3c3101f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017285326-software-engineer-ii?oga=true) |
+| **Android Engineer**<br>CONEXA<br>Android, MVVM, SQLite, Kotlin | Argentina | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/android-engineer-conexa-6b1586388fca2b4b18c5d2f0?utm_source=github-remote-software)<br>[Apply Directly](https://conexa.careers.hibob.com/jobs/cc0200e4-4c6c-41af-a771-7191b29d42e1) |
+| **Principal Agentic Engineer (TypeScript,Python)**<br>Modus Create<br>TypeScript, Python, Test Automation, CI/CD | Brazil, Mexico, Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-agentic-engineer-typescript-python-modus-create-6b15bcf38fca2b4b18c71fd0?utm_source=github-remote-software)<br>[Apply Directly](https://moduscreate.com/careers/8226367003?gh_jid=8226367003) |
 
 [← Previous](latin-america.md) · Page 2 of 2
 
-**[Browse All 25,610 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,579 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

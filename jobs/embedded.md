@@ -4,14 +4,15 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-12 00:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-12 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Principal Software Engineer (AV-P4-1)**<br>RTX<br>Jira, SVN, Git, Visual Studio | US | $108K–$205K | 1d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-av-p4-1-rtx-6b1c96d350dbf78b782e69c8?utm_source=github-remote-software)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Principal-Software-Engineer--AV-P4-1-_01894462) |
 | **Open - Software Engineer II**<br>RFA Engineering<br>C, C++, Python, Embedded Software | US | $130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/open-software-engineer-ii-rfa-engineering-6b16c377298faf01d3c02702?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=0a39fbda-e3e7-46f9-854b-f7f557443514) |
-| **Senior Software Engineer – Transmission**<br>General Motors<br>Agile, C, C++, GitHub | US | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-transmission-general-motors-6b171087298faf01d3c2c6e3?utm_source=github-remote-software)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Senior-Software-Engineer---Transmission_JR-202625443) |
+| **Senior Software Engineer – Transmission**<br>General Motors<br>Agile, C, C++, GitHub | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-transmission-general-motors-6b171087298faf01d3c2c6e3?utm_source=github-remote-software)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Senior-Software-Engineer---Transmission_JR-202625443) |
 
-**[Browse All 25,610 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,579 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
