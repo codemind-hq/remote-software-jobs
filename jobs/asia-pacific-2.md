@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names Asia-Pacific or a region it is part of. 21 more are [open worldwide](worldwide.md).
 
-110 jobs from the last 7 days, newest first. Updated 2026-12-12 12:00 UTC.
+110 jobs from the last 7 days, newest first. Updated 2026-12-13 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -15,13 +15,13 @@ Remote jobs whose posting names Asia-Pacific or a region it is part of. 21 more 
 | **Informatica IDMC Integration Developer**<br>Infoverity<br>API, SaaS, REST, SOAP | India | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/informatica-idmc-integration-developer-infoverity-6b17184d298faf01d3c31039?utm_source=github-remote-software)<br>[Apply Directly](https://infoverity.zohorecruit.com/jobs/Careers/530797000018728003/informatica-idmc-integration-developer-india-based) |
 | **Salesforce Developer (Night Shift)**<br>Selah Digital Private<br>Salesforce | India | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/salesforce-developer-night-shift-selah-digital-private-limited-6b17299d298faf01d3c3c66e?utm_source=github-remote-software)<br>[Apply Directly](https://selah.zohorecruit.in/jobs/Careers/213761000003344562/salesforce-developer-night-shift) |
 | **Senior Software Engineer (Machine Learning)**<br>Maropost<br>Python, FastAPI, Qdrant, FAISS | India | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-machine-learning-maropost-6b164c7df537ba575e9cf4b0?utm_source=github-remote-software)<br>[Apply Directly](https://maropost.bamboohr.com/careers/788) |
-| **Azure Cloud Engineer**<br>Madre Integrated Engineering<br>Networking, Azure DevOps, PowerShell, Infrastructure as Code | India | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/azure-cloud-engineer-madre-integrated-engineering-6b159f688fca2b4b18c65e11?utm_source=github-remote-software)<br>[Apply Directly](https://madre-me.zohorecruit.com/jobs/Careers/792788000030740225/azure-cloud-engineer) |
+| **Azure Cloud Engineer**<br>Madre Integrated Engineering<br>Networking, Azure DevOps, PowerShell, Infrastructure as Code | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/azure-cloud-engineer-madre-integrated-engineering-6b159f688fca2b4b18c65e11?utm_source=github-remote-software)<br>[Apply Directly](https://madre-me.zohorecruit.com/jobs/Careers/792788000030740225/azure-cloud-engineer) |
 | **Cloud Security Engineer**<br>Madre Integrated Engineering<br>Azure, AWS, Cloud Security, IAM | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/cloud-security-engineer-madre-integrated-engineering-6b159f5e8fca2b4b18c65d66?utm_source=github-remote-software)<br>[Apply Directly](https://madre-me.zohorecruit.com/jobs/Careers/792788000030740242/cloud-security-engineer) |
 | **Android Developer**<br>Bjak<br>Android, Kotlin, Jetpack, API | Thailand, Hong Kong | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/android-developer-bjak-6b159d5b8fca2b4b18c64c71?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/bjakcareer/c3bc6e5f-530f-4ce8-a0bc-fe2a4edde1eb/application) |
 
 [← Previous](asia-pacific.md) · Page 2 of 2
 
-**[Browse All 25,579 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,557 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

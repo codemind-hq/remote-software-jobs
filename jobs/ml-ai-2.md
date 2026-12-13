@@ -4,19 +4,24 @@
 
 Remote ML / AI jobs, with the countries each one hires in.
 
-105 jobs from the last 7 days, newest first. Updated 2026-12-12 12:00 UTC.
+110 jobs from the last 7 days, newest first. Updated 2026-12-13 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior Software Engineer, AI Platform**<br>Engine<br>Distributed Systems, API, Go, Rust | US | $135K–$187K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ai-platform-engine-6b1729bd298faf01d3c3c73b?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/engine/jobs/8223985003) |
+| **SENIOR AI ENGINEER (FULL-STACK) (m/f/d)**<br>CHAPTR<br>GCP, Firebase, Python, TypeScript | Germany, Netherlands, United Kingdom +1 | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-engineer-full-stack-m-f-d-chaptr-gmbh-6b16df33298faf01d3c1448f?utm_source=github-remote-software)<br>[Apply Directly](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=69217477) |
+| **AI Engineer \| Remoto**<br>NSTECH<br>LLM, Python, Node.js, CI/CD | Brazil | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-remoto-nstech-6b16e90b298faf01d3c1927c?utm_source=github-remote-software)<br>[Apply Directly](https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99) |
+| **Senior Software Engineer, GenAI-Prism**<br>BlueSight<br>Python, Generative AI, Agentic AI, LLM | US | $135K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-genai-prism-bluesight-6b17105c298faf01d3c2bf0d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/bluesight/cc03ca75-7dc8-4e4a-ae63-b4c802eb9423/apply) |
+| **CX Agentic Forward Deployed Engineer**<br>Veryon<br>Python, TypeScript, Claude, REST | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/cx-agentic-forward-deployed-engineer-veryon-6b1751a3298faf01d3c4f3fe?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716894) |
+| **Machine Learning Engineer Job**<br>Armstrong World Industries<br>NLP, Generative AI, Transformers, Machine Learning | US | $115K–$145K | 5d | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-engineer-job-armstrong-world-industries-6b17f44901da7354e175587f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.armstrong.com/job/Remote-Machine-Learning-Engineer-Job-Remo/1456604800/) |
+| **Senior Software Engineer (Machine Learning)**<br>Maropost<br>Python, FastAPI, Qdrant, FAISS | India | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-machine-learning-maropost-6b164c7df537ba575e9cf4b0?utm_source=github-remote-software)<br>[Apply Directly](https://maropost.bamboohr.com/careers/788) |
+| **Senior Software Engineer, AI Platform**<br>Engine<br>Distributed Systems, API, Go, Rust | US | $135K–$187K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ai-platform-engine-6b1729bd298faf01d3c3c73b?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/engine/jobs/8223985003) |
+| **Senior Python Backend Engineer (AI/LLM)**<br>Intetics<br>Python, FastAPI, Django, Flask | Morocco, Egypt | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-python-backend-engineer-ai-llm-intetics-6b170b42298faf01d3c29ece?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/1397B735EF) |
 | **AI Engineer**<br>Mend.io<br>Python, pytest, Claude Code, SAST | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-mend-io-6b15a4168fca2b4b18c6856d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/mend-io/ecee541c-0462-41f5-8cc1-08557a4f3089/application) |
 | **Principal Agentic Engineer (TypeScript,Python)**<br>Modus Create<br>TypeScript, Python, Test Automation, CI/CD | Brazil, Mexico, Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-agentic-engineer-typescript-python-modus-create-6b15bcf38fca2b4b18c71fd0?utm_source=github-remote-software)<br>[Apply Directly](https://moduscreate.com/careers/8226367003?gh_jid=8226367003) |
-| **Captcha Solver Engineer**<br>Searchapi<br>Python, PyTorch, Playwright, Puppeteer | Lithuania | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/captcha-solver-engineer-searchapi-6b1585fe8fca2b4b18c5d1c9?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00/application) |
-| **AI Loop Engineer**<br>Searchapi<br>LLM, Ruby, Python, TypeScript | Lithuania | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-loop-engineer-searchapi-6b1585fe8fca2b4b18c5d1dc?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd/application) |
 
 [← Previous](ml-ai.md) · Page 2 of 2
 
-**[Browse All 25,579 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 25,557 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
