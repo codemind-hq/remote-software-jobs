@@ -4,16 +4,19 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-202 jobs from the last 7 days, newest first. Updated 2026-12-13 00:00 UTC.
+205 jobs from the last 7 days, newest first. Updated 2026-12-13 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **FIRMWARE UPDATE SOFTWARE ENGINEER - CONTRACT**<br>macOS, Linux, AWS, CI/CD | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/firmware-update-software-engineer-contract-6b17aac0298faf01d3c7c5df?utm_source=github-remote-software) |
+| **Remote**<br>Python, TypeScript, JavaScript, Go | US | $100–$150/hr | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b165371f537ba575e9d1847?utm_source=github-remote-software) |
+| **Remote \| Senior Software Engineer – LLM Evaluation**<br>Python, JavaScript, React, C | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/remote-senior-software-engineer-llm-evaluation-6b15d7748fca2b4b18c7b6c3?utm_source=github-remote-software) |
 | **Remote \| Senior Software Engineer – LLM Evaluation &amp; Repository Validation**<br>Python, JavaScript, Java, Go | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/remote-senior-software-engineer-llm-evaluation-repository-validation-6b15d7748fca2b4b18c7b6c9?utm_source=github-remote-software) |
 | **Senior QA Automation Engineer (Playwright)**<br>Playwright, TypeScript, JavaScript, CI/CD | Brazil | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-qa-automation-engineer-playwright-6b15daf48fca2b4b18c7c466?utm_source=github-remote-software) |
 
 [← Previous](exclusive-2.md) · Page 3 of 3
 
-**[Browse All 25,557 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,515 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
