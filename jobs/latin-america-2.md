@@ -2,12 +2,15 @@
 
 [← All jobs](../README.md) · [← Previous](latin-america.md) · Page 2 of 2
 
-Remote jobs whose posting names Latin America or a region it is part of. 24 more are [open worldwide](worldwide.md).
+Remote jobs whose posting names Latin America or a region it is part of. 20 more are [open worldwide](worldwide.md).
 
-120 jobs from the last 7 days, newest first. Updated 2026-12-14 00:00 UTC.
+119 jobs from the last 7 days, newest first. Updated 2026-12-14 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior DevOps Engineer**<br>FIT Solutions<br>LLM, Agentic AI, OpenAI, Claude | Costa Rica | $83K–$124K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-fit-solutions-6b18f7d7c00f60ca1b8608ac?utm_source=github-remote-software)<br>[Apply Directly](https://fitsolutions.bamboohr.com/careers/479) |
+| **Platform Engineer**<br>Nagro.co<br>GCP, IAM, VPC, Firewall | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/platform-engineer-nagro-co-6b18d95a01da7354e17d01c9?utm_source=github-remote-software)<br>[Apply Directly](https://nagro.vagas.solides.com.br/vaga/964517) |
+| **Technical Systems Engineer (Cloud / APIs / Cibersecurity)**<br>Devsu<br>TypeScript, Event Driven Architecture, Terraform, API | Peru, Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/technical-systems-engineer-cloud-apis-cibersecurity-devsu-6b18b72701da7354e17bf333?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/devsu/j/4FFC30C207) |
 | **Senior Software Engineer (Argentina)**<br>Félix<br>Python, Flask, FastAPI, REST | Brazil, Colombia, Mexico | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-argentina-felix-6b1751e3298faf01d3c4f610?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.gem.com/felix/am9icG9zdDoOdSHVoPpD8R7JTS7wjAzh) |
 | **Senior Mobile Engineer (AI-Assisted)**<br>Goods &amp; Services<br>React, TypeScript, iOS, Android | Colombia, Mexico | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-mobile-engineer-ai-assisted-goods-services-6b17938c298faf01d3c6f64f?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/goodsservices/jobs/8227764003) |
 | **Senior Node Engineer**<br>Jobsity<br>Node.js, JavaScript, TypeScript, OAuth | Latin America | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-node-engineer-jobsity-6b183daf01da7354e177f0b0?utm_source=github-remote-software)<br>[Apply Directly](https://cc-jobs-jobsity.na.teamtailor.com/jobs/755230-senior-node-engineer) |
@@ -24,14 +27,10 @@ Remote jobs whose posting names Latin America or a region it is part of. 24 more
 | **Staff Data Engineer (healthcare solution)**<br>Intellias | Bulgaria, Colombia, Croatia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-data-engineer-healthcare-solution-intellias-6b17eaca01da7354e174dc7a?utm_source=github-remote-software)<br>[Apply Directly](https://career.intellias.com/vacancy/staff-data-engineer-healthcare-solution-30607/) |
 | **Dev Android Pl - Segmento Financeiro**<br>DB \| CRESCER com propósito!<br>Kotlin, MVVM, REST, JUnit | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/dev-android-pl-segmento-financeiro-db-crescer-com-proposito-6b16f653298faf01d3c1fb90?utm_source=github-remote-software)<br>[Apply Directly](https://db.gupy.io/jobs/12995176) |
 | **AI Engineer Semi Senior - Databricks**<br>Mutt Data<br>Machine Learning, Python, SQL, Statistics | Mexico | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-semi-senior-databricks-mutt-data-6b16b433298faf01d3bf9a5c?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/muttdata/bd90cd47-b907-4a8b-8d5a-a02876a375af/apply) |
-| **DevOps Engineer**<br>Ituran<br>Kubernetes, Bash, Git, Claude | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-ituran-6b16df28298faf01d3c14254?utm_source=github-remote-software)<br>[Apply Directly](https://vagasituran.gupy.io/jobs/12855608) |
-| **Vindi \| Desenvolvedor POS Android Pleno \| Remoto**<br>LWSA<br>Android, Kotlin | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/vindi-desenvolvedor-pos-android-pleno-remoto-lwsa-6b169ad6d0a35c3911e03858?utm_source=github-remote-software)<br>[Apply Directly](https://lwsa.inhire.app/vindi/vagas/dd676595-204c-4414-801f-25c1248c56f1) |
-| **AI Engineer \| Remoto**<br>NSTECH<br>LLM, Python, Node.js, CI/CD | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-remoto-nstech-6b16e90b298faf01d3c1927c?utm_source=github-remote-software)<br>[Apply Directly](https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99) |
-| **Senior Webflow Developer**<br>Spekit 🐙<br>Webflow, Figma, Google Analytics, Google Tag Manager | Mexico | $30K–$46K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-webflow-developer-spekit-6b17fe1201da7354e175b430?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/spekit/560cf2c0-27fb-4b34-84ec-ff2572d4bed3/application) |
 
 [← Previous](latin-america.md) · Page 2 of 2
 
-**[Browse All 22,788 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,933 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

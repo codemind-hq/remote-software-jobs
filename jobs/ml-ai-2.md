@@ -4,22 +4,17 @@
 
 Remote ML / AI jobs, with the countries each one hires in.
 
-108 jobs from the last 7 days, newest first. Updated 2026-12-14 00:00 UTC.
+103 jobs from the last 7 days, newest first. Updated 2026-12-14 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Développeur Java IA (H/F)**<br>ALTEN<br>Java, J2EE, Spring, Quarkus | France | €45k–55k/yr | 6d | [Details & Match](https://jobs.codemind.site/jobs/developpeur-java-ia-h-f-alten-6b168b28d0a35c3911dfbd72?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/ALTEN/744000165699229-developpeur-java-ia-h-f-?oga=true) |
-| **Lead AI Engineer**<br>Poland and Middle-Eastern Europe<br>TypeScript, API, AWS, AWS Bedrock | Bulgaria, Poland, Romania | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-ai-engineer-poland-and-middle-eastern-europe-6b168c98d0a35c3911dfc713?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/xebiacee/jobs/6280685004) |
-| **SENIOR AI ENGINEER (FULL-STACK) (m/f/d)**<br>CHAPTR<br>GCP, Firebase, Python, TypeScript | Germany, Netherlands, United Kingdom +1 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-engineer-full-stack-m-f-d-chaptr-gmbh-6b16df33298faf01d3c1448f?utm_source=github-remote-software)<br>[Apply Directly](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=69217477) |
-| **AI Engineer \| Remoto**<br>NSTECH<br>LLM, Python, Node.js, CI/CD | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-remoto-nstech-6b16e90b298faf01d3c1927c?utm_source=github-remote-software)<br>[Apply Directly](https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99) |
-| **CX Agentic Forward Deployed Engineer**<br>Veryon<br>Python, TypeScript, Claude, REST | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/cx-agentic-forward-deployed-engineer-veryon-6b1751a3298faf01d3c4f3fe?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716894) |
-| **Senior Software Engineer, GenAI-Prism**<br>BlueSight<br>Python, Generative AI, Agentic AI, LLM | US | $135K–$165K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-genai-prism-bluesight-6b17105c298faf01d3c2bf0d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/bluesight/cc03ca75-7dc8-4e4a-ae63-b4c802eb9423/apply) |
-| **Machine Learning Engineer Job**<br>Armstrong World Industries<br>NLP, Generative AI, Transformers, Machine Learning | US | $115K–$145K | 6d | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-engineer-job-armstrong-world-industries-6b17f44901da7354e175587f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.armstrong.com/job/Remote-Machine-Learning-Engineer-Job-Remo/1456604800/) |
-| **Senior Software Engineer (Machine Learning)**<br>Maropost<br>Python, FastAPI, Qdrant, FAISS | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-machine-learning-maropost-6b164c7df537ba575e9cf4b0?utm_source=github-remote-software)<br>[Apply Directly](https://maropost.bamboohr.com/careers/788) |
+| **Junior AI Engineer (Smart Assist 1–4 years)**<br>ADDMORE Outsourcing<br>Python, LangChain, Cloud, LLM | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-ai-engineer-smart-assist-1-4-years-addmore-outsourcing-inc-6b16b1af298faf01d3bf88f2?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/Y674933V) |
+| **Junior AI / ML Engineer (Smart Assist 1–4 years)**<br>ADDMORE Outsourcing<br>Python, PyTorch, scikit-learn, MLOps | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-ai-ml-engineer-smart-assist-1-4-years-addmore-outsourcing-inc-6b16b1af298faf01d3bf88f8?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/5W734YRR) |
+| **AI Engineer Semi Senior - Databricks**<br>Mutt Data<br>Machine Learning, Python, SQL, Statistics | Mexico | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-semi-senior-databricks-mutt-data-6b16b433298faf01d3bf9a5c?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/muttdata/bd90cd47-b907-4a8b-8d5a-a02876a375af/apply) |
 
 [← Previous](ml-ai.md) · Page 2 of 2
 
-**[Browse All 22,788 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,933 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
