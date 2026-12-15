@@ -2,12 +2,17 @@
 
 [← All jobs](../README.md) · [← Previous](latin-america.md) · Page 2 of 2
 
-Remote jobs whose posting names Latin America or a region it is part of. 18 more are [open worldwide](worldwide.md).
+Remote jobs whose posting names Latin America or a region it is part of. 17 more are [open worldwide](worldwide.md).
 
-113 jobs from the last 7 days, newest first. Updated 2026-12-15 00:00 UTC.
+114 jobs from the last 7 days, newest first. Updated 2026-12-15 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer, Backend**<br>Flex<br>Node.js, TypeScript, Microservices, GCP | Brazil, US | $55K–$100K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-backend-flex-6b18dce001da7354e17d28f5?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/flex/ac9526c7-8a63-4fb3-bea4-0cd3cad7a288/application) |
+| **Staff Salesforce Developer**<br>Illumina<br>Salesforce, Apex, HTML, CSS | Mexico, Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-salesforce-developer-illumina-6b18660d01da7354e179517e?utm_source=github-remote-software)<br>[Apply Directly](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/Mexico---Remote/CRM-Staff-Programmer-Analyst_43003-JOB) |
+| **Senior Salesforce Developer**<br>Illumina<br>Salesforce, Apex, HTML, CSS | Mexico, Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-salesforce-developer-illumina-6b18660d01da7354e1795186?utm_source=github-remote-software)<br>[Apply Directly](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/Mexico---Remote/CRM-Senior-Programmer-Analyst_43005-JOB) |
+| **Data Engineer**<br>OSF Digital<br>Data Lake, Data Warehousing, AWS, GCP | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-osf-digital-6b185b6601da7354e178fcd2?utm_source=github-remote-software)<br>[Apply Directly](https://osf-global.zohorecruit.com/jobs/Careers/67512000084559026/data-engineer) |
+| **Senior C#/.NET Engineer (Full-Stack, Event Driven)**<br>Space Dinosaurs<br>C#, .NET, REST, GraphQL | Spain, Mexico, India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-c-net-engineer-full-stack-event-driven-space-dinosaurs-6b1a5e4b94838e526daf6453?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/spacedinosaurs/jobs/b4dcf630-09d7-4f2f-a4cb-2fd117d4fdec) |
 | **Engenheiro(a) de Segurança da Informação Sênior \| Security Engineer**<br>Lyncas<br>API, DevSecOps, LGPD | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-a-de-seguranca-da-informacao-senior-security-engineer-lyncas-6b1932340135b1e9b88d9531?utm_source=github-remote-software)<br>[Apply Directly](https://lyncas.inhire.app/vagas/52a49ada-7f00-45ea-a001-8e6ae70d92a3) |
 | **\[8SO\] Senior Infrastructure Engineer – AD &amp; Recovery**<br>Software Mind<br>Active Directory, PowerShell, AWS, Azure | Argentina | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/8so-senior-infrastructure-engineer-ad-recovery-software-mind-6b18632401da7354e1793ce2?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/SoftwareMind/744000166048541--8so-senior-infrastructure-engineer-ad-recovery?oga=true) |
 | **QA Lead - Data Integration &amp; ETL - English Required - LATAM**<br>DaCodes<br>SQL, PostgreSQL, Oracle, REST | Brazil, Latin America, Puerto Rico +4 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/qa-lead-data-integration-etl-english-required-latam-dacodes-6b1869a201da7354e1797a60?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/dacodes-mx/j/F0E8EA14AA) |
@@ -17,14 +22,10 @@ Remote jobs whose posting names Latin America or a region it is part of. 18 more
 | **Mid ISQM /DevOps Engineer**<br>Valce Talent Solutions<br>Azure DevOps, GitHub Actions, Jenkins, Azure | Mexico | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/mid-isqm-devops-engineer-valce-talent-solutions-6b185f4801da7354e17914c5?utm_source=github-remote-software)<br>[Apply Directly](https://valcetalentsolutions.na.teamtailor.com/jobs/755510-mid-isqm-devops-engineer) |
 | **Senior SAP Full-Stack / Integration Developer**<br>Almaviva Solutions<br>REST, SOAP, JSON, XML | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-sap-full-stack-integration-developer-almaviva-solutions-6b1868e801da7354e179706f?utm_source=github-remote-software)<br>[Apply Directly](https://almavivasolutions.gupy.io/jobs/12997966) |
 | **Full Stack Engineer**<br>Agile Engine<br>Go, GraphQL, TypeScript, PostgreSQL | Guatemala, Brazil, Mexico +2 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-engineer-agile-engine-6b1930f50135b1e9b88d5dd9?utm_source=github-remote-software)<br>[Apply Directly](https://join.agileengine.com/open-positions/full-stack-engineer-msci-id97638/) |
-| **Senior DevOps Engineer**<br>FIT Solutions<br>LLM, Agentic AI, OpenAI, Claude | Costa Rica | $83K–$124K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-fit-solutions-6b18f7d7c00f60ca1b8608ac?utm_source=github-remote-software)<br>[Apply Directly](https://fitsolutions.bamboohr.com/careers/479) |
-| **Engenheiro de Inteligência Artificial Sênior (AI Engineer)**<br>Lyncas<br>Python, LLM, Fine Tuning, VLLM | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/engenheiro-de-inteligencia-artificial-senior-ai-engineer-lyncas-6b1931c60135b1e9b88d664c?utm_source=github-remote-software)<br>[Apply Directly](https://lyncas.inhire.app/vagas/f0732432-9289-454c-a15c-eb80c84c8d7e) |
-| **Platform Engineer**<br>Nagro.co<br>GCP, IAM, VPC, Firewall | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/platform-engineer-nagro-co-6b18d95a01da7354e17d01c9?utm_source=github-remote-software)<br>[Apply Directly](https://nagro.vagas.solides.com.br/vaga/964517) |
-| **Technical Systems Engineer (Cloud / APIs / Cibersecurity)**<br>Devsu<br>TypeScript, Event Driven Architecture, Terraform, API | Peru, Colombia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/technical-systems-engineer-cloud-apis-cibersecurity-devsu-6b18b72701da7354e17bf333?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/devsu/j/4FFC30C207) |
 
 [← Previous](latin-america.md) · Page 2 of 2
 
-**[Browse All 23,121 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
