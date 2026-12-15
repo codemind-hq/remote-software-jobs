@@ -4,14 +4,13 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-14 12:00 UTC.
+1 jobs from the last 7 days, newest first. Updated 2026-12-15 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Principal Software Engineer (AV-P4-1)**<br>RTX<br>Jira, SVN, Git, Visual Studio | US | $108K | 3d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-av-p4-1-rtx-6b1c96d350dbf78b782e69c8?utm_source=github-remote-software)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Principal-Software-Engineer--AV-P4-1-_01894462) |
-| **Open - Software Engineer II**<br>RFA Engineering<br>C, C++, Python, Embedded Software | US | $130K | 6d | [Details & Match](https://jobs.codemind.site/jobs/open-software-engineer-ii-rfa-engineering-6b16c377298faf01d3c02702?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=0a39fbda-e3e7-46f9-854b-f7f557443514) |
 
-**[Browse All 22,933 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,121 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

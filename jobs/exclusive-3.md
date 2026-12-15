@@ -1,20 +1,22 @@
-# Remote ML / AI jobs
+# Exclusive Jobs
 
-[← All jobs](../README.md) · [← Previous](ml-ai.md) · Page 2 of 2
+[← All jobs](../README.md) · [← Previous](exclusive-2.md) · Page 3 of 3
 
-Remote ML / AI jobs, with the countries each one hires in.
+Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-103 jobs from the last 7 days, newest first. Updated 2026-12-14 12:00 UTC.
+205 jobs from the last 7 days, newest first. Updated 2026-12-15 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Junior AI Engineer (Smart Assist 1–4 years)**<br>ADDMORE Outsourcing<br>Python, LangChain, Cloud, LLM | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-ai-engineer-smart-assist-1-4-years-addmore-outsourcing-inc-6b16b1af298faf01d3bf88f2?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/Y674933V) |
-| **Junior AI / ML Engineer (Smart Assist 1–4 years)**<br>ADDMORE Outsourcing<br>Python, PyTorch, scikit-learn, MLOps | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-ai-ml-engineer-smart-assist-1-4-years-addmore-outsourcing-inc-6b16b1af298faf01d3bf88f8?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/5W734YRR) |
-| **AI Engineer Semi Senior - Databricks**<br>Mutt Data<br>Machine Learning, Python, SQL, Statistics | Mexico | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-semi-senior-databricks-mutt-data-6b16b433298faf01d3bf9a5c?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/muttdata/bd90cd47-b907-4a8b-8d5a-a02876a375af/apply) |
+| **Data Platform Engineer** | Canada | — | 6d | [View Job](https://jobs.codemind.site/jobs/data-platform-engineer-6b17eacd01da7354e174df23?utm_source=github-remote-software) |
+| **Frontend Developer, React**<br>JavaScript, TypeScript, CSS, React | Europe | $10K–$100K | 6d | [View Job](https://jobs.codemind.site/jobs/frontend-developer-react-6b17fe1101da7354e175b30e?utm_source=github-remote-software) |
+| **Data Engineer**<br>Python, Spark, SQL, AWS | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/data-engineer-6b17bbcd298faf01d3c83cf8?utm_source=github-remote-software) |
+| **Senior DevOps Engineer**<br>AWS, Distributed Systems, Observability, CI/CD | US | $128K–$165K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-devops-engineer-6b18e05701da7354e17d443d?utm_source=github-remote-software) |
+| **Senior Full Stack Developer - IRS**<br>Java, Spring, REST, React | US | $140K–$145K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-full-stack-developer-irs-6b174236298faf01d3c46354?utm_source=github-remote-software) |
 
-[← Previous](ml-ai.md) · Page 2 of 2
+[← Previous](exclusive-2.md) · Page 3 of 3
 
-**[Browse All 22,933 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,121 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
