@@ -4,14 +4,14 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-16 00:00 UTC.
+2 jobs from the last 7 days, newest first. Updated 2026-12-16 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer - Transmission Control**<br>General Motors<br>Embedded Software, C, MATLAB, Simulink | US | $125K–$220K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-transmission-control-general-motors-6b21d56d1d9402a0304058b8?utm_source=github-remote-software)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer---Transmission-Control_JR-202624840) |
 | **Senior Data Developer, IoT and Control Systems**<br>Mutt Data<br>Embedded Systems, MQTT, Modbus, Data Pipelines | Latin America | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-developer-iot-and-control-systems-mutt-data-6b2054b474ff19b6425fd720?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/muttdata/5e3f3970-ebfb-48a0-b625-cf374a376f36/apply) |
-| **Principal Software Engineer (AV-P4-1)**<br>RTX<br>Jira, SVN, Git, Visual Studio | US | $108K | 4d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-av-p4-1-rtx-6b1c96d350dbf78b782e69c8?utm_source=github-remote-software)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Principal-Software-Engineer--AV-P4-1-_01894462) |
 
-**[Browse All 23,389 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,067 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

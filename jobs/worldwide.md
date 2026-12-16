@@ -4,7 +4,7 @@
 
 Remote jobs whose posting says they hire anywhere in the world. [Every remote job open worldwide on CodeMind →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)
 
-16 jobs from the last 7 days, newest first. Updated 2026-12-16 00:00 UTC.
+15 jobs from the last 7 days, newest first. Updated 2026-12-16 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -12,7 +12,7 @@ Remote jobs whose posting says they hire anywhere in the world. [Every remote jo
 | **Palantir Developer**<br>Guidehouse<br>Power BI, Python, PySpark, ETL | Anywhere | $113K–$188K | 1d | [Details & Match](https://jobs.codemind.site/jobs/palantir-developer-guidehouse-6b20644f74ff19b642609e66?utm_source=github-remote-software)<br>[Apply Directly](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Palantir-Developer_47276) |
 | **Test Engineer**<br>Guidehouse<br>Agile, Postman, Test Automation, Selenium | Anywhere | $74K–$124K | 1d | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-guidehouse-6b2054b174ff19b6425fd5ea?utm_source=github-remote-software)<br>[Apply Directly](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Test-Engineer_47023) |
 | **Sr Staff Site Reliability Engineer**<br>Archer<br>Go, Python, Kubernetes, GitOps | Anywhere | $207K–$259K | 3d | [Details & Match](https://jobs.codemind.site/jobs/sr-staff-site-reliability-engineer-archer-6b1dd5b2a76ec529db0f80ec?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/archer56/jobs/8233611003) |
-| **Staff Software Quality Engineer**<br>Ping Identity<br>Java, Postman, Selenium, Appium | Anywhere | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-quality-engineer-ping-identity-6b1ce7d650dbf78b7830be37?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/pingidentity/jobs/8975283002) |
+| **Staff Software Quality Engineer**<br>Ping Identity<br>Java, Postman, Selenium, Appium | Anywhere | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-quality-engineer-ping-identity-6b1ce7d650dbf78b7830be37?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/pingidentity/jobs/8975283002) |
 | **Software Engineer, ChessKid**<br>Chess.com<br>PHP, Symfony, TypeScript, REST | Anywhere | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-chesskid-chess-com-6b1c6f5650dbf78b782d5127?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/chess/jobs/674e805a-335d-45c4-b927-566c5a295b82) |
 | **Authentication Engineer**<br>M9 Solutions<br>API Design, Kubernetes, CI/CD, GitOps | Anywhere | $60K–$180K | 5d | [Details & Match](https://jobs.codemind.site/jobs/authentication-engineer-m9-solutions-6b1b1ba41cdec84d00772e3b?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/m9solutions/jobs/5323381007) |
 | **Kubernetes Platform Admin/Engineer**<br>M9 Solutions<br>Kubernetes, Linux, Istio, Terraform | Anywhere | $150K–$170K | 5d | [Details & Match](https://jobs.codemind.site/jobs/kubernetes-platform-admin-engineer-m9-solutions-6b1b0bdf1cdec84d007697c7?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/m9solutions/jobs/5323385007) |
@@ -23,9 +23,8 @@ Remote jobs whose posting says they hire anywhere in the world. [Every remote jo
 | **Lead Data Engineer**<br>Assembly Health<br>Python, SQL, Design Patterns, Snowflake | Anywhere | $120K–$135K | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-data-engineer-assembly-health-6b19bbc394838e526daa96dd?utm_source=github-remote-software)<br>[Apply Directly](https://www.assembly.health/careers?gh_jid=5506768008#jobs) |
 | **Cyber AI Harness Engineer**<br>M9 Solutions<br>Python, API, Git, Test Automation | Anywhere | $195K–$210K | 6d | [Details & Match](https://jobs.codemind.site/jobs/cyber-ai-harness-engineer-m9-solutions-6b19823c94838e526da8b83c?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/m9solutions/jobs/5320650007) |
 | **Senior DevOps Engineer – Cloud &amp; Data Platforms**<br>Juvare<br>AWS, Data Pipelines, S3, AWS Glue | Anywhere | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-cloud-data-platforms-juvare-6b19821894838e526da8b3fd?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/juvare/jobs/4761304005) |
-| **Forward Deployed Engineer Lead**<br>Agency Fund<br>Python, JavaScript, API, SQL | Anywhere | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-lead-agency-fund-6b1922480135b1e9b88cf0da?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/The%20Agency%20Fund/278d859d-7b09-4d11-8fae-6fef45ab2b01/application) |
 
-**[Browse All 23,389 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,067 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

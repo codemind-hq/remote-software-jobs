@@ -4,13 +4,13 @@
 
 Manager remote jobs, with the countries each one hires in.
 
-1 jobs from the last 7 days, newest first. Updated 2026-12-16 00:00 UTC.
+1 jobs from the last 7 days, newest first. Updated 2026-12-16 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Managing Engineer- Enterprise Cyber Security**<br>Allstate<br>Networking, CISSP, CISM, Java | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/managing-engineer-enterprise-cyber-security-remote-us-allstate-6b21973623132084604bff9e?utm_source=github-remote-software)<br>[Apply Directly](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Enterprise-Cyber-Security--Remote--US-_R36780-1) |
 
-**[Browse All 23,389 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,067 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
