@@ -4,12 +4,13 @@
 
 Remote jobs whose posting says they hire anywhere in the world. [Every remote job open worldwide on CodeMind →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)
 
-13 jobs from the last 7 days, newest first. Updated 2026-12-17 00:00 UTC.
+14 jobs from the last 7 days, newest first. Updated 2026-12-17 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Senior Software Engineer (Python)**<br>Nava<br>Python, JavaScript, Django, Flask | Anywhere | $136K–$153K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-python-nava-pbc-6b230c47dbfdc9984b0caa59?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/navapbc/jobs/4552882009) |
-| **Senior Data Engineer**<br>Trust Wallet<br>REST, gRPC, PostgreSQL, Redis | Anywhere | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-trust-wallet-6b22258d1d9402a03043f25d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851/application) |
+| **Software Engineer II, Risk Engineering**<br>Flex<br>Java, Spring, Gradle, JUnit | Anywhere | $140K–$175K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-risk-engineering-flex-6b22ea0d304d0e995e6e49ad?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/flex/jobs/4765102005) |
+| **Senior Data Engineer**<br>Trust Wallet<br>REST, gRPC, PostgreSQL, Redis | Anywhere | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-trust-wallet-6b22258d1d9402a03043f25d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851/application) |
 | **AI/ML Software Engineer**<br>Guidehouse<br>Python, JavaScript, TypeScript, RAG | Anywhere | $113K–$188K | 1d | [Details & Match](https://jobs.codemind.site/jobs/ai-ml-software-engineer-guidehouse-6b21c27ae46d633211b39917?utm_source=github-remote-software)<br>[Apply Directly](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/AI-ML-Software-Engineer_47301) |
 | **Palantir Developer**<br>Guidehouse<br>Power BI, Python, PySpark, ETL | Anywhere | $113K–$188K | 2d | [Details & Match](https://jobs.codemind.site/jobs/palantir-developer-guidehouse-6b20644f74ff19b642609e66?utm_source=github-remote-software)<br>[Apply Directly](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Palantir-Developer_47276) |
 | **Test Engineer**<br>Guidehouse<br>Agile, Postman, Test Automation, Selenium | Anywhere | $74K–$124K | 2d | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-guidehouse-6b2054b174ff19b6425fd5ea?utm_source=github-remote-software)<br>[Apply Directly](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Test-Engineer_47023) |
@@ -22,7 +23,7 @@ Remote jobs whose posting says they hire anywhere in the world. [Every remote jo
 | **Senior Smart Contract Engineer**<br>0X<br>Smart Contracts, Solidity, Ethereum, EVM | Anywhere | $175K–$280K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-smart-contract-engineer-0x-6b1ac03994838e526db2de92?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f/application) |
 | **Sr Engineer II, Enterprise AI Platform**<br>NextGen Healthcare<br>Agentic AI, LLM, Gemini, Claude | Anywhere | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-engineer-ii-enterprise-ai-platform-nextgen-healthcare-6b1aa60094838e526db1e7f3?utm_source=github-remote-software)<br>[Apply Directly](https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Work-From-Anywhere-India/Sr-Engineer-II--Enterprise-AI-Platform_R-101860) |
 
-**[Browse All 23,056 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,574 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

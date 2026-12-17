@@ -4,14 +4,14 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-17 00:00 UTC.
+2 jobs from the last 7 days, newest first. Updated 2026-12-17 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Software Engineer**<br>Corbalt<br>Go, Python | United States or its territories | $115K–$150K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-corbalt-6b2054b074ff19b6425fd549?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/corbalt/63093085-a8c1-4cb9-a4cb-78793ed096f9/apply) |
 | **DevOps Engineer**<br>Super Dispatch<br>GCP, GKE, GitHub Actions, PostgreSQL | Uzbekistan | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-super-dispatch-6b1b00221cdec84d00763885?utm_source=github-remote-software)<br>[Apply Directly](https://superdispatch.breezy.hr/p/20cd90a9bf15-devops-engineer) |
 
-**[Browse All 23,056 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,574 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

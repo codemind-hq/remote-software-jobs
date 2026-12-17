@@ -4,15 +4,15 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-17 00:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-17 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior Software Engineer - Transmission Control**<br>General Motors<br>Embedded Software, C, MATLAB, Simulink | US | $125K–$220K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-transmission-control-general-motors-6b21d56d1d9402a0304058b8?utm_source=github-remote-software)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer---Transmission-Control_JR-202624840) |
+| **Senior Software Engineer - Transmission Control**<br>General Motors<br>Embedded Software, C, MATLAB, Simulink | US | $125K–$220K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-transmission-control-general-motors-6b21d56d1d9402a0304058b8?utm_source=github-remote-software)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer---Transmission-Control_JR-202624840) |
 | **Senior Data Developer, IoT and Control Systems**<br>Mutt Data<br>Embedded Systems, MQTT, Modbus, Data Pipelines | Latin America | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-developer-iot-and-control-systems-mutt-data-6b2054b474ff19b6425fd720?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/muttdata/5e3f3970-ebfb-48a0-b625-cf374a376f36/apply) |
-| **GNSS Receiver Engineer**<br>John Deere &amp; Company<br>C, C++, Embedded Software, Embedded Systems | US | $125K–$187K | 2d | [Details & Match](https://jobs.codemind.site/jobs/gnss-receiver-engineer-john-deere-company-6b22d974efd521a089af58ab?utm_source=github-remote-software)<br>[Apply Directly](https://careers.deere.com/careers/job/137485035468) |
+| **GNSS Receiver Engineer**<br>John Deere &amp; Company<br>C, C++, Embedded Software, Embedded Systems | US | $125K–$187K | 3d | [Details & Match](https://jobs.codemind.site/jobs/gnss-receiver-engineer-john-deere-company-6b22d974efd521a089af58ab?utm_source=github-remote-software)<br>[Apply Directly](https://careers.deere.com/careers/job/137485035468) |
 
-**[Browse All 23,056 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,574 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
