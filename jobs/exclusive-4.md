@@ -4,16 +4,27 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-302 jobs from the last 7 days, newest first. Updated 2026-12-18 00:00 UTC.
+313 jobs from the last 7 days, newest first. Updated 2026-12-18 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Cybersecurity &amp; IT Sysytems Engineer**<br>Entra ID, SharePoint, Intune, DNS | Philippines | PHP 65k/mo | 6d | [View Job](https://jobs.codemind.site/jobs/cybersecurity-it-sysytems-engineer-6b1c11ed50dbf78b782a4316?utm_source=github-remote-software) |
-| **Senior AI Agent Engineer**<br>Python, ServiceNow, Test Automation, REST | US | $140K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-ai-agent-engineer-6b1ca65350dbf78b782ed913?utm_source=github-remote-software) |
+| **Backend Test Automation Software Engineer (PHP)**<br>PHP, Laravel, REST, Docker | United Kingdom, India | — | 6d | [View Job](https://jobs.codemind.site/jobs/backend-test-automation-software-engineer-php-6b1c34ef50dbf78b782b6737?utm_source=github-remote-software) |
+| **PHP Software Engineer (AmazonMQ &amp; STOMP)**<br>PHP, ActiveMQ, RabbitMQ, AWS | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/php-software-engineer-amazonmq-stomp-6b1c24e650dbf78b782afb28?utm_source=github-remote-software) |
+| **Lead Data Platforms Engineer**<br>SQL, Snowflake, SQL Server, Databricks | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-data-platforms-engineer-6b1c45e450dbf78b782c024f?utm_source=github-remote-software) |
+| **Senior Product Security Engineer**<br>Embedded Systems, Authentication, OWASP, Secure Coding | Germany, Italy | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-product-security-engineer-6b1c239a50dbf78b782ae95e?utm_source=github-remote-software) |
+| **Customer-Facing Software Engineer**<br>CI/CD | Switzerland, US | $150K–$220K | 6d | [View Job](https://jobs.codemind.site/jobs/customer-facing-software-engineer-6b1c4cb050dbf78b782c2714?utm_source=github-remote-software) |
+| **Senior/Staff Software Engineer, Data Engineering**<br>Python, Go, Java, C++ | US | $225K–$310K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-staff-software-engineer-data-engineering-6b1fa306a872df560e00ceb5?utm_source=github-remote-software) |
+| **Senior Azure DevOps Engineer (Platform Engineering)**<br>Terraform, Azure DevOps, Datadog | Mexico | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-azure-devops-engineer-platform-engineering-6b1c219550dbf78b782ad4a6?utm_source=github-remote-software) |
+| **Media Programmer**<br>GitHub, Blender, Maya, Houdini | United Kingdom, US | $60–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/media-programmer-6b1c067752e188a7ed73cc09?utm_source=github-remote-software) |
+| **DevOps Automation Engineer (all genders)**<br>Bash, PowerShell, JavaScript, Linux | Lithuania | — | 6d | [View Job](https://jobs.codemind.site/jobs/devops-automation-engineer-all-genders-6b1e8e27a76ec529db147658?utm_source=github-remote-software) |
+| **Senior Data Engineer**<br>ETL, Python, PySpark, SQL | United Kingdom | £59k | 6d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b1bf35c1cdec84d007dd8f7?utm_source=github-remote-software) |
+| **Network Operation Engineer - EMEA Based Shift**<br>VLAN, TCP/IP, UDP, Python | India, EMEA | — | 6d | [View Job](https://jobs.codemind.site/jobs/network-operation-engineer-emea-based-shift-6b1c14fc50dbf78b782a60c9?utm_source=github-remote-software) |
+| **Network Operation Engineer - APAC Based Shift**<br>TCP/IP, UDP, Python, Ansible | India, APAC | — | 6d | [View Job](https://jobs.codemind.site/jobs/network-operation-engineer-apac-based-shift-6b1c14fc50dbf78b782a60b9?utm_source=github-remote-software) |
+| **Network Operation Engineer - AMRS Based Shift**<br>TCP/IP, UDP, Python, Ansible | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/network-operation-engineer-amrs-based-shift-6b1c14fc50dbf78b782a60ae?utm_source=github-remote-software) |
 
 [← Previous](exclusive-3.md) · Page 4 of 4
 
-**[Browse All 22,794 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,685 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

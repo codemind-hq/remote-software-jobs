@@ -4,10 +4,12 @@
 
 Remote Full Stack jobs, with the countries each one hires in.
 
-112 jobs from the last 7 days, newest first. Updated 2026-12-18 00:00 UTC.
+110 jobs from the last 7 days, newest first. Updated 2026-12-18 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **AI Assisted Software Engineer**<br>Zone 5 Technologies<br>API Design, Authentication, TypeScript, JavaScript | US | $135K–$192K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-assisted-software-engineer-zone-5-technologies-6b1cb43b50dbf78b782f2bb6?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/zone5technologies/jobs/5509341008) |
+| **Fullstack Software Engineer Senior (NestJS / React)**<br>Encora<br>Node.js, TypeScript, NestJS, React | Peru | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/fullstack-software-engineer-senior-nestjs-react-encora-6b1c916950dbf78b782e402a?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/encora10/jobs/5309277007) |
 | **Senior AI Engineer – Full Stack**<br>Applaudo Studios<br>React, Next.js, Python, FastAPI | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-engineer-full-stack-applaudo-studios-6b1c921350dbf78b782e5134?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/ApplaudoStudios/744000166749478-senior-ai-engineer-full-stack?oga=true) |
 | **Desenvolvedor(a) Full Stack – Agentes LLM/AI \| Remoto**<br>Brivia<br>Python, LangChain, RAG, MCP | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-a-full-stack-agentes-llm-ai-remoto-brivia-6b1eba66a76ec529db1591a9?utm_source=github-remote-software)<br>[Apply Directly](https://brivia.inhire.app/vagas/2317faa7-a72e-44ca-9a3c-06da1544f3f9) |
 | **Senior Forward Deployed Engineer**<br>Commure<br>Python, JavaScript, React, SQL | US | $180K–$230K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-forward-deployed-engineer-commure-6b1cbfe950dbf78b782f9ebb?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705/application) |
@@ -16,14 +18,10 @@ Remote Full Stack jobs, with the countries each one hires in.
 | **AI Full-Stack Engineer (Platform team)**<br>Improvado<br>Python, TypeScript, Node.js, Next.js | Armenia, Uruguay, Argentina +2 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-full-stack-engineer-platform-team-improvado-6b1c46cb50dbf78b782c06d7?utm_source=github-remote-software)<br>[Apply Directly](https://improvado.applytojob.com/apply/VXr1YjyobO/AI-FullStack-Engineer-Platform-Team) |
 | **Software Engineer, ChessKid**<br>Chess.com<br>PHP, Symfony, TypeScript, REST | Anywhere | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-chesskid-chess-com-6b1c6f5650dbf78b782d5127?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/chess/jobs/674e805a-335d-45c4-b927-566c5a295b82) |
 | **Full Stack Engineer**<br>Ialmme<br>TypeScript, AWS, C#, .NET | Czech Republic | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-engineer-ialmme-6b1c666450dbf78b782cf79a?utm_source=github-remote-software)<br>[Apply Directly](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ciklum-career/job/5374) |
-| **Senior Full-Stack Engineer**<br>Solvd<br>TypeScript, JavaScript, Angular, React | Argentina | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-engineer-solvd-inc-6b1bf43e1cdec84d007ddd80?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/Solvd/4205d60d-f8aa-417c-a667-2005d9028512/application) |
-| **GenAI Engineer**<br>Dataiku<br>Python, SQL, HTML, CSS | United Kingdom, France | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/genai-engineer-dataiku-6b1bebf61cdec84d007d84f1?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/dataiku/jobs/6271326004) |
-| **Lead Fullstack Engineer**<br>Zeta Global<br>Python, Java, Ruby, Node.js | US | $190K–$230K | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-fullstack-engineer-zeta-global-6b1c5dd350dbf78b782ca346?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/zetaglobal/jobs/6290587004) |
-| **Senior Software Engineer - AgentPass**<br>HYPR<br>Spring, Quarkus, Kubernetes, AWS | US | $150K–$180K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-agentpass-hypr-6b1c18f750dbf78b782a8015?utm_source=github-remote-software)<br>[Apply Directly](https://www.hypr.com/open-positions?gh_jid=8981817002) |
 
 [← Previous](fullstack.md) · Page 2 of 2
 
-**[Browse All 22,794 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,685 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
