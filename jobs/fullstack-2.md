@@ -4,22 +4,23 @@
 
 Remote Full Stack jobs, with the countries each one hires in.
 
-108 jobs from the last 7 days, newest first. Updated 2026-12-19 00:00 UTC.
+109 jobs from the last 7 days, newest first. Updated 2026-12-19 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer**<br>Keelvar<br>Python, REST, DevOps, CI/CD | Ireland | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-keelvar-6b209c5874ff19b64262a9fc?utm_source=github-remote-software)<br>[Apply Directly](https://keelvar.jobs.personio.com/job/2934842) |
+| **Drupal Web Developer**<br>FedWriters<br>HTML, CSS, JavaScript, PHP | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/drupal-web-developer-remote-fedwriters-inc-6b20727a74ff19b642611505?utm_source=github-remote-software)<br>[Apply Directly](https://careers-fedwriters.icims.com/jobs/2865/drupal-web-developer-%28remote%29/job) |
+| **Sr. Software Engineer**<br>Dayforce<br>C#, .NET, Java, Angular | US | $150K | 5d | [Details & Match](https://jobs.codemind.site/jobs/sr-software-engineer-dayforce-6b20a2d174ff19b64262d882?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/mydayforce/ALLJOBS/jobs/105738/apply) |
+| **Senior Full Stack Engineer- Remote in DFW area**<br>OEConnection<br>.NET, C#, PostgreSQL, AWS | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-engineer-remote-in-dfw-area-oeconnection-6b20529c74ff19b6425fbd72?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9150/apply) |
+| **Senior Software Engineer**<br>Stellar Health<br>Python, JavaScript, Django, React | US | $195K–$215K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-stellar-health-6b2054b074ff19b6425fd582?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/stellar-health/b13ac63c-f9d0-4391-9334-85e495a66d3a/application) |
+| **Software Engineer (Full Stack)**<br>Mate.<br>TypeScript, React, API, SQL | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-full-stack-mate-6b205ee174ff19b642604e51?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/usemate/j/3F13BBF5B0) |
 | **Senior Engineer II – Fullstack**<br>Octave<br>Python, GraphQL, React, Next.js | US | $165K–$220K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-engineer-ii-fullstack-octave-6b201d5e74ff19b6425d863d?utm_source=github-remote-software)<br>[Apply Directly](https://boards.greenhouse.io/octave/jobs/8982094002?gh_jid=8982094002) |
 | **Sr. Full Stack Developer I**<br>MetroStar | US | $100K–$120K | 5d | [Details & Match](https://jobs.codemind.site/jobs/sr-full-stack-developer-i-metrostar-6b20852974ff19b64261c784?utm_source=github-remote-software)<br>[Apply Directly](https://metrostar.com/job-post/?gh_jid=8234404003) |
 | **Senior Software Engineer II**<br>Sage<br>C#, Agile | US | $115K–$145K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ii-sage-6b205c9c74ff19b642602f2b?utm_source=github-remote-software)<br>[Apply Directly](https://careers.sagepub.com/jobs/8885654-senior-software-engineer-ii) |
-| **Senior Full Stack Engineer- Remote in DFW area**<br>OEConnection<br>.NET, C#, PostgreSQL, AWS | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-engineer-remote-in-dfw-area-oeconnection-6b20529c74ff19b6425fbd72?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9150/apply) |
-| **Senior Software Engineer**<br>Stellar Health<br>Python, JavaScript, Django, React | US | $195K–$215K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-stellar-health-6b2054b074ff19b6425fd582?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/stellar-health/b13ac63c-f9d0-4391-9334-85e495a66d3a/application) |
-| **Software Developer - Application and Power Apps Development**<br>RTX<br>.NET, Power BI, Power Apps, REST | US | $87K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-application-and-power-apps-development-remote-rtx-6b203e6e74ff19b6425ef907?utm_source=github-remote-software)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-REMOTE/Software-Developer---Application-and-Power-Apps-Development--Remote-_01894041) |
-| **Staff Software Engineer (Full Stack)**<br>Prudentia Sciences<br>FastAPI, Node.js, AWS, React | US | $200K–$320K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-full-stack-prudentia-sciences-6b1e0866a76ec529db108b0b?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/prudentia-sciences/109d69c7-5435-4259-9f7a-cd870a8984f3/application) |
-| **AI Assisted Software Engineer**<br>Zone 5 Technologies<br>API Design, Authentication, TypeScript, JavaScript | US | $135K–$192K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-assisted-software-engineer-zone-5-technologies-6b1cb43b50dbf78b782f2bb6?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/zone5technologies/jobs/5509341008) |
 
 [← Previous](fullstack.md) · Page 2 of 2
 
-**[Browse All 22,854 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,040 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

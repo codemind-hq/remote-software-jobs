@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-5 jobs from the last 7 days, newest first. Updated 2026-12-19 00:00 UTC.
+5 jobs from the last 7 days, newest first. Updated 2026-12-19 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -14,7 +14,7 @@ Remote jobs whose posting names countries outside the groups of this list.
 | **#1050 - Senior AWS Cloud Governance Engineer (IAM &amp; FinOps)**<br>Venon Solutions<br>AWS, IAM, Okta, SAML | Brazil or Mexico | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/1050-senior-aws-cloud-governance-engineer-iam-finops-venon-solutions-6b21b89ae46d633211b34cca?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/venon-solutions/job/7X7869X3) |
 | **Software Engineer**<br>Corbalt<br>Go, Python | United States or its territories | $115K–$150K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-corbalt-6b2054b074ff19b6425fd549?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/corbalt/63093085-a8c1-4cb9-a4cb-78793ed096f9/apply) |
 
-**[Browse All 22,854 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,040 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

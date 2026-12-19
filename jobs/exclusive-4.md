@@ -4,24 +4,15 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-310 jobs from the last 7 days, newest first. Updated 2026-12-19 00:00 UTC.
+301 jobs from the last 7 days, newest first. Updated 2026-12-19 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **ETL Developer with Python and PostgreSQL (m / f / d)**<br>Python, PostgreSQL, SQL, ETL | Poland | — | 5d | [View Job](https://jobs.codemind.site/jobs/etl-developer-with-python-and-postgresql-m-f-d-6b1eb262a76ec529db15344e?utm_source=github-remote-software) |
-| **German-Speaking Full-Stack Developer– Healthcare / MedTech**<br>Angular, TypeScript, Java, Quarkus | Germany | €60k–75k/yr | 6d | [View Job](https://jobs.codemind.site/jobs/german-speaking-full-stack-developer-healthcare-medtech-6b1ddc17a76ec529db0f9f60?utm_source=github-remote-software) |
-| **German-Speaking Full-Stack Developer– Healthcare / MedTech**<br>Angular, TypeScript, Java, Quarkus | Germany | €60k–75k/yr | 6d | [View Job](https://jobs.codemind.site/jobs/german-speaking-full-stack-developer-healthcare-medtech-6b1ddc17a76ec529db0f9f68?utm_source=github-remote-software) |
-| **Remote Software Engineer (Digital) – Chat Platform**<br>TypeScript, Node.js, Python, Conversational AI | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/remote-software-engineer-digital-chat-platform-6b1dab9188c63389f7c0f576?utm_source=github-remote-software) |
 | **Lead Full Stack Engineer**<br>Python, FastAPI, API Design, Authentication | Malta, United Kingdom, Portugal +1 | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-full-stack-engineer-6b1e91b7a76ec529db148686?utm_source=github-remote-software) |
-| **Senior Agentic Engineer - Reporting**<br>LLM, Agentic AI, SQL, Data Warehousing | Anywhere | $125K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-reporting-6b1c74af50dbf78b782d70cc?utm_source=github-remote-software) |
-| **Senior Agentic Engineer, Customer Web Apps**<br>LLM, Python, API, JavaScript | Anywhere | $125K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-customer-web-apps-6b1c74af50dbf78b782d70d2?utm_source=github-remote-software) |
-| **Senior Data Engineer**<br>Spark, Databricks, SQL, Python | US | $155K–$185K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b1c98dc50dbf78b782e7e03?utm_source=github-remote-software) |
-| **BC, Senior Pipeline Engineer, AI Tools**<br>Python, API, Houdini, Maya | British Columbia, Canada | CA$60–70/hr | 6d | [View Job](https://jobs.codemind.site/jobs/bc-senior-pipeline-engineer-ai-tools-6b1ca78450dbf78b782eeac8?utm_source=github-remote-software) |
-| **Mid-Level GUI Web Frontend Engineer**<br>JavaScript, TypeScript, HTML, CSS | US | $145K–$155K | 6d | [View Job](https://jobs.codemind.site/jobs/mid-level-gui-web-frontend-engineer-6b1c85ec50dbf78b782dd492?utm_source=github-remote-software) |
 
 [← Previous](exclusive-3.md) · Page 4 of 4
 
-**[Browse All 22,854 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 23,040 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
