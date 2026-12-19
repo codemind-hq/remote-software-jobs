@@ -4,27 +4,24 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-313 jobs from the last 7 days, newest first. Updated 2026-12-18 12:00 UTC.
+310 jobs from the last 7 days, newest first. Updated 2026-12-19 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Backend Test Automation Software Engineer (PHP)**<br>PHP, Laravel, REST, Docker | United Kingdom, India | — | 6d | [View Job](https://jobs.codemind.site/jobs/backend-test-automation-software-engineer-php-6b1c34ef50dbf78b782b6737?utm_source=github-remote-software) |
-| **PHP Software Engineer (AmazonMQ &amp; STOMP)**<br>PHP, ActiveMQ, RabbitMQ, AWS | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/php-software-engineer-amazonmq-stomp-6b1c24e650dbf78b782afb28?utm_source=github-remote-software) |
-| **Lead Data Platforms Engineer**<br>SQL, Snowflake, SQL Server, Databricks | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-data-platforms-engineer-6b1c45e450dbf78b782c024f?utm_source=github-remote-software) |
-| **Senior Product Security Engineer**<br>Embedded Systems, Authentication, OWASP, Secure Coding | Germany, Italy | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-product-security-engineer-6b1c239a50dbf78b782ae95e?utm_source=github-remote-software) |
-| **Customer-Facing Software Engineer**<br>CI/CD | Switzerland, US | $150K–$220K | 6d | [View Job](https://jobs.codemind.site/jobs/customer-facing-software-engineer-6b1c4cb050dbf78b782c2714?utm_source=github-remote-software) |
-| **Senior/Staff Software Engineer, Data Engineering**<br>Python, Go, Java, C++ | US | $225K–$310K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-staff-software-engineer-data-engineering-6b1fa306a872df560e00ceb5?utm_source=github-remote-software) |
-| **Senior Azure DevOps Engineer (Platform Engineering)**<br>Terraform, Azure DevOps, Datadog | Mexico | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-azure-devops-engineer-platform-engineering-6b1c219550dbf78b782ad4a6?utm_source=github-remote-software) |
-| **Media Programmer**<br>GitHub, Blender, Maya, Houdini | United Kingdom, US | $60–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/media-programmer-6b1c067752e188a7ed73cc09?utm_source=github-remote-software) |
-| **DevOps Automation Engineer (all genders)**<br>Bash, PowerShell, JavaScript, Linux | Lithuania | — | 6d | [View Job](https://jobs.codemind.site/jobs/devops-automation-engineer-all-genders-6b1e8e27a76ec529db147658?utm_source=github-remote-software) |
-| **Senior Data Engineer**<br>ETL, Python, PySpark, SQL | United Kingdom | £59k | 6d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b1bf35c1cdec84d007dd8f7?utm_source=github-remote-software) |
-| **Network Operation Engineer - EMEA Based Shift**<br>VLAN, TCP/IP, UDP, Python | India, EMEA | — | 6d | [View Job](https://jobs.codemind.site/jobs/network-operation-engineer-emea-based-shift-6b1c14fc50dbf78b782a60c9?utm_source=github-remote-software) |
-| **Network Operation Engineer - APAC Based Shift**<br>TCP/IP, UDP, Python, Ansible | India, APAC | — | 6d | [View Job](https://jobs.codemind.site/jobs/network-operation-engineer-apac-based-shift-6b1c14fc50dbf78b782a60b9?utm_source=github-remote-software) |
-| **Network Operation Engineer - AMRS Based Shift**<br>TCP/IP, UDP, Python, Ansible | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/network-operation-engineer-amrs-based-shift-6b1c14fc50dbf78b782a60ae?utm_source=github-remote-software) |
+| **ETL Developer with Python and PostgreSQL (m / f / d)**<br>Python, PostgreSQL, SQL, ETL | Poland | — | 5d | [View Job](https://jobs.codemind.site/jobs/etl-developer-with-python-and-postgresql-m-f-d-6b1eb262a76ec529db15344e?utm_source=github-remote-software) |
+| **German-Speaking Full-Stack Developer– Healthcare / MedTech**<br>Angular, TypeScript, Java, Quarkus | Germany | €60k–75k/yr | 6d | [View Job](https://jobs.codemind.site/jobs/german-speaking-full-stack-developer-healthcare-medtech-6b1ddc17a76ec529db0f9f60?utm_source=github-remote-software) |
+| **German-Speaking Full-Stack Developer– Healthcare / MedTech**<br>Angular, TypeScript, Java, Quarkus | Germany | €60k–75k/yr | 6d | [View Job](https://jobs.codemind.site/jobs/german-speaking-full-stack-developer-healthcare-medtech-6b1ddc17a76ec529db0f9f68?utm_source=github-remote-software) |
+| **Remote Software Engineer (Digital) – Chat Platform**<br>TypeScript, Node.js, Python, Conversational AI | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/remote-software-engineer-digital-chat-platform-6b1dab9188c63389f7c0f576?utm_source=github-remote-software) |
+| **Lead Full Stack Engineer**<br>Python, FastAPI, API Design, Authentication | Malta, United Kingdom, Portugal +1 | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-full-stack-engineer-6b1e91b7a76ec529db148686?utm_source=github-remote-software) |
+| **Senior Agentic Engineer - Reporting**<br>LLM, Agentic AI, SQL, Data Warehousing | Anywhere | $125K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-reporting-6b1c74af50dbf78b782d70cc?utm_source=github-remote-software) |
+| **Senior Agentic Engineer, Customer Web Apps**<br>LLM, Python, API, JavaScript | Anywhere | $125K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-customer-web-apps-6b1c74af50dbf78b782d70d2?utm_source=github-remote-software) |
+| **Senior Data Engineer**<br>Spark, Databricks, SQL, Python | US | $155K–$185K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b1c98dc50dbf78b782e7e03?utm_source=github-remote-software) |
+| **BC, Senior Pipeline Engineer, AI Tools**<br>Python, API, Houdini, Maya | British Columbia, Canada | CA$60–70/hr | 6d | [View Job](https://jobs.codemind.site/jobs/bc-senior-pipeline-engineer-ai-tools-6b1ca78450dbf78b782eeac8?utm_source=github-remote-software) |
+| **Mid-Level GUI Web Frontend Engineer**<br>JavaScript, TypeScript, HTML, CSS | US | $145K–$155K | 6d | [View Job](https://jobs.codemind.site/jobs/mid-level-gui-web-frontend-engineer-6b1c85ec50dbf78b782dd492?utm_source=github-remote-software) |
 
 [← Previous](exclusive-3.md) · Page 4 of 4
 
-**[Browse All 22,685 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,854 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
