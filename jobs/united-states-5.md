@@ -1,18 +1,18 @@
-# Exclusive Jobs
+# Remote software jobs open to the US
 
-[← All jobs](../README.md) · [← Previous](exclusive-3.md) · Page 4 of 4
+[← All jobs](../README.md) · [← Previous](united-states-4.md) · Page 5 of 5
 
-Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
+Remote jobs whose posting names United States or a region it is part of. 9 more are [open worldwide](worldwide.md). [Every remote job open to the US on CodeMind →](https://jobs.codemind.site/remote-jobs-open-to-united-states?utm_source=github-remote-software)
 
-301 jobs from the last 7 days, newest first. Updated 2026-12-19 12:00 UTC.
+401 jobs from the last 7 days, newest first. Updated 2026-12-20 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Lead Full Stack Engineer**<br>Python, FastAPI, API Design, Authentication | Malta, United Kingdom, Portugal +1 | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-full-stack-engineer-6b1e91b7a76ec529db148686?utm_source=github-remote-software) |
+| **Senior Identity &amp; End Point Security Engineer**<br>DMI<br>Intune, EDR, PowerShell, Python | US | $102K–$128K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-identity-end-point-security-engineer-dmi-6b1fa5fda872df560e00dff9?utm_source=github-remote-software)<br>[Apply Directly](https://careers-dminc.icims.com/jobs/29496/senior-identity-%26-end-point-security-engineer/job) |
 
-[← Previous](exclusive-3.md) · Page 4 of 4
+[← Previous](united-states-4.md) · Page 5 of 5
 
-**[Browse All 23,040 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 22,952 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
