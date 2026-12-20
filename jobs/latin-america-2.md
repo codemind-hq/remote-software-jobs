@@ -4,16 +4,16 @@
 
 Remote jobs whose posting names Latin America or a region it is part of. 9 more are [open worldwide](worldwide.md).
 
-102 jobs from the last 7 days, newest first. Updated 2026-12-20 00:00 UTC.
+102 jobs from the last 7 days, newest first. Updated 2026-12-20 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior Mobile App Developer**<br>Remotebase<br>Ionic, React, TypeScript, Xcode | Brazil | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-mobile-app-developer-remotebase-6b209ad974ff19b642629fa6?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/remotebase/j/504896FCC0) |
-| **Developer .NET Master, Brazil**<br>CI&amp;T<br>C#, SQL Server, SOAP, REST | Brazil | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/developer-net-master-brazil-ci-t-6b1f46cea76ec529db190e49?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/ciandt/1ef0a224-1818-4926-9311-a92fd3a5072c/apply) |
+| **Senior Mobile App Developer**<br>Remotebase<br>Ionic, React, TypeScript, Xcode | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-mobile-app-developer-remotebase-6b209ad974ff19b642629fa6?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/remotebase/j/504896FCC0) |
+| **Developer .NET Master, Brazil**<br>CI&amp;T<br>C#, SQL Server, SOAP, REST | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/developer-net-master-brazil-ci-t-6b1f46cea76ec529db190e49?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/ciandt/1ef0a224-1818-4926-9311-a92fd3a5072c/apply) |
 
 [← Previous](latin-america.md) · Page 2 of 2
 
-**[Browse All 22,952 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,248 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
