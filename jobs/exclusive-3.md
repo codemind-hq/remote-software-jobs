@@ -4,12 +4,26 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-253 jobs from the last 7 days, newest first. Updated 2026-12-21 00:00 UTC.
+247 jobs from the last 7 days, newest first. Updated 2026-12-21 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Experienced Sitecore Developer**<br>HTML, CSS, JavaScript, TypeScript | Virginia, Tennessee, North Carolina, Texas, Colorado, Maine, Florida or Kentucky | $114K–$175K | 6d | [View Job](https://jobs.codemind.site/jobs/experienced-sitecore-developer-6b21f0661d9402a030419c23?utm_source=github-remote-software) |
+| **Senior Salesforce Platform Engineer**<br>Salesforce, API, SFTP, Apex | US | $99K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-salesforce-platform-engineer-6b21ef181d9402a030418f9c?utm_source=github-remote-software) |
+| **Information Assurance (IA) Security Engineer**<br>Cybersecurity, Network Security, CISSP, Entra ID | US | $80K–$121K | 6d | [View Job](https://jobs.codemind.site/jobs/information-assurance-ia-security-engineer-6b21d5641d9402a030405807?utm_source=github-remote-software) |
+| **#1047 - INFOR Developer**<br>REST, OOP, Test Automation, SQL Server | Latin America | — | 6d | [View Job](https://jobs.codemind.site/jobs/1047-infor-developer-6b20826574ff19b64261999f?utm_source=github-remote-software) |
+| **Senior React Native / React Developer**<br>React Native, React, Next.js, Claude Code | US | $100K–$125K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-react-native-react-developer-6b20c6b974ff19b64264172d?utm_source=github-remote-software) |
+| **M365/Endpoint Engineer**<br>Networking, Network Security, VMware, Hyper-V | US | $90K–$137K | 6d | [View Job](https://jobs.codemind.site/jobs/m365-endpoint-engineer-6b206de974ff19b64260efb9?utm_source=github-remote-software) |
+| **Senior Cloud Security Engineer**<br>Zero Trust | US | $101K–$152K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-cloud-security-engineer-6b206de974ff19b64260efa0?utm_source=github-remote-software) |
+| **Senior Application Security Engineer**<br>SAST, DAST, Burp Suite, Python | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-application-security-engineer-6b20a60574ff19b64262ec7a?utm_source=github-remote-software) |
+| **Senior BPM Developer (AuraQuantic Expert)**<br>REST, C#, .NET, SQL Server | Colombia, Mexico, Peru +2 | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-bpm-developer-auraquantic-expert-6b20668674ff19b64260b373?utm_source=github-remote-software) |
+| **AI Engineer – Forward Deployed Engineering (AI FDE)**<br>Generative AI, RAG, Fine Tuning, Hugging Face | US | $182K–$250K | 6d | [View Job](https://jobs.codemind.site/jobs/ai-engineer-forward-deployed-engineering-ai-fde-6b211d5f74ff19b642671841?utm_source=github-remote-software) |
+| **Distributed Software Architect**<br>Java, Spring, REST, Distributed Systems | US, United Kingdom | — | 6d | [View Job](https://jobs.codemind.site/jobs/distributed-software-architect-6b20d43f74ff19b642647635?utm_source=github-remote-software) |
+| **Senior Infrastructure Engineer**<br>GCP, MongoDB, PostgreSQL, Sentry | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-infrastructure-engineer-6b205f7f74ff19b642605974?utm_source=github-remote-software) |
+| **Senior Forward Deployed Engineer**<br>Data Modeling, AWS, Lambda, ECS | US | $154K–$175K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-forward-deployed-engineer-6b2054af74ff19b6425fd4a1?utm_source=github-remote-software) |
+| **Sr. Forward Deployed Engineer**<br>Data Modeling, AWS, Lambda, ECS | US | $154K–$175K | 6d | [View Job](https://jobs.codemind.site/jobs/sr-forward-deployed-engineer-6b211d5f74ff19b642671847?utm_source=github-remote-software) |
+| **Senior Forward Deployed Software Engineer**<br>Python, Go, C++, REST | US | $170K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-forward-deployed-software-engineer-6b20ad6074ff19b64263239f?utm_source=github-remote-software) |
 | **Senior Frontend Developer (UX, Growth, Conversion)** | Latin America | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-frontend-developer-ux-growth-conversion-6b211d6274ff19b642671a1a?utm_source=github-remote-software) |
-| **Infrastructure Engineer**<br>Azure, Kubernetes, AKS, Terraform | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/infrastructure-engineer-6b208d8874ff19b642622972?utm_source=github-remote-software) |
 | **Senior Salesforce Certified Developer**<br>Salesforce, Apex, JavaScript, Sales Cloud | US | $110K–$140K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-salesforce-certified-developer-6b2054af74ff19b6425fd4d7?utm_source=github-remote-software) |
 | **ETL Developer**<br>Oracle, PL/SQL, Databricks, SOAP | US | $93/hr | 6d | [View Job](https://jobs.codemind.site/jobs/etl-developer-6b2054af74ff19b6425fd4fa?utm_source=github-remote-software) |
 | **Application Developer – Java, FHIR**<br>Spring, REST | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/application-developer-java-fhir-6b2054af74ff19b6425fd500?utm_source=github-remote-software) |
@@ -41,30 +55,10 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Full stack Developer (Python, React)**<br>Python, FastAPI, TypeScript, React | Ukraine, Lithuania, Spain +7 | — | 6d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-python-react-6b1fe78ac177a490547cc5c0?utm_source=github-remote-software) |
 | **QA Engineer – Manual, Automation &amp; AI-Assisted Testing**<br>Playwright, Cypress, Java, Python | India | ₹1500k–1700k | 6d | [View Job](https://jobs.codemind.site/jobs/qa-engineer-manual-automation-ai-assisted-testing-6b252779e56c209d92b17527?utm_source=github-remote-software) |
 | **Senior Backend Engineer (Integrations)**<br>Python, REST, Test Automation, Unit Testing | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-backend-engineer-integrations-6b200e4a1ee60854020f35f6?utm_source=github-remote-software) |
-| **3D Computer Vision Engineer**<br>C++, Python | Ukraine, Lithuania, Moldova +9 | — | 6d | [View Job](https://jobs.codemind.site/jobs/3d-computer-vision-engineer-6b1fe789c177a490547cc530?utm_source=github-remote-software) |
-| **Quantum Software Engineer**<br>Cryptography, Python, C++, Rust | Ukraine, Lithuania, Croatia +23 | — | 6d | [View Job](https://jobs.codemind.site/jobs/quantum-software-engineer-6b1fe78ac177a490547cc606?utm_source=github-remote-software) |
-| **Senior SAP ABAP Developer, S/4HANA**<br>REST, SOAP | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-sap-abap-developer-s-4hana-6b1fe77cc177a490547cc21f?utm_source=github-remote-software) |
-| **Senior Full-Stack Engineer (InnovateNJ)**<br>JavaScript, React, CSS, HTML | US | $144K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-full-stack-engineer-innovatenj-6b211d5774ff19b642671460?utm_source=github-remote-software) |
-| **Senior Fullstack Engineer**<br>Node.js, TypeScript, React, Microservices | Armenia, Poland | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-fullstack-engineer-6b1fd758c177a490547bf4bb?utm_source=github-remote-software) |
-| **Senior Software QA Engineer, Cloud Applications**<br>PHP, Laravel, JavaScript, Vue | Philippines | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-software-qa-engineer-cloud-applications-6b1fe77cc177a490547cc1b3?utm_source=github-remote-software) |
-| **Software Engineer III**<br>JVM, Java, Kotlin, Spring | Germany | — | 6d | [View Job](https://jobs.codemind.site/jobs/software-engineer-iii-6b23abada692f9898248937c?utm_source=github-remote-software) |
-| **Analista Programador/a Java - 100% Remoto (España)**<br>Java, Spring, Microservices, OpenShift | Spain | €22k–24k | 6d | [View Job](https://jobs.codemind.site/jobs/analista-programador-a-java-100-remoto-espana-6b1fcb22c177a490547b7a2b?utm_source=github-remote-software) |
-| **Analista Programador/a Full Stack Java &amp; Angular \| 100% Remoto (España)**<br>Java, Spring, Oracle, OpenShift | Spain | €25k | 6d | [View Job](https://jobs.codemind.site/jobs/analista-programador-a-full-stack-java-angular-100-remoto-espana-6b1fcb22c177a490547b7a31?utm_source=github-remote-software) |
-| **Frontend Engineer for AI Data Annotation**<br>HTML, CSS, JavaScript, React | Anywhere | $25–$60/hr | 6d | [View Job](https://jobs.codemind.site/jobs/frontend-engineer-for-ai-data-annotation-6b1fcb1dc177a490547b770e?utm_source=github-remote-software) |
-| **Remote \| Creative Developer, Frontend**<br>Next.js, React, TypeScript, Figma | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/remote-creative-developer-frontend-6b1f975ea872df560e00878c?utm_source=github-remote-software) |
-| **Remote**<br>Cloud Security, Python, Bash, Terraform | US | $200K–$300K | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b1f975fa872df560e0087b0?utm_source=github-remote-software) |
-| **Remote**<br>Agentic AI, Observability, AWS, GCP | US | $220K–$500K | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b1f975fa872df560e0087c2?utm_source=github-remote-software) |
-| **Remote**<br>JavaScript, TypeScript, HTML, CSS | US | $65–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b1f975fa872df560e0087a4?utm_source=github-remote-software) |
-| **Remote**<br>Claude, Python, Java, Go | US | $65–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b1f975ea872df560e008786?utm_source=github-remote-software) |
-| **Senior IT &amp; Security Engineer**<br>macOS, Linux, Okta, SSO | US | $140K–$170K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-it-security-engineer-6b1fe77bc177a490547cc138?utm_source=github-remote-software) |
-| **Data Engineer**<br>Data Engineering, Data Pipelines, ETL, Data Modeling | US | $96K–$125K | 6d | [View Job](https://jobs.codemind.site/jobs/data-engineer-6b20b01e74ff19b6426350d8?utm_source=github-remote-software) |
-| **DevOps/SRE Engineer**<br>AWS, VPC, Networking, Terraform | Colombia | — | 6d | [View Job](https://jobs.codemind.site/jobs/devops-sre-engineer-6b20964574ff19b642626b93?utm_source=github-remote-software) |
-| **Senior QA Automation Engineer (SDET)**<br>Playwright, TypeScript, Azure DevOps, Test Automation | Colombia | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-qa-automation-engineer-sdet-6b20964574ff19b642626b99?utm_source=github-remote-software) |
-| **Staff Hybrid Cloud Engineer**<br>AWS, Virtualization, Networking, Automation | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/staff-hybrid-cloud-engineer-6b21db771d9402a03040b650?utm_source=github-remote-software) |
 
 [← Previous](exclusive-2.md) · Page 3 of 3
 
-**[Browse All 20,482 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,578 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
