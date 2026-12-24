@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-7 jobs from the last 7 days, newest first. Updated 2026-12-24 00:00 UTC.
+6 jobs from the last 7 days, newest first. Updated 2026-12-24 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -14,9 +14,8 @@ Remote jobs whose posting names countries outside the groups of this list.
 | **Data Ops Engineer**<br>MKS2 Technologies<br>Python, PySpark, SQL, Snowflake | U.S. | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/data-ops-engineer-remote-mks2-technologies-6b2433bcdc7aa352ca32a114?utm_source=github-remote-software)<br>[Apply Directly](https://www.mks2.com/job/6298225004?gh_jid=6298225004) |
 | **Node.js Backend Developer (Fintech / Auto Lending)**<br>Intetics<br>Node.js, Microservices | Uzbekistan | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/node-js-backend-developer-fintech-auto-lending-intetics-6b23fdcea692f989824cd1a6?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/42593A4337) |
 | **Senior Python Full-Stack Developer (ERPNext / Frappe)**<br>Intetics<br>Python, JavaScript, Docker, Azure | Uzbekistan | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-python-full-stack-developer-erpnext-frappe-intetics-6b23fdcea692f989824cd195?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/6364E7FAC1) |
-| **Software Engineer**<br>Jack Henry<br>Unit Testing | within approximately a 70-mile radius of our office locations | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-jack-henry-6b25982979b3dff98282b04c?utm_source=github-remote-software)<br>[Apply Directly](https://jackhenry.avature.net/careers/JobDetail/Software-Engineer/17794) |
 
-**[Browse All 21,400 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,465 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
