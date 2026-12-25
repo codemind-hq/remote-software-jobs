@@ -4,18 +4,16 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-6 jobs from the last 7 days, newest first. Updated 2026-12-24 12:00 UTC.
+4 jobs from the last 7 days, newest first. Updated 2026-12-25 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Security Engineer**<br>Redox<br>Kubernetes, Node.js, TypeScript, Python | continental U.S. | $165K–$190K | 1d | [Details & Match](https://jobs.codemind.site/jobs/staff-security-engineer-redox-6b2ad51da5c8bde133f0f398?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800/apply) |
-| **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
-| **Data Engineer**<br>Climate Cabinet<br>Data Pipelines, ETL, GCP, Airtable | U.S. | $100K–$105K | 5d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-climate-cabinet-6b25dbb716dcf7dd0ac37b3d?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/climatecabinet/jobs/5331546007) |
-| **Data Ops Engineer**<br>MKS2 Technologies<br>Python, PySpark, SQL, Snowflake | U.S. | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/data-ops-engineer-remote-mks2-technologies-6b2433bcdc7aa352ca32a114?utm_source=github-remote-software)<br>[Apply Directly](https://www.mks2.com/job/6298225004?gh_jid=6298225004) |
-| **Node.js Backend Developer (Fintech / Auto Lending)**<br>Intetics<br>Node.js, Microservices | Uzbekistan | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/node-js-backend-developer-fintech-auto-lending-intetics-6b23fdcea692f989824cd1a6?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/42593A4337) |
-| **Senior Python Full-Stack Developer (ERPNext / Frappe)**<br>Intetics<br>Python, JavaScript, Docker, Azure | Uzbekistan | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-python-full-stack-developer-erpnext-frappe-intetics-6b23fdcea692f989824cd195?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/intetics-2/j/6364E7FAC1) |
+| **Staff Security Engineer**<br>Redox<br>Kubernetes, Node.js, TypeScript, Python | continental U.S. | $165K–$190K | 2d | [Details & Match](https://jobs.codemind.site/jobs/staff-security-engineer-redox-6b2ad51da5c8bde133f0f398?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800/apply) |
+| **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
+| **Back-End Software and Database Engineer**<br>Prima Chefs<br>REST, SQL, AWS, Linux | US | $120K–$160K | 5d | [Details & Match](https://jobs.codemind.site/jobs/back-end-software-and-database-engineer-prima-chefs-inc-6b2a7c4ea5c8bde133ec6629?utm_source=github-remote-software)<br>[Apply Directly](https://primachefsinc.applytojob.com/apply/7CICth2rXB/BackEnd-Software-And-Database-Engineer) |
+| **Data Engineer**<br>Climate Cabinet<br>Data Pipelines, ETL, GCP, Airtable | U.S. | $100K–$105K | 6d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-climate-cabinet-6b25dbb716dcf7dd0ac37b3d?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/climatecabinet/jobs/5331546007) |
 
-**[Browse All 21,465 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,705 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
