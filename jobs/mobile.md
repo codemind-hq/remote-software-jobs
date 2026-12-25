@@ -4,7 +4,7 @@
 
 Remote Mobile jobs, with the countries each one hires in.
 
-10 jobs from the last 7 days, newest first. Updated 2026-12-25 00:00 UTC.
+9 jobs from the last 7 days, newest first. Updated 2026-12-25 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -13,13 +13,12 @@ Remote Mobile jobs, with the countries each one hires in.
 | **Software Developer**<br>Magnolia River<br>C#, .NET, JSON, XML | US | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-magnolia-river-6b2ad738a5c8bde133f10921?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting2.ultipro.com/MAG1011MRII/JobBoard/f252e3bc-add1-45d5-9e86-761ec9fea05e/OpportunityDetail?opportunityId=8b543f96-be8d-448a-9f74-2f8a9aeb203c) |
 | **Mobile App Developer**<br>ADDMORE Outsourcing<br>iOS, Android, React Native, Flutter | US | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/mobile-app-developer-addmore-outsourcing-inc-6b2aa558a5c8bde133ee5f97?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/7X735955) |
 | **Senior Mobile Engineer, iOS &amp; Android**<br>Hilo by Aktiia<br>iOS, Android, Swift, SwiftUI | Germany, Spain, Portugal +3 | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-mobile-engineer-ios-android-hilo-by-aktiia-6b2aa5c4a5c8bde133ee6ab9?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/hilobyaktiia/j/A3981964F7) |
-| **iOS Developer (Mid)**<br>Digital Forms<br>Swift, SwiftUI, UIKit, MVVM | Poland | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/ios-developer-mid-digital-forms-6b2a5646a5c8bde133ea320d?utm_source=github-remote-software)<br>[Apply Directly](https://digitalforms.recruitee.com/o/ios-developer-mid/c/new) |
+| **iOS Developer (Mid)**<br>Digital Forms<br>Swift, SwiftUI, UIKit, MVVM | Poland | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/ios-developer-mid-digital-forms-6b2a5646a5c8bde133ea320d?utm_source=github-remote-software)<br>[Apply Directly](https://digitalforms.recruitee.com/o/ios-developer-mid/c/new) |
 | **iOS Engineer**<br>Deploja<br>iOS, Android, API Design, Swift | Sweden | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/ios-engineer-deploja-6b29bfb80e9c9bc81468b2fe?utm_source=github-remote-software)<br>[Apply Directly](https://career.deploja.se/jobs/8925525-ios-engineer) |
 | **Node + React Native Engineer**<br>BEON.tech<br>TypeScript, React Native, Cypress, Playwright | Brazil, Chile, Costa Rica +2 | $6K/mo | 6d | [Details & Match](https://jobs.codemind.site/jobs/node-react-native-engineer-beon-tech-6b25b0384c69666ed3819807?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/beon/j/98ADDDC643) |
 | **iOS / Android Developer**<br>Movilges IT Consulting<br>iOS, Swift, SwiftUI, Android | Portugal | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ios-android-developer-movilges-it-consulting-6b253e6ee56c209d92b295ec?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/movilges/job/3W7V58YW) |
-| **React Software Developer (12-month contract) - WFH, Dayshift**<br>Jobs360<br>React Native, C#, API, SQL Server | Philippines | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/react-software-developer-12-month-contract-wfh-dayshift-jobs360-6b24a586e16b219e97ec5d1d?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/jobs360/job/93V8YW9Y) |
 
-**[Browse All 21,705 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,554 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
