@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-4 jobs from the last 7 days, newest first. Updated 2026-12-26 00:00 UTC.
+4 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -13,7 +13,7 @@ Remote jobs whose posting names countries outside the groups of this list.
 | **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
 | **Back-End Software and Database Engineer**<br>Prima Chefs<br>REST, SQL, AWS, Linux | US | $120K–$160K | 6d | [Details & Match](https://jobs.codemind.site/jobs/back-end-software-and-database-engineer-prima-chefs-inc-6b2a7c4ea5c8bde133ec6629?utm_source=github-remote-software)<br>[Apply Directly](https://primachefsinc.applytojob.com/apply/7CICth2rXB/BackEnd-Software-And-Database-Engineer) |
 
-**[Browse All 21,550 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,442 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

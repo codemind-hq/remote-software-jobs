@@ -4,17 +4,17 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-5 jobs from the last 7 days, newest first. Updated 2026-12-26 00:00 UTC.
+5 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **DO-178C Embedded Software Developer**<br>Scalian<br>C, C++, RTOS, Unit Testing | Canada | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/do-178c-embedded-software-developer-scalian-6b2af7eaa5c8bde133f2d6d6?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Scalian/744000168616349-do-178c-embedded-software-developer?oga=true) |
-| **Lead Embedded Software Engineer**<br>STR<br>C++, Signal Processing, MATLAB, CUDA | US | $174K–$225K | 3d | [Details & Match](https://jobs.codemind.site/jobs/lead-embedded-software-engineer-str-6b2b079c4c179bf5a7ca6442?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738281006) |
-| **(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)**<br>Heartbeat AI<br>Go, MQTT, WAN, VPN | Germany | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-device-connectivity-go-m-f-d-heartbeat-ai-gmbh-6b2942b9d3ad971fd3b2bb5a?utm_source=github-remote-software)<br>[Apply Directly](https://1komma5grad.jobs.personio.com/job/2946029) |
-| **Senior Firmware Developer**<br>Copeland<br>C, C++, MQTT, I2C | US | $125K–$145K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-firmware-developer-copeland-6b298fa90e9c9bc8146619ee?utm_source=github-remote-software)<br>[Apply Directly](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Remote---US/Sr-Firmware-Developer_JR120461) |
+| **Lead Embedded Software Engineer**<br>STR<br>C++, Signal Processing, MATLAB, CUDA | US | $174K–$225K | 4d | [Details & Match](https://jobs.codemind.site/jobs/lead-embedded-software-engineer-str-6b2b079c4c179bf5a7ca6442?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738281006) |
+| **(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)**<br>Heartbeat AI<br>Go, MQTT, WAN, VPN | Germany | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-device-connectivity-go-m-f-d-heartbeat-ai-gmbh-6b2942b9d3ad971fd3b2bb5a?utm_source=github-remote-software)<br>[Apply Directly](https://1komma5grad.jobs.personio.com/job/2946029) |
 | **Principal Firmware Engineer**<br>Livanova<br>C, Oscilloscope, Git | US | $150K–$180K | 5d | [Details & Match](https://jobs.codemind.site/jobs/principal-firmware-engineer-livanova-6b2959280e9c9bc814633c59?utm_source=github-remote-software)<br>[Apply Directly](https://livanova.wd5.myworkdayjobs.com/Search/job/US_Remote/Principal-Firmware-Engineer_JR-14942) |
+| **Senior Firmware Developer**<br>Copeland<br>C, C++, MQTT, I2C | US | $125K–$145K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-firmware-developer-copeland-6b298fa90e9c9bc8146619ee?utm_source=github-remote-software)<br>[Apply Directly](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Remote---US/Sr-Firmware-Developer_JR120461) |
 
-**[Browse All 21,550 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,442 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

@@ -4,14 +4,14 @@
 
 Manager remote jobs, with the countries each one hires in.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-26 00:00 UTC.
+2 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Directeur(ice), Infrastructure et Cybersécurité**<br>Harris Computer<br>Linux, Virtualization, Azure, AWS | Canada | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/directeur-ice-infrastructure-et-cybersecurite-harris-computer-6b297c9a0e9c9bc814652419?utm_source=github-remote-software)<br>[Apply Directly](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Quebec-Canada/Directeur-ice---Infrastructure-et-Cyberscurit_R0475583-2) |
+| **Directeur(ice), Infrastructure et Cybersécurité**<br>Harris Computer<br>Linux, Virtualization, Azure, AWS | Canada | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/directeur-ice-infrastructure-et-cybersecurite-harris-computer-6b297c9a0e9c9bc814652419?utm_source=github-remote-software)<br>[Apply Directly](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Quebec-Canada/Directeur-ice---Infrastructure-et-Cyberscurit_R0475583-2) |
 | **Directeur(ice), Infrastructure et Cybersécurité**<br>Harriscomputer<br>Linux, Virtualization, Azure, AWS | Canada | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/directeur-ice-infrastructure-et-cybersecurite-harriscomputer-6b2993f30e9c9bc8146656b9?utm_source=github-remote-software)<br>[Apply Directly](https://harriscomputer.wd3.myworkdayjobs.com/GBS/job/Quebec-Canada/Directeur-ice---Infrastructure-et-Cyberscurit_R0475583) |
 
-**[Browse All 21,550 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,442 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
