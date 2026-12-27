@@ -4,16 +4,15 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-4 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-27 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Security Engineer**<br>Redox<br>Kubernetes, Node.js, TypeScript, Python | continental U.S. | $165K–$190K | 3d | [Details & Match](https://jobs.codemind.site/jobs/staff-security-engineer-redox-6b2ad51da5c8bde133f0f398?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800/apply) |
-| **Senior Software Developer**<br>Return on Investment<br>C#, .NET, React, SQL | UK | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-return-on-investment-ltd-6b2d48cf8168beb59c2eb66f?utm_source=github-remote-software)<br>[Apply Directly](https://returnoninvestment.teamtailor.com/jobs/8937094-senior-software-developer) |
-| **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
-| **Back-End Software and Database Engineer**<br>Prima Chefs<br>REST, SQL, AWS, Linux | US | $120K–$160K | 6d | [Details & Match](https://jobs.codemind.site/jobs/back-end-software-and-database-engineer-prima-chefs-inc-6b2a7c4ea5c8bde133ec6629?utm_source=github-remote-software)<br>[Apply Directly](https://primachefsinc.applytojob.com/apply/7CICth2rXB/BackEnd-Software-And-Database-Engineer) |
+| **Staff Security Engineer**<br>Redox<br>Kubernetes, Node.js, TypeScript, Python | continental U.S. | $165K–$190K | 4d | [Details & Match](https://jobs.codemind.site/jobs/staff-security-engineer-redox-6b2ad51da5c8bde133f0f398?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800/apply) |
+| **Senior Software Developer**<br>Return on Investment<br>C#, .NET, React, SQL | UK | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-return-on-investment-ltd-6b2d48cf8168beb59c2eb66f?utm_source=github-remote-software)<br>[Apply Directly](https://returnoninvestment.teamtailor.com/jobs/8937094-senior-software-developer) |
+| **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
 
-**[Browse All 21,442 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,404 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

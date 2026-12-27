@@ -4,21 +4,19 @@
 
 Remote Backend jobs, with the countries each one hires in.
 
-107 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
+105 jobs from the last 7 days, newest first. Updated 2026-12-27 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Sr. Identity Management Engineer (Ping IDM)**<br>Identity Fusion<br>JavaScript, Groovy, Java, REST | US | $125K | 5d | [Details & Match](https://jobs.codemind.site/jobs/sr-identity-management-engineer-ping-idm-identity-fusion-inc-6b29bfb60e9c9bc81468b246?utm_source=github-remote-software)<br>[Apply Directly](https://identityfusion.bamboohr.com/careers/91) |
-| **Junior Backend Engineer (Java), Clio**<br>Suntech Innovation<br>Java, Spring, SQL, OOP | Ukraine | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/junior-backend-engineer-java-clio-suntech-innovation-6b2931abd85f85825033a324?utm_source=github-remote-software)<br>[Apply Directly](https://suntechinnovation.bamboohr.com/careers/253) |
-| **Senior Backend Engineer, GraphQL**<br>Airbnb<br>GraphQL, Kotlin, CI/CD | US | $196K–$230K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-backend-engineer-graphql-airbnb-6b29c0770e9c9bc81468c479?utm_source=github-remote-software)<br>[Apply Directly](https://careers.airbnb.com/positions/8502470?gh_jid=8502470) |
-| **SAP Integration Suite Senior Developer**<br>CACI International<br>SFTP, REST, SOAP, JDBC | US | $99K–$207K | 5d | [Details & Match](https://jobs.codemind.site/jobs/sap-integration-suite-senior-developer-caci-international-inc-6b299f910e9c9bc8146735cf?utm_source=github-remote-software)<br>[Apply Directly](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/SAP-Integration-Suite-Senior-Developer_336410) |
-| **Software Architect**<br>DraftKings<br>Distributed Systems, Kafka, Go, .NET | US | $185K–$232K | 5d | [Details & Match](https://jobs.codemind.site/jobs/software-architect-draftkings-inc-6b294193d3ad971fd3b2a963?utm_source=github-remote-software)<br>[Apply Directly](https://draftkings.wd1.myworkdayjobs.com/DraftKings/job/Remote---US/Software-Architect_JR15572-1) |
-| **Back-End Software and Database Engineer**<br>Prima Chefs<br>REST, SQL, AWS, Linux | US | $120K–$160K | 6d | [Details & Match](https://jobs.codemind.site/jobs/back-end-software-and-database-engineer-prima-chefs-inc-6b2a7c4ea5c8bde133ec6629?utm_source=github-remote-software)<br>[Apply Directly](https://primachefsinc.applytojob.com/apply/7CICth2rXB/BackEnd-Software-And-Database-Engineer) |
-| **Senior Java Developer**<br>The Codest<br>Java, Microservices, Distributed Systems, Test Automation | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-java-developer-the-codest-6b26b92e16dcf7dd0acd9fd9?utm_source=github-remote-software)<br>[Apply Directly](https://thecodest.recruitee.com/o/sr-jv-dev-bam/c/new) |
+| **Sr. Identity Management Engineer (Ping IDM)**<br>Identity Fusion<br>JavaScript, Groovy, Java, REST | US | $125K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-identity-management-engineer-ping-idm-identity-fusion-inc-6b29bfb60e9c9bc81468b246?utm_source=github-remote-software)<br>[Apply Directly](https://identityfusion.bamboohr.com/careers/91) |
+| **Junior Backend Engineer (Java), Clio**<br>Suntech Innovation<br>Java, Spring, SQL, OOP | Ukraine | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-backend-engineer-java-clio-suntech-innovation-6b2931abd85f85825033a324?utm_source=github-remote-software)<br>[Apply Directly](https://suntechinnovation.bamboohr.com/careers/253) |
+| **Principal Software Engineer, ATS Modernization**<br>isolved<br>PHP, JavaScript, HTML, Unit Testing | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-ats-modernization-isolved-6b29b8850e9c9bc814685082?utm_source=github-remote-software)<br>[Apply Directly](https://isolved.isolvedhire.com/jobs/1925948) |
+| **Software Engineer II**<br>Rochester<br>HL7, FHIR, REST, JSON | US | $71K–$106K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-rochester-6b299d060e9c9bc81466f70e?utm_source=github-remote-software)<br>[Apply Directly](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/30-Corporate-Woods/Software-Engineer-II_R277197) |
+| **Software Architect**<br>DraftKings<br>Distributed Systems, Kafka, Go, .NET | US | $185K–$232K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-architect-draftkings-inc-6b294193d3ad971fd3b2a963?utm_source=github-remote-software)<br>[Apply Directly](https://draftkings.wd1.myworkdayjobs.com/DraftKings/job/Remote---US/Software-Architect_JR15572-1) |
 
 [← Previous](backend.md) · Page 2 of 2
 
-**[Browse All 21,442 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,404 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
