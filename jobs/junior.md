@@ -4,21 +4,19 @@
 
 Junior remote jobs, with the countries each one hires in.
 
-9 jobs from the last 7 days, newest first. Updated 2026-12-28 00:00 UTC.
+7 jobs from the last 7 days, newest first. Updated 2026-12-28 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Junior Software QA Tester - Contingent**<br>Aretum<br>Python, Java, Test Automation, Agile | US | $80K–$110K | 3d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-qa-tester-contingent-aretum-6b2dbf899856b73336f9ce0d?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/aretum/j/28FBA4E8D6) |
+| **Junior Software QA Tester - Contingent**<br>Aretum<br>Python, Java, Test Automation, Agile | US | $80K–$110K | 4d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-qa-tester-contingent-aretum-6b2dbf899856b73336f9ce0d?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/aretum/j/28FBA4E8D6) |
 | **Cybersecurity Engineer, Junior**<br>Cherokee Federal<br>Nessus, Penetration Testing | US | $104K–$108K | 4d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-junior-cherokee-federal-6b2c4a1dbdce5da779a22b40?utm_source=github-remote-software)<br>[Apply Directly](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/44795) |
-| **Junior Software Developer – IMDS CDB/MSM**<br>Diné Development<br>C#, SQL, Git, Bitbucket | US | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-imds-cdb-msm-dine-development-corporation-6b2bf73ab803120271cc9ed2?utm_source=github-remote-software)<br>[Apply Directly](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524) |
+| **Junior Software Developer – IMDS CDB/MSM**<br>Diné Development<br>C#, SQL, Git, Bitbucket | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-imds-cdb-msm-dine-development-corporation-6b2bf73ab803120271cc9ed2?utm_source=github-remote-software)<br>[Apply Directly](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524) |
 | **Junior Amazon Connect Developer**<br>Miratech<br>AWS, DynamoDB, S3, CloudWatch | India | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/junior-amazon-connect-developer-miratech-6b2a6e71a5c8bde133eb9e38?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Miratech1/744000168513429-junior-amazon-connect-developer?oga=true) |
 | **Junior/Middle QA Engineer**<br>N-iX | Ukraine | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-middle-qa-engineer-n-ix-6b29c97ca5c8bde133e3717b?utm_source=github-remote-software)<br>[Apply Directly](https://careers.n-ix.com/jobs/5084788101?gh_jid=5084788101) |
 | **Desenvolvedor Fullstack - Júnior**<br>FCamara Consulting &amp; Training<br>TypeScript, Node.js, React, Design Patterns | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-fullstack-junior-fcamara-consulting-training-6b29bfb60e9c9bc81468b276?utm_source=github-remote-software)<br>[Apply Directly](https://fcamara.gupy.io/jobs/13059276) |
 | **Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)**<br>Montreal \| Tecnologia e Inovação<br>Java, SQL, OOP, Oracle | Brazil | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-java-junior-trainee-exclusiva-pcd-montreal-tecnologia-e-inovacao-6b29abb40e9c9bc81467caf6?utm_source=github-remote-software)<br>[Apply Directly](https://montreal.gupy.io/jobs/13054574) |
-| **Junior Full Stack Web Developer: C#, ASP.NET (SaaS)**<br>Vastian<br>C#, .NET, MVC, SQL | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-full-stack-web-developer-c-asp-net-saas-vastian-6b295a7a0e9c9bc8146351c3?utm_source=github-remote-software)<br>[Apply Directly](https://vastian.isolvedhire.com/jobs/1925416) |
-| **Junior Machine Learning Engineer**<br>Weekday AI<br>Machine Learning, Python, Model Evaluation | US | $115K–$230K | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-machine-learning-engineer-weekday-ai-6b28d01258cd0bdff12957bf?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/weekday-1/j/D276E439B7) |
 
-**[Browse All 21,454 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,387 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

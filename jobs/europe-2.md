@@ -2,9 +2,9 @@
 
 [← All jobs](../README.md) · [← Previous](europe.md) · Page 2 of 2
 
-Remote jobs whose posting names Europe or a region it is part of. 16 more are [open worldwide](worldwide.md).
+Remote jobs whose posting names Europe or a region it is part of. 14 more are [open worldwide](worldwide.md).
 
-128 jobs from the last 7 days, newest first. Updated 2026-12-28 00:00 UTC.
+116 jobs from the last 7 days, newest first. Updated 2026-12-28 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -24,22 +24,10 @@ Remote jobs whose posting names Europe or a region it is part of. 16 more are [o
 | **Fullstack Developer**<br>BETBY<br>JavaScript, TypeScript, React, Vue | Spain, Latvia, Armenia +2 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/fullstack-developer-betby-6b292987a9b9420f888606da?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/betby/j/7DDEF3D8FC) |
 | **DevOps Control Plane Engineer (Crossplane Focus)**<br>Intellias<br>The role focuses on a DevOps control plane, with Crossplane as the stated technical focus. | Bulgaria, Croatia, Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/devops-control-plane-engineer-crossplane-focus-intellias-6b2a576ca5c8bde133ea4c28?utm_source=github-remote-software)<br>[Apply Directly](https://career.intellias.com/vacancy/devops-control-plane-engineer-crossplane-focus-31368/) |
 | **Senior Backend Engineer**<br>Sava.health<br>Go, API, DNS, Containerization | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-backend-engineer-sava-health-6b2add72a5c8bde133f155e9?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/sava.health/1434158c-8a8e-4a89-a2d3-4d0bd0570ecc/application) |
-| **Software Engineer - Computational**<br>Kope AI<br>C#, .NET, Design Patterns, Git | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-computational-kope-ai-ltd-6b292d04a9b9420f8886380d?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/kope-dot-a-i/j/B8C9A1F0A9) |
-| **Lead Software Engineer**<br>Kope AI<br>C#, .NET, Design Patterns, Distributed Systems | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-software-engineer-kope-ai-ltd-6b292d04a9b9420f88863802?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/kope-dot-a-i/j/EB08F58718) |
-| **Growth Engineer – Outbound &amp; Data Automation (m/w/d)**<br>eFLY Marketplace Services<br>DNS, Webhooks, API, Automation | Germany | €42k–60k | 6d | [Details & Match](https://jobs.codemind.site/jobs/growth-engineer-outbound-data-automation-m-w-d-efly-marketplace-services-gmbh-6b28fd9858cd0bdff12be6de?utm_source=github-remote-software)<br>[Apply Directly](https://join.com/companies/efly-amz/17058691-growth-engineer-outbound-und-data-automation-m-w-d) |
-| **Senior IT Systems Engineer (Linux)**<br>noris network AG<br>Linux, Ubuntu, RHEL, Nginx | Germany | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-it-systems-engineer-linux-noris-network-ag-6b291b6901a8fcbb77e197e2?utm_source=github-remote-software)<br>[Apply Directly](https://join.com/companies/noris/17058546-senior-it-systems-engineer-linux) |
-| **Full Stack Engineer**<br>Ialmme<br>Go, TypeScript, React, REST | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-engineer-ialmme-6b291b1f01a8fcbb77e193d9?utm_source=github-remote-software)<br>[Apply Directly](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ciklum-career/job/5437) |
-| **Mobile QA Engineer**<br>Art2Hire Tech Recruiters<br>iOS, Android, SQL, CI/CD | Ukraine | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/mobile-qa-engineer-art2hire-tech-recruiters-6b28f27358cd0bdff12b58d6?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/art2hire-openings/job/X97WYYYR) |
-| **Desarrollador/a Full Stack Angular y .NET**<br>Seidor Gesein<br>Angular, .NET, UML, Scrum | Spain | €40k–45k/yr | 6d | [Details & Match](https://jobs.codemind.site/jobs/desarrollador-a-full-stack-angular-y-net-seidor-gesein-6b28f0c458cd0bdff12b42f0?utm_source=github-remote-software)<br>[Apply Directly](https://join.com/companies/serbyteit/17058108-desarrollador-a-full-stack-angular-y-net) |
-| **Senior .NET Developer**<br>8 West Consulting<br>C#, .NET, REST, SQL Server | Ireland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-net-developer-8-west-consulting-6b29542f0e9c9bc81462f335?utm_source=github-remote-software)<br>[Apply Directly](https://8westconsulting.recruitee.com/o/senior-net-developer/c/new) |
-| **Forward Deployed Engineer**<br>Stuut<br>Data Pipelines, LLM, NetSuite, SAP | United Kingdom | $150K–$240K | 6d | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-stuut-6b29c1620e9c9bc81468d619?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/stuut-ai/af4f733b-5dfa-43dc-a926-940ef0b2faaa/application) |
-| **(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)**<br>Heartbeat AI<br>Go, MQTT, WAN, VPN | Germany | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-device-connectivity-go-m-f-d-heartbeat-ai-gmbh-6b2942b9d3ad971fd3b2bb5a?utm_source=github-remote-software)<br>[Apply Directly](https://1komma5grad.jobs.personio.com/job/2946029) |
-| **Staff Backend Engineer (Go), Application Lifecycle**<br>GitLab<br>Go, Kubernetes, Helm, Terraform | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-backend-engineer-go-application-lifecycle-gitlab-6b28f38b58cd0bdff12b6243?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/gitlab/jobs/8982684002) |
-| **Senior Cloud Engineer für Identity &amp; Access Management (m/w/d)**<br>Datev<br>OAuth, Linux, Kubernetes, Jenkins | Germany | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-cloud-engineer-fur-identity-access-management-m-w-d-datev-6b2914c301a8fcbb77e11ade?utm_source=github-remote-software)<br>[Apply Directly](https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nuremberg/Senior-Cloud-Engineer-fr-Identity---Access-Management--m-w-d-_ID15884-1) |
 
 [← Previous](europe.md) · Page 2 of 2
 
-**[Browse All 21,454 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,387 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
