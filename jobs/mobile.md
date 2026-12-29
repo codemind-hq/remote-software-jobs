@@ -4,7 +4,7 @@
 
 Remote Mobile jobs, with the countries each one hires in.
 
-8 jobs from the last 7 days, newest first. Updated 2026-12-29 00:00 UTC.
+7 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -15,9 +15,8 @@ Remote Mobile jobs, with the countries each one hires in.
 | **Software Developer**<br>Magnolia River<br>C#, .NET, JSON, XML | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-magnolia-river-6b2ad738a5c8bde133f10921?utm_source=github-remote-software)<br>[Apply Directly](https://recruiting2.ultipro.com/MAG1011MRII/JobBoard/f252e3bc-add1-45d5-9e86-761ec9fea05e/OpportunityDetail?opportunityId=8b543f96-be8d-448a-9f74-2f8a9aeb203c) |
 | **Mobile App Developer**<br>ADDMORE Outsourcing<br>iOS, Android, React Native, Flutter | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/mobile-app-developer-addmore-outsourcing-inc-6b2aa558a5c8bde133ee5f97?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/7X735955) |
 | **Senior Mobile Engineer, iOS &amp; Android**<br>Hilo by Aktiia<br>iOS, Android, Swift, SwiftUI | Germany, Spain, Portugal +3 | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-mobile-engineer-ios-android-hilo-by-aktiia-6b2aa5c4a5c8bde133ee6ab9?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/hilobyaktiia/j/A3981964F7) |
-| **iOS Developer (Mid)**<br>Digital Forms<br>Swift, SwiftUI, UIKit, MVVM | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ios-developer-mid-digital-forms-6b2a5646a5c8bde133ea320d?utm_source=github-remote-software)<br>[Apply Directly](https://digitalforms.recruitee.com/o/ios-developer-mid/c/new) |
 
-**[Browse All 21,340 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

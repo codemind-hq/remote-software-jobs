@@ -4,15 +4,15 @@
 
 Junior remote jobs, with the countries each one hires in.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-29 00:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Cybersecurity Engineer, Junior**<br>Cherokee Federal<br>Nessus, Penetration Testing | US | $104K–$108K | 5d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-junior-cherokee-federal-6b2c4a1dbdce5da779a22b40?utm_source=github-remote-software)<br>[Apply Directly](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/44795) |
-| **Junior Software Developer – IMDS CDB/MSM**<br>Diné Development<br>C#, SQL, Git, Bitbucket | US | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-imds-cdb-msm-dine-development-corporation-6b2bf73ab803120271cc9ed2?utm_source=github-remote-software)<br>[Apply Directly](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524) |
+| **Junior Software Developer – IMDS CDB/MSM**<br>Diné Development<br>C#, SQL, Git, Bitbucket | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-imds-cdb-msm-dine-development-corporation-6b2bf73ab803120271cc9ed2?utm_source=github-remote-software)<br>[Apply Directly](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524) |
 | **Junior Amazon Connect Developer**<br>Miratech<br>AWS, DynamoDB, S3, CloudWatch | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-amazon-connect-developer-miratech-6b2a6e71a5c8bde133eb9e38?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Miratech1/744000168513429-junior-amazon-connect-developer?oga=true) |
 
-**[Browse All 21,340 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

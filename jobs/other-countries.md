@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-29 00:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -12,7 +12,7 @@ Remote jobs whose posting names countries outside the groups of this list.
 | **Senior Software Developer**<br>Return on Investment<br>C#, .NET, React, SQL | UK | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-return-on-investment-ltd-6b2d48cf8168beb59c2eb66f?utm_source=github-remote-software)<br>[Apply Directly](https://returnoninvestment.teamtailor.com/jobs/8937094-senior-software-developer) |
 | **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
 
-**[Browse All 21,340 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

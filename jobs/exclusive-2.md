@@ -4,20 +4,16 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-remote-software) shows the employer and the link to apply.
 
-106 jobs from the last 7 days, newest first. Updated 2026-12-29 00:00 UTC.
+102 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Full-Stack Engineer (Mid–Senior Level) – US-Based**<br>Python, JavaScript, TypeScript, AWS | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/full-stack-engineer-mid-senior-level-us-based-6b2a5769a5c8bde133ea4a8f?utm_source=github-remote-software) |
-| **Senior ServiceNow Front-End / UI Builder Developer**<br>ServiceNow, JavaScript, HTML, CSS | Egypt | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-servicenow-front-end-ui-builder-developer-6b2a576da5c8bde133ea4c54?utm_source=github-remote-software) |
-| **Senior ServiceNow Front-End / UI Builder Developer**<br>ServiceNow, JavaScript, HTML, CSS | Egypt | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-servicenow-front-end-ui-builder-developer-6b2a575ea5c8bde133ea479e?utm_source=github-remote-software) |
-| **Site Reliability Engineer**<br>Linux, Kubernetes, GCP, AWS | India | — | 6d | [View Job](https://jobs.codemind.site/jobs/site-reliability-engineer-6b2a1774a5c8bde133e749a8?utm_source=github-remote-software) |
-| **Full Stack Developer (Senior)**<br>C#, .NET, Angular, SQL Server | Philippines | — | 6d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-senior-6b2a00fba5c8bde133e6168d?utm_source=github-remote-software) |
-| **Senior Threat Intelligence Platform Engineer**<br>Python, Go, CI/CD, Data Pipelines | US | $180K–$212K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-threat-intelligence-platform-engineer-6b2a5760a5c8bde133ea485c?utm_source=github-remote-software) |
+| **Remote Sensing Software Engineer**<br>Image Processing, Signal Processing, Python, OOP | US | — | 6d | [View Job](https://jobs.codemind.site/jobs/remote-sensing-software-engineer-6b2a9b13a5c8bde133edec73?utm_source=github-remote-software) |
+| **👨🏻💻 \| FullStack Developer (Java 6 + React/Angular) \| Mid-level**<br>Java, React, Angular, Oracle | Brazil | — | 6d | [View Job](https://jobs.codemind.site/jobs/fullstack-developer-java-6-react-angular-mid-level-6b2ac24aa5c8bde133f01a48?utm_source=github-remote-software) |
 
 [← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 21,340 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
