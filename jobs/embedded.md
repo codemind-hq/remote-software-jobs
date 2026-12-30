@@ -4,13 +4,9 @@
 
 Remote Embedded jobs, with the countries each one hires in.
 
-1 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
+_No jobs this week._
 
-| Job | Location | Salary | Posted | Links |
-|:--|:--|:--|:--:|:--|
-| **DO-178C Embedded Software Developer**<br>Scalian<br>C, C++, RTOS, Unit Testing | Canada | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/do-178c-embedded-software-developer-scalian-6b2af7eaa5c8bde133f2d6d6?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Scalian/744000168616349-do-178c-embedded-software-developer?oga=true) |
-
-**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,357 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

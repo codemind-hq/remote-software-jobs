@@ -4,15 +4,13 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
+1 jobs from the last 7 days, newest first. Updated 2026-12-30 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Security Engineer**<br>Redox<br>Kubernetes, Node.js, TypeScript, Python | continental U.S. | $165K–$190K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-security-engineer-redox-6b2ad51da5c8bde133f0f398?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800/apply) |
-| **Senior Software Developer**<br>Return on Investment<br>C#, .NET, React, SQL | UK | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-return-on-investment-ltd-6b2d48cf8168beb59c2eb66f?utm_source=github-remote-software)<br>[Apply Directly](https://returnoninvestment.teamtailor.com/jobs/8937094-senior-software-developer) |
-| **DevOps Engineer (Nighttime) - English**<br>Grow-Talent.com<br>CI/CD, Jenkins, CircleCI, Containerization | Armenia | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-nighttime-english-grow-talent-com-6b2a76b0a5c8bde133ec1ad0?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/grow-talentcom/job/QXW73963) |
+| **Senior Software Engineer, AI Engineering**<br>Kin Insurance<br>API, MCP, LLM | one of the states listed above or Ontario | $122K–$153K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ai-engineering-kin-insurance-6b33de67901182e74c97c1b4?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f/application) |
 
-**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,357 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

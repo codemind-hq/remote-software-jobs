@@ -4,15 +4,18 @@
 
 Junior remote jobs, with the countries each one hires in.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
+6 jobs from the last 7 days, newest first. Updated 2026-12-30 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Cybersecurity Engineer, Junior**<br>Cherokee Federal<br>Nessus, Penetration Testing | US | $104K–$108K | 5d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-junior-cherokee-federal-6b2c4a1dbdce5da779a22b40?utm_source=github-remote-software)<br>[Apply Directly](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/44795) |
+| **Infrastructure Engineer I**<br>Topgolf<br>VMware, Firewall, VPN, DNS | US | — | today | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-engineer-i-topgolf-6b3438ee901182e74c9bec28?utm_source=github-remote-software)<br>[Apply Directly](https://topgolf.wd501.myworkdayjobs.com/TopgolfCareers/job/TG---Remote/Infrastructure-Engineer-I_JR2023-23926) |
+| **Desenvolvedor(a) de Software Jr/Pleno \| Cloud AWS**<br>Reply<br>AWS, REST, Git, Version Control | Brazil | — | today | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-a-de-software-jr-pleno-cloud-aws-reply-6b341fa6901182e74c9ac77d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.quickin.io/reply/jobs/6b34010849df7e0013c21425) |
+| **Workday Integration Engineer (Remote) 936-1**<br>The Employee Connect<br>Workday | US | $160K | today | [Details & Match](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-the-employee-connect-6b332b93901182e74c8eff7c?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/the-employee-connect-2/job/638Y7935) |
+| **Junior Quality Assurance Engineer**<br>Smile Train<br>Agile, Scrum, TestNG, Java | Mexico | $2K/mo | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-quality-assurance-engineer-smile-train-6b328ea374d143f44eec30ae?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/smiletrain/jobs/1842ba15-f9d1-41f4-a97b-170436bd82ba) |
+| **Cybersecurity Engineer, Junior**<br>Cherokee Federal<br>Nessus, Penetration Testing | US | $104K–$108K | 6d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-junior-cherokee-federal-6b2c4a1dbdce5da779a22b40?utm_source=github-remote-software)<br>[Apply Directly](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/44795) |
 | **Junior Software Developer – IMDS CDB/MSM**<br>Diné Development<br>C#, SQL, Git, Bitbucket | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-imds-cdb-msm-dine-development-corporation-6b2bf73ab803120271cc9ed2?utm_source=github-remote-software)<br>[Apply Directly](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524) |
-| **Junior Amazon Connect Developer**<br>Miratech<br>AWS, DynamoDB, S3, CloudWatch | India | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/junior-amazon-connect-developer-miratech-6b2a6e71a5c8bde133eb9e38?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/Miratech1/744000168513429-junior-amazon-connect-developer?oga=true) |
 
-**[Browse All 21,297 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 21,357 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
