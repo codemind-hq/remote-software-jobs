@@ -4,17 +4,18 @@
 
 Junior remote jobs, with the countries each one hires in.
 
-5 jobs from the last 7 days, newest first. Updated 2026-12-31 00:00 UTC.
+6 jobs from the last 7 days, newest first. Updated 2026-12-31 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Junior Software Developer**<br>Nortal | Estonia | €25k/yr | today | [Details & Match](https://jobs.codemind.site/jobs/junior-software-developer-nortal-6b352373901182e74ca6fa58?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/nortal/jobs/5340600007) |
-| **Infrastructure Engineer I**<br>Topgolf<br>VMware, Firewall, VPN, DNS | US | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-engineer-i-topgolf-6b3438ee901182e74c9bec28?utm_source=github-remote-software)<br>[Apply Directly](https://topgolf.wd501.myworkdayjobs.com/TopgolfCareers/job/TG---Remote/Infrastructure-Engineer-I_JR2023-23926) |
+| **Engineer, Software I**<br>Rise Internet<br>Claude Code, PostgreSQL, MySQL, Kubernetes | US | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/engineer-software-i-rise-internet-6b34c28d901182e74ca2175f?utm_source=github-remote-software)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=958291) |
 | **Desenvolvedor(a) de Software Jr/Pleno \| Cloud AWS**<br>Reply<br>AWS, REST, Git, Version Control | Brazil | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/desenvolvedor-a-de-software-jr-pleno-cloud-aws-reply-6b341fa6901182e74c9ac77d?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.quickin.io/reply/jobs/6b34010849df7e0013c21425) |
-| **Workday Integration Engineer (Remote) 936-1**<br>The Employee Connect<br>Workday | US | $160K | 1d | [Details & Match](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-the-employee-connect-6b332b93901182e74c8eff7c?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/the-employee-connect-2/job/638Y7935) |
+| **Workday Integration Engineer (Remote) 936-1**<br>The Employee Connect<br>Workday | US | $160K | 2d | [Details & Match](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-the-employee-connect-6b332b93901182e74c8eff7c?utm_source=github-remote-software)<br>[Apply Directly](https://www.careers-page.com/the-employee-connect-2/job/638Y7935) |
+| **Infrastructure Engineer I**<br>Topgolf<br>VMware, Firewall, VPN, DNS | US | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-engineer-i-topgolf-6b3438ee901182e74c9bec28?utm_source=github-remote-software)<br>[Apply Directly](https://topgolf.wd501.myworkdayjobs.com/TopgolfCareers/job/TG---Remote/Infrastructure-Engineer-I_JR2023-23926) |
 | **Junior Quality Assurance Engineer**<br>Smile Train<br>Agile, Scrum, TestNG, Java | Mexico | $2K/mo | 2d | [Details & Match](https://jobs.codemind.site/jobs/junior-quality-assurance-engineer-smile-train-6b328ea374d143f44eec30ae?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/smiletrain/jobs/1842ba15-f9d1-41f4-a97b-170436bd82ba) |
 
-**[Browse All 21,263 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,760 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

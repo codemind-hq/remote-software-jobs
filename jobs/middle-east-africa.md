@@ -4,7 +4,7 @@
 
 Remote jobs whose posting names Middle East & Africa or a region it is part of. 2 more are [open worldwide](worldwide.md).
 
-8 jobs from the last 7 days, newest first. Updated 2026-12-31 00:00 UTC.
+6 jobs from the last 7 days, newest first. Updated 2026-12-31 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -12,12 +12,10 @@ Remote jobs whose posting names Middle East & Africa or a region it is part of. 
 | **Agentic AI Engineer (Egypt)**<br>GamaLearn<br>Agentic AI, LLM, API, RAG | Egypt | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/agentic-ai-engineer-egypt-gamalearn-6b33cb6c901182e74c96d13a?utm_source=github-remote-software)<br>[Apply Directly](https://gamalearnss.zohorecruit.com/jobs/Careers/605103000013634082/agentic-ai-engineer-egypt) |
 | **Full Stack AI Developer**<br>Hire Overseas<br>React, JavaScript, TypeScript, Node.js | Philippines, Mexico, Colombia +4 | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-ai-developer-hire-overseas-6b32ea4b901182e74c8bd9c5?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/hire-overseas/j/3B36F76E2A) |
 | **DevOps Engineer**<br>Websale AG<br>GitLab, Jira, Confluence, CI/CD | Europe, EMEA, Germany | €55k–65k/yr | 2d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-websale-ag-6b32c72d4079533ac5c40fd5?utm_source=github-remote-software)<br>[Apply Directly](https://websale-ag.jobs.personio.com/job/2954040) |
-| **Software Engineer II**<br>Akamai<br>Java, Spring, SQL, Kubernetes | Israel | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-akamai-6b32286a74d143f44ee7032d?utm_source=github-remote-software)<br>[Apply Directly](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4878) |
 | **Senior AI Engineer**<br>Techsa FZC<br>A Senior AI Engineer will own key areas within Techsa FZC’s technology and data platform. | Asia, Middle East, EMEA +3 | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-engineer-techsa-fzc-6b3270c574d143f44eeacae2?utm_source=github-remote-software)<br>[Apply Directly](https://techsa-careers.zohorecruit.com/jobs/Careers/714520000004401002/senior-ai-engineer) |
-| **DevSecOps Engineer**<br>Guesty<br>AWS, GCP, Kubernetes, Terraform | Israel | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/devsecops-engineer-guesty-6b319d7574d143f44ee0b76f?utm_source=github-remote-software)<br>[Apply Directly](https://www.comeet.com/jobs/guesty/10.000/devsecops-engineer/08.773) |
-| **Senior QA Engineer (Automation)**<br>Global Citizen<br>Playwright, TypeScript, JavaScript, Appium | South Africa, Africa | ZAR 800k–900k/yr | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-qa-engineer-automation-global-citizen-6b2e4d74d51e98e30e5d81d8?utm_source=github-remote-software)<br>[Apply Directly](https://globalcitizen.bamboohr.com/careers/127) |
+| **DevSecOps Engineer**<br>Guesty<br>AWS, GCP, Kubernetes, Terraform | Israel | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/devsecops-engineer-guesty-6b319d7574d143f44ee0b76f?utm_source=github-remote-software)<br>[Apply Directly](https://www.comeet.com/jobs/guesty/10.000/devsecops-engineer/08.773) |
 
-**[Browse All 21,263 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,760 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

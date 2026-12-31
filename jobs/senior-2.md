@@ -4,18 +4,18 @@
 
 Senior remote jobs, with the countries each one hires in.
 
-104 jobs from the last 7 days, newest first. Updated 2026-12-31 00:00 UTC.
+104 jobs from the last 7 days, newest first. Updated 2026-12-31 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior Software Engineer, Enterprise Escalations**<br>OfficeSpace Software<br>Rails, React, Angular, Vue | Costa Rica | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-enterprise-escalations-officespace-software-6b2d4f818168beb59c2f13a6?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/officespacesoftware/jobs/5519679008) |
-| **Senior Software Engineer (Security)**<br>OfficeSpace Software<br>Rails, React, SAST, DAST | Costa Rica | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-security-officespace-software-6b2d4f818168beb59c2f13ad?utm_source=github-remote-software)<br>[Apply Directly](https://job-boards.greenhouse.io/officespacesoftware/jobs/5519711008) |
-| **ServiceNow Developer (Senior)**<br>Leidos<br>ServiceNow, REST, API, ITIL | US | $111K–$201K | 6d | [Details & Match](https://jobs.codemind.site/jobs/servicenow-developer-senior-leidos-6b2d4d1b8168beb59c2ef02b?utm_source=github-remote-software)<br>[Apply Directly](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/ServiceNow-Developer--Senior-_R-00199914) |
-| **Senior Software Engineer**<br>Overstory<br>Data Modeling, API, Data Pipelines, LiDAR | US | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-overstory-6b2c78f63502d26fb13b45ad?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17/application) |
+| **Senior Ruby on Rails Engineer**<br>Capital Technology Group<br>Ruby, Rails, React, Java | US | $120K–$150K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-ruby-on-rails-engineer-capital-technology-group-6b2d7341d0714ef64f16d3a6?utm_source=github-remote-software)<br>[Apply Directly](https://boards.greenhouse.io/capitaltg/jobs/5336708007?gh_jid=5336708007) |
+| **Senior Software Engineer (.NET / Azure)**<br>AMS PSR<br>C#, .NET, Azure, REST | United Kingdom | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-net-azure-ams-psr-6b2d38be9edcd78ec53c6582?utm_source=github-remote-software)<br>[Apply Directly](https://amspsr.avature.net/en_GB/careersmarketplace/JobDetail/London-London-City-of-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Senior-Software-Engineer-NET-Azure/12981?source=externalCareersPortal) |
+| **Senior Computer Vision / ML Engineer (Industrial Visual Quality Control)**<br>Itransition | Uzbekistan, Europe, Kazakhstan | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-computer-vision-ml-engineer-industrial-visual-quality-control-itransition-6b3083c474d143f44ed4d90f?utm_source=github-remote-software)<br>[Apply Directly](https://www.itransition.com/careers/senior-computer-vision-ml-engineer-industrial-visual-quality-control) |
+| **Senior Software Engineer**<br>Paymentology<br>Java, Distributed Systems, Microservices, OOP | Poland | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-paymentology-6b2d33379edcd78ec53bf81c?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/paymentology/c0f468ab-5cb9-4c15-8147-697dec0cefaa/application) |
 
 [← Previous](senior.md) · Page 2 of 2
 
-**[Browse All 21,263 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,760 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
