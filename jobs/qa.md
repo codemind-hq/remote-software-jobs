@@ -4,7 +4,7 @@
 
 Remote QA / Test jobs, with the countries each one hires in.
 
-10 jobs from the last 7 days, newest first. Updated 2027-01-01 00:00 UTC.
+10 jobs from the last 7 days, newest first. Updated 2027-01-01 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -16,10 +16,10 @@ Remote QA / Test jobs, with the countries each one hires in.
 | **Junior Quality Assurance Engineer**<br>Smile Train<br>Agile, Scrum, TestNG, Java | Mexico | $2K/mo | 3d | [Details & Match](https://jobs.codemind.site/jobs/junior-quality-assurance-engineer-smile-train-6b328ea374d143f44eec30ae?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/smiletrain/jobs/1842ba15-f9d1-41f4-a97b-170436bd82ba) |
 | **Senior Automation QC (Java)**<br>N-iX<br>Java, Playwright, Selenium, TypeScript | Europe, Ukraine | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-automation-qc-java-n-ix-6b3298b11fe40c7f0e9a2f53?utm_source=github-remote-software)<br>[Apply Directly](https://careers.n-ix.com/jobs/5087809101?gh_jid=5087809101) |
 | **QA engineer- Core team**<br>Tufin<br>Claude Code, REST, Linux, Git | Europe | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-core-team-tufin-6b3255b574d143f44ee98c25?utm_source=github-remote-software)<br>[Apply Directly](https://www.tufin.com/open-position?uid=27.77E) |
-| **Environment Engineer: AI Agent Evaluation**<br>Prointegrate | US | $422K–$423K | 3d | [Details & Match](https://jobs.codemind.site/jobs/environment-engineer-ai-agent-evaluation-prointegrate-6b3243c574d143f44ee88e9c?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/prointegrate/j/90FF22F873) |
-| **QA Automation Engineer**<br>Fluent Trade Technologies<br>Linux, Unix, SVN, Git | Europe | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/qa-automation-engineer-fluent-trade-technologies-6b31e42374d143f44ee3bff4?utm_source=github-remote-software)<br>[Apply Directly](https://www.comeet.com/jobs/fluenttech/E5.00E/qa-automation-engineer/08.775) |
+| **Environment Engineer: AI Agent Evaluation**<br>Prointegrate | US | $422K–$423K | 4d | [Details & Match](https://jobs.codemind.site/jobs/environment-engineer-ai-agent-evaluation-prointegrate-6b3243c574d143f44ee88e9c?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/prointegrate/j/90FF22F873) |
+| **QA Automation Engineer**<br>Fluent Trade Technologies<br>Linux, Unix, SVN, Git | Europe | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/qa-automation-engineer-fluent-trade-technologies-6b31e42374d143f44ee3bff4?utm_source=github-remote-software)<br>[Apply Directly](https://www.comeet.com/jobs/fluenttech/E5.00E/qa-automation-engineer/08.775) |
 
-**[Browse All 20,615 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,357 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
