@@ -4,14 +4,15 @@
 
 Remote jobs whose posting says they hire anywhere in the world. [Every remote job open worldwide on CodeMind →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-31 12:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2027-01-01 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **AI Red Team Engineer**<br>White Circle<br>LLM, Python, API, SaaS | Anywhere | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/ai-red-team-engineer-white-circle-6b340a04901182e74c99b78f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/whitecircle/d2c5f461-55d2-4c20-97a6-41a0fa0b51e9/application) |
+| **Proofpoint Engineer**<br>Cai<br>DNS, TLS, SIEM, EDR | Anywhere | $134K–$146K | 1d | [Details & Match](https://jobs.codemind.site/jobs/proofpoint-engineer-cai-6b355ba30d3a83d05f5e87f1?utm_source=github-remote-software)<br>[Apply Directly](https://cai.wd5.myworkdayjobs.com/Computer_Aid/job/Proofpoint-Engineer_R9198) |
+| **AI Red Team Engineer**<br>White Circle<br>LLM, Python, API, SaaS | Anywhere | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-red-team-engineer-white-circle-6b340a04901182e74c99b78f?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/whitecircle/d2c5f461-55d2-4c20-97a6-41a0fa0b51e9/application) |
 | **Backend Developer**<br>YesTonite<br>TypeScript, Node.js, PostgreSQL, API Design | Anywhere | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/backend-developer-yestonite-6b3390aa901182e74c93d2b6?utm_source=github-remote-software)<br>[Apply Directly](https://yestonite.com/jobs/backend-developer) |
 
-**[Browse All 20,760 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,615 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

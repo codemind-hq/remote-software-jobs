@@ -4,19 +4,19 @@
 
 Remote Frontend jobs, with the countries each one hires in.
 
-7 jobs from the last 7 days, newest first. Updated 2026-12-31 12:00 UTC.
+7 jobs from the last 7 days, newest first. Updated 2027-01-01 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior Front-End Vue Developer**<br>Corporate Tools<br>Vue, REST, HTML, CSS | US | $150K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-front-end-vue-developer-corporate-tools-6b35f48d0d3a83d05f6539c5?utm_source=github-remote-software)<br>[Apply Directly](https://www.corporatetools.com/job-postings/builders/senior-front-end-vue-developer/) |
-| **Senior UX Engineer**<br>Blink UX<br>Prototyping, Accessibility | US | $165K–$185K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-ux-engineer-blink-ux-6b3417ad901182e74c9a4fa1?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/blinkux/4e8b8c2f-b8ef-4071-99bb-51bfa93c940a/apply) |
-| **Senior Product Engineer frontend**<br>Cera Care<br>React, TypeScript, Tailwind, Websockets | United Kingdom | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-product-engineer-frontend-cera-care-6b33af51901182e74c9591f0?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/CeraCare/744000169227708-senior-product-engineer-frontend?oga=true) |
-| **Senior WPF Software Engineer**<br>Abto Software<br>C#, WPF, Git, MVVM | Ukraine | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-wpf-software-engineer-abto-software-6b342661901182e74c9b2ad0?utm_source=github-remote-software)<br>[Apply Directly](https://careers.abtosoftware.com/vacancy/senior-wpf-software-engineer/) |
-| **Lead Frontend Engineer - Vue**<br>Axos<br>React, Vite, JavaScript, Storybook | US | $150K–$180K | 2d | [Details & Match](https://jobs.codemind.site/jobs/lead-frontend-engineer-vue-axos-6b344fca901182e74c9d07b6?utm_source=github-remote-software)<br>[Apply Directly](https://axos.wd5.myworkdayjobs.com/Axos/job/Lead-Frontend-Engineer---Vue_JR6222) |
+| **Senior Front-End Vue Developer**<br>Corporate Tools<br>Vue, REST, HTML, CSS | US | $150K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-front-end-vue-developer-corporate-tools-6b35f48d0d3a83d05f6539c5?utm_source=github-remote-software)<br>[Apply Directly](https://www.corporatetools.com/job-postings/builders/senior-front-end-vue-developer/) |
+| **Senior UX Engineer**<br>Blink UX<br>Prototyping, Accessibility | US | $165K–$185K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-ux-engineer-blink-ux-6b3417ad901182e74c9a4fa1?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.lever.co/blinkux/4e8b8c2f-b8ef-4071-99bb-51bfa93c940a/apply) |
+| **Senior Product Engineer frontend**<br>Cera Care<br>React, TypeScript, Tailwind, Websockets | United Kingdom | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-product-engineer-frontend-cera-care-6b33af51901182e74c9591f0?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.smartrecruiters.com/CeraCare/744000169227708-senior-product-engineer-frontend?oga=true) |
+| **Senior WPF Software Engineer**<br>Abto Software<br>C#, WPF, Git, MVVM | Ukraine | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-wpf-software-engineer-abto-software-6b342661901182e74c9b2ad0?utm_source=github-remote-software)<br>[Apply Directly](https://careers.abtosoftware.com/vacancy/senior-wpf-software-engineer/) |
+| **Lead Frontend Engineer - Vue**<br>Axos<br>React, Vite, JavaScript, Storybook | US | $150K–$180K | 3d | [Details & Match](https://jobs.codemind.site/jobs/lead-frontend-engineer-vue-axos-6b344fca901182e74c9d07b6?utm_source=github-remote-software)<br>[Apply Directly](https://axos.wd5.myworkdayjobs.com/Axos/job/Lead-Frontend-Engineer---Vue_JR6222) |
 | **Software Engineer (JavaScript, Node.js)**<br>Trimble<br>JavaScript, Node.js, PostgreSQL, Kafka | Portugal, Spain, Hungary | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-javascript-node-js-trimble-inc-6b325a3c74d143f44ee9c672?utm_source=github-remote-software)<br>[Apply Directly](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Portugal---Remote/Software-Engineer--JavaScript--Nodejs-_R58040) |
-| **Senior Software Engineer (Node.js / TypeScript &amp; AWS)**<br>WiserBrand<br>TypeScript, Node.js, AWS, CI/CD | US | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-node-js-typescript-aws-wiserbrand-6b32d16e901182e74c8aaf92?utm_source=github-remote-software)<br>[Apply Directly](https://wiserbrand.com/positions/senior-software-engineer-node-js-typescript-aws/) |
+| **Senior Software Engineer (Node.js / TypeScript &amp; AWS)**<br>WiserBrand<br>TypeScript, Node.js, AWS, CI/CD | US | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-node-js-typescript-aws-wiserbrand-6b32d16e901182e74c8aaf92?utm_source=github-remote-software)<br>[Apply Directly](https://wiserbrand.com/positions/senior-software-engineer-node-js-typescript-aws/) |
 
-**[Browse All 20,760 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,615 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
