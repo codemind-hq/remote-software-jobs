@@ -4,13 +4,13 @@
 
 Remote jobs whose posting names countries outside the groups of this list.
 
-1 jobs from the last 7 days, newest first. Updated 2027-01-02 00:00 UTC.
+1 jobs from the last 7 days, newest first. Updated 2027-01-02 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Senior Software Engineer, AI Engineering**<br>Kin Insurance<br>API, MCP, LLM | one of the states listed above or Ontario | $122K–$153K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ai-engineering-kin-insurance-6b33de67901182e74c97c1b4?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f/application) |
 
-**[Browse All 20,368 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,198 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 

@@ -4,10 +4,11 @@
 
 Remote QA / Test jobs, with the countries each one hires in.
 
-10 jobs from the last 7 days, newest first. Updated 2027-01-02 00:00 UTC.
+11 jobs from the last 7 days, newest first. Updated 2027-01-02 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Principal, Quality Engineering- AI Lead**<br>L3Harris<br>Machine Learning, Data Governance, Anomaly Detection, Six Sigma | US | $122K–$260K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-quality-engineering-ai-lead-l3harris-6b38cf2f0d3a83d05f8430ea?utm_source=github-remote-software)<br>[Apply Directly](https://jobs.l3harris.com/job/Huntsville-Principal%2C-Quality-Engineering-AI-Lead-AL-35806/1455991300/) |
 | **QA Test Engineer**<br>VivSoft Technologies<br>Salesforce, Apex | US | $120K–$130K | 3d | [Details & Match](https://jobs.codemind.site/jobs/qa-test-engineer-vivsoft-technologies-6b340e17901182e74c99eaa6?utm_source=github-remote-software)<br>[Apply Directly](https://vivsofttechnologiesfa.applytojob.com/apply/FkTSaWbbXW/QA-Test-Engineer) |
 | **Malay Language QA Tester**<br>Thermo Fisher Scientific<br>iOS | US | $48K | 3d | [Details & Match](https://jobs.codemind.site/jobs/malay-language-qa-tester-thermo-fisher-scientific-6b340c07901182e74c99ca5d?utm_source=github-remote-software)<br>[Apply Directly](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Malay-Language-QA-Tester_JR108803-1) |
 | **Flight Software Systems Engineer**<br>Mori Associates<br>Python, Jira, C++ | US | $160K–$200K | 4d | [Details & Match](https://jobs.codemind.site/jobs/flight-software-systems-engineer-mori-associates-6b34f35d901182e74ca4cc47?utm_source=github-remote-software)<br>[Apply Directly](https://moriassociates.applytojob.com/apply/Xl475khaZk/Flight-Software-Systems-Engineer) |
@@ -16,10 +17,10 @@ Remote QA / Test jobs, with the countries each one hires in.
 | **Junior Quality Assurance Engineer**<br>Smile Train<br>Agile, Scrum, TestNG, Java | Mexico | $2K/mo | 4d | [Details & Match](https://jobs.codemind.site/jobs/junior-quality-assurance-engineer-smile-train-6b328ea374d143f44eec30ae?utm_source=github-remote-software)<br>[Apply Directly](https://ats.rippling.com/smiletrain/jobs/1842ba15-f9d1-41f4-a97b-170436bd82ba) |
 | **Senior Automation QC (Java)**<br>N-iX<br>Java, Playwright, Selenium, TypeScript | Europe, Ukraine | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-automation-qc-java-n-ix-6b3298b11fe40c7f0e9a2f53?utm_source=github-remote-software)<br>[Apply Directly](https://careers.n-ix.com/jobs/5087809101?gh_jid=5087809101) |
 | **QA engineer- Core team**<br>Tufin<br>Claude Code, REST, Linux, Git | Europe | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-core-team-tufin-6b3255b574d143f44ee98c25?utm_source=github-remote-software)<br>[Apply Directly](https://www.tufin.com/open-position?uid=27.77E) |
-| **Environment Engineer: AI Agent Evaluation**<br>Prointegrate | US | $422K–$423K | 4d | [Details & Match](https://jobs.codemind.site/jobs/environment-engineer-ai-agent-evaluation-prointegrate-6b3243c574d143f44ee88e9c?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/prointegrate/j/90FF22F873) |
-| **QA Automation Engineer**<br>Fluent Trade Technologies<br>Linux, Unix, SVN, Git | Europe | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/qa-automation-engineer-fluent-trade-technologies-6b31e42374d143f44ee3bff4?utm_source=github-remote-software)<br>[Apply Directly](https://www.comeet.com/jobs/fluenttech/E5.00E/qa-automation-engineer/08.775) |
+| **Environment Engineer: AI Agent Evaluation**<br>Prointegrate | US | $422K–$423K | 5d | [Details & Match](https://jobs.codemind.site/jobs/environment-engineer-ai-agent-evaluation-prointegrate-6b3243c574d143f44ee88e9c?utm_source=github-remote-software)<br>[Apply Directly](https://apply.workable.com/prointegrate/j/90FF22F873) |
+| **QA Automation Engineer**<br>Fluent Trade Technologies<br>Linux, Unix, SVN, Git | Europe | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/qa-automation-engineer-fluent-trade-technologies-6b31e42374d143f44ee3bff4?utm_source=github-remote-software)<br>[Apply Directly](https://www.comeet.com/jobs/fluenttech/E5.00E/qa-automation-engineer/08.775) |
 
-**[Browse All 20,368 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
+**[Browse All 20,198 Remote Jobs →](https://jobs.codemind.site/remote-jobs?utm_source=github-remote-software)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-remote-software)**
 
 ---
 
